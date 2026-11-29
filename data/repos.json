@@ -617958,6 +617958,14 @@
    "zpad"
   ]
  },
+ "1467156842": {
+  "created_at": "2026-11-22T02:49:28Z",
+  "desc": "reverse proxy for the Amazon Quick desktop app \u2014 exposes its chat model (claude-opus-5-5 via your Quick subscription) as OpenAI chat/completions and Anthropic messages",
+  "lang": "Go",
+  "name": "kilbertert/quick2api",
+  "node_id": "R_kgDOV3MJag",
+  "topics": []
+ },
  "1467157636": {
   "created_at": "2026-11-22T02:51:07Z",
   "desc": "arm64 macOS on x86-64 PCs: AArch64 to x86-64 translator, virtual machine runtime and UEFI loader. Fully vibe coded research project.",
@@ -617996,6 +618004,14 @@
   "lang": "Rust",
   "name": "Kongbai333/muse-desktop",
   "node_id": "R_kgDOV3PJZA",
+  "topics": []
+ },
+ "1467222290": {
+  "created_at": "2026-11-22T04:50:35Z",
+  "desc": "",
+  "lang": "Python",
+  "name": "treehog2/ComfyUI-kukkiri",
+  "node_id": "R_kgDOV3QJEg",
   "topics": []
  },
  "1467235753": {
@@ -618218,7 +618234,7 @@
  "1467460255": {
   "created_at": "2026-11-22T10:51:47Z",
   "desc": "e-Devlet Alt-\u00dcst Soy Bilgisi + T.C. Cumhurba\u015fkanl\u0131\u011f\u0131 Devlet Ar\u015fivleri (Osmanl\u0131 & Cumhuriyet) \u00fczerinden 1500'lere kadar 1:1 kan\u0131tl\u0131 soy k\u00fct\u00fc\u011f\u00fc ve k\u00f6y tarihi ara\u015ft\u0131rma becerisi (Google Antigravity / Claude / MCP Skill)",
-  "lang": "Python",
+  "lang": "HTML",
   "name": "shnfatih-hash/devlet-arsivleri-soykutugu",
   "node_id": "R_kgDOV3eqnw",
   "topics": [
@@ -618826,6 +618842,14 @@
    "zed-theme"
   ]
  },
+ "1468032782": {
+  "created_at": "2026-11-22T22:07:42Z",
+  "desc": "Switch 2 WebKit exploit server \u2014 DNS+HTTP for captive portal delivery on air-gapped networks",
+  "lang": "JavaScript",
+  "name": "jamesrover45/switch2-webkit-exploit",
+  "node_id": "R_kgDOV4BnDg",
+  "topics": []
+ },
  "1468070724": {
   "created_at": "2026-11-22T23:07:35Z",
   "desc": "Drop redundant condition tokens, keep the quality, generate faster on H3-Ref2VA + H3-Image & more",
@@ -619190,7 +619214,7 @@
  "1468485107": {
   "created_at": "2026-11-23T08:25:48Z",
   "desc": "Notes on enabling GPU-to-GPU (p2p) data exchange",
-  "lang": "Cuda",
+  "lang": "Python",
   "name": "Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus",
   "node_id": "R_kgDOV4dN8w",
   "topics": []
@@ -619289,7 +619313,7 @@
  },
  "1468543643": {
   "created_at": "2026-11-23T09:22:49Z",
-  "desc": "",
+  "desc": "Augustus Client for those who can\u2019t afford it.",
   "lang": "Java",
   "name": "yxzeroo/openaugustus",
   "node_id": "R_kgDOV4gymw",
@@ -619453,6 +619477,27 @@
    "neural-networks",
    "sonnet",
    "tensorflow"
+  ]
+ },
+ "1468631544": {
+  "created_at": "2026-11-23T10:48:35Z",
+  "desc": "A local proxy companion for active vulnerability hunting. It watches the requests you send at a bug bounty or pentest target and highlights the ones matching known vuln patterns from 456k CVE/CWE/exploit records \u2014 so you stop scrolling and start digging. Zero deps, stdlib Python, offline KB, advisory candidates only \u2014 never findings.",
+  "lang": "Python",
+  "name": "Keutonim/VulnDog",
+  "node_id": "R_kgDOV4mJ-A",
+  "topics": [
+   "advisory-detection",
+   "ai-agent-tools",
+   "llm-security",
+   "mcp",
+   "mcp-server",
+   "ollama",
+   "passive-monitoring",
+   "python",
+   "security-observability",
+   "traffic-analysis",
+   "vulnerability-detection",
+   "zero-dependencies"
   ]
  },
  "1468632022": {
@@ -619904,6 +619949,14 @@
   "lang": "PowerShell",
   "name": "omerokumus1/win-forge",
   "node_id": "R_kgDOV5GSqA",
+  "topics": []
+ },
+ "1469160134": {
+  "created_at": "2026-11-23T18:34:21Z",
+  "desc": "Deterministic HTML/JS/Canvas 2D motion graphics, fast-cut PV/MV, and kinetic typography studio skill for AI coding agents (bundled GSAP 3.15.1, 2D motion lib, 59 OFL/Apache fonts, mgaudio SFX engine, CC0 textures)",
+  "lang": "JavaScript",
+  "name": "qianqiucn/Chiakis-video-skill",
+  "node_id": "R_kgDOV5Gaxg",
   "topics": []
  },
  "1469172784": {
@@ -620488,6 +620541,14 @@
   "node_id": "R_kgDOV5dbtw",
   "topics": []
  },
+ "1469542737": {
+  "created_at": "2026-11-24T02:11:47Z",
+  "desc": "Give your agent a whiteboard.",
+  "lang": "TypeScript",
+  "name": "gaojude/drawcast",
+  "node_id": "R_kgDOV5dxUQ",
+  "topics": []
+ },
  "1469563197": {
   "created_at": "2026-11-24T02:39:01Z",
   "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
@@ -620771,6 +620832,14 @@
   "node_id": "R_kgDOV5pDow",
   "topics": []
  },
+ "1469739415": {
+  "created_at": "2026-11-24T06:20:47Z",
+  "desc": "Agent-first coding skill for any coding agent: -18% billed tokens on 16 held-out SWE-Bench Pro tasks (Claude Opus 5.5 list prices), same resolve rate, pre-registered.",
+  "lang": "Python",
+  "name": "nagisanzenin/nonhuman",
+  "node_id": "R_kgDOV5pxlw",
+  "topics": []
+ },
  "1469759180": {
   "created_at": "2026-11-24T06:42:26Z",
   "desc": "TeamFlowRL: Online Policy Optimization of Decentralized Flow Policies for Multi-Agent Coordination",
@@ -620898,18 +620967,24 @@
  },
  "1469775933": {
   "created_at": "2026-11-24T06:59:31Z",
-  "desc": "An open-source pixel mascot on Antigravity's prompt bar with 19 animated states, sustained moods, and per-model quota sleep/wake",
+  "desc": "Pixel mascot for Google Antigravity and the agy CLI: 19 animated states, moods, and per-model quota sleep",
   "lang": "Python",
   "name": "Arnav8452/atom",
   "node_id": "R_kgDOV5sAPQ",
   "topics": [
+   "agy",
    "ai-agents",
    "antigravity",
+   "antigravity-plugin",
+   "cli",
+   "desktop-pet",
    "electron",
+   "gemini",
    "mascot",
    "opensource",
    "pixel-art",
-   "python"
+   "python",
+   "statusline"
   ]
  },
  "1469786998": {
@@ -621048,6 +621123,14 @@
    "vcc",
    "visa"
   ]
+ },
+ "1469887491": {
+  "created_at": "2026-11-24T08:50:14Z",
+  "desc": "Official code for Recursive Collective Intelligence: Emergence on an Equal-Budget Ladder in Multi-Agent LLM Systems",
+  "lang": "Python",
+  "name": "lixuan27/RCI-official",
+  "node_id": "R_kgDOV5y0Aw",
+  "topics": []
  },
  "1469900020": {
   "created_at": "2026-11-24T09:01:36Z",
@@ -621763,6 +621846,23 @@
    "settings",
    "tool",
    "windows-tool"
+  ]
+ },
+ "1470179279": {
+  "created_at": "2026-11-24T13:06:30Z",
+  "desc": "A household finance app you host yourself: budgets, bills, debt, a tax estimate and an AI helper. Runs in Docker or as a Home Assistant app.",
+  "lang": "TypeScript",
+  "name": "moeckjeremy/ledger-home-finance",
+  "node_id": "R_kgDOV6Enzw",
+  "topics": [
+   "budget-app",
+   "budgeting",
+   "docker",
+   "finance-tracker",
+   "home-assistant",
+   "home-assistant-addons",
+   "personal-finance",
+   "self-hosted"
   ]
  },
  "1470192028": {
@@ -624316,6 +624416,23 @@
   "node_id": "R_kgDOV6kNQA",
   "topics": []
  },
+ "1470717160": {
+  "created_at": "2026-11-24T19:41:49Z",
+  "desc": "ANNA (Activation Nearest-Neighbour Alignment): a regulariser that organises a network's internal representations.",
+  "lang": "Python",
+  "name": "the-puzzler/ANNA",
+  "node_id": "R_kgDOV6lc6A",
+  "topics": [
+   "cppn",
+   "deep-learning",
+   "grokking",
+   "grokking-algorithms",
+   "interpretability",
+   "pytorch",
+   "regularization",
+   "representation-learning"
+  ]
+ },
  "1470721147": {
   "created_at": "2026-11-24T19:44:50Z",
   "desc": "A third-person \"reality view\" of yourself from a single phone camera. Inspired by Tesla FSD's visualization.",
@@ -624515,6 +624632,21 @@
    "utility",
    "windows",
    "windows-tool"
+  ]
+ },
+ "1470968229": {
+  "created_at": "2026-11-24T23:08:19Z",
+  "desc": "Supercharged Samsung Internet (Morphe patches) \u2014 Chrome Web Store extensions on any Android 11+, AMOLED Black & glass UI, native Bitwarden autofill, Gemini AI summaries, Google Translate, zero telemetry.",
+  "lang": "Java",
+  "name": "vortexnode/SBrowserX",
+  "node_id": "R_kgDOV60xpQ",
+  "topics": [
+   "amoled",
+   "android",
+   "chrome-extensions",
+   "morphe",
+   "morphe-patches",
+   "samsung-internet"
   ]
  },
  "1471003006": {
@@ -624794,7 +624926,7 @@
  "1471332130": {
   "created_at": "2026-11-25T05:57:29Z",
   "desc": "Temu3 Code (temu3code.com) \u2014 Independent 18-language public-record archive, Tmail inbox, original X receipts, and 61-meme arsenal auditing pingdotgg/t3code & @theo.",
-  "lang": "HTML",
+  "lang": "TypeScript",
   "name": "realchendahuang/temu3code",
   "node_id": "R_kgDOV7K_Ig",
   "topics": [
@@ -624895,6 +625027,21 @@
   "name": "water649/MioWatery",
   "node_id": "R_kgDOV7NGdw",
   "topics": []
+ },
+ "1471368374": {
+  "created_at": "2026-11-25T06:32:42Z",
+  "desc": "Echo Music's Official Desktop Client",
+  "lang": "Go",
+  "name": "EchoMusicApp/Desktop",
+  "node_id": "R_kgDOV7NMtg",
+  "topics": [
+   "desktop-app",
+   "echomusic",
+   "youtube",
+   "ytmusic",
+   "ytmusic-api",
+   "ytmusic-client"
+  ]
  },
  "1471412846": {
   "created_at": "2026-11-25T07:18:46Z",
@@ -625023,6 +625170,23 @@
    "open-source"
   ]
  },
+ "1471479432": {
+  "created_at": "2026-11-25T08:24:35Z",
+  "desc": "\u96f6\u4f9d\u8d56 macOS CLI & MCP \u6865\u63a5\u5de5\u5177\uff1a\u96f6 Token \u590d\u7528 Codex \u539f\u751f Sky Computer Use \u5f15\u64ce\uff0c\u8ba9 Antigravity / Claude Code / Cursor / T3 Code \u7b49\u540e\u53f0\u64cd\u63a7\u539f\u751f\u5e94\u7528 | Zero-dependency macOS CLI & MCP bridge to Codex's native Sky Computer Use (0 Codex tokens, Touch ID allowlist)",
+  "lang": "JavaScript",
+  "name": "DASungta/codex-cu-bridge",
+  "node_id": "R_kgDOV7T-iA",
+  "topics": [
+   "ai-agents",
+   "antigravity",
+   "claude-code",
+   "codex",
+   "computer-use",
+   "cursor",
+   "macos",
+   "mcp"
+  ]
+ },
  "1471501455": {
   "created_at": "2026-11-25T08:45:25Z",
   "desc": "A wall-tablet interface for Home Assistant that also runs as a desktop app: lights, shutters, heating, cameras, music, cinema, energy, schedules and modes.",
@@ -625112,6 +625276,14 @@
    "coregold",
    "deepseek"
   ]
+ },
+ "1471545578": {
+  "created_at": "2026-11-25T09:25:44Z",
+  "desc": "\u7535\u8bdd\u91cc,\u8ba9 AI \u7ed9\u4f60\u653e\u9996\u6b4c \u00b7 Let your AI play you a song during a call (MCP tool + web/iOS player)",
+  "lang": "JavaScript",
+  "name": "29-Cu/phone-music",
+  "node_id": "R_kgDOV7YA6g",
+  "topics": []
  },
  "1471546451": {
   "created_at": "2026-11-25T09:26:33Z",
@@ -625340,10 +625512,57 @@
    "openai"
   ]
  },
+ "1471684238": {
+  "created_at": "2026-11-25T11:30:06Z",
+  "desc": "Copy-on-write git worktrees with dependencies already installed",
+  "lang": "Rust",
+  "name": "pierre-borckmans/clove",
+  "node_id": "R_kgDOV7gejg",
+  "topics": [
+   "ai-agents",
+   "apfs",
+   "btrfs",
+   "claude-code",
+   "cli",
+   "coding-agents",
+   "copy-on-write",
+   "developer-tools",
+   "git-worktree",
+   "monorepo",
+   "rust",
+   "tauri",
+   "tui",
+   "worktree"
+  ]
+ },
+ "1471739272": {
+  "created_at": "2026-11-25T12:20:21Z",
+  "desc": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP \u2014 calibrated daily search volume via 59 Google Ads anchors",
+  "lang": "TypeScript",
+  "name": "meka-im/google-trends-for-agent",
+  "node_id": "R_kgDOV7j1iA",
+  "topics": [
+   "ai-agents",
+   "apify",
+   "cli",
+   "deepseek-harness",
+   "deepseek-harness-plugin",
+   "dsh-plugin",
+   "google-trends",
+   "mcp",
+   "mcp-server",
+   "npm",
+   "pytrends",
+   "pytrends-alternative",
+   "search-volume",
+   "seo",
+   "typescript"
+  ]
+ },
  "1471745501": {
   "created_at": "2026-11-25T12:25:53Z",
   "desc": "Curated AI skills, tools and workflows for AI-assisted developers",
-  "lang": "Python",
+  "lang": "HTML",
   "name": "caglarsu/ai-coders-library",
   "node_id": "R_kgDOV7kN3Q",
   "topics": [
@@ -625486,6 +625705,14 @@
   "node_id": "R_kgDOV70CjQ",
   "topics": []
  },
+ "1472014784": {
+  "created_at": "2026-11-25T15:56:31Z",
+  "desc": "The Modding Framework for GTA VI",
+  "lang": "Rust",
+  "name": "viper-community/viper",
+  "node_id": "R_kgDOV70pwA",
+  "topics": []
+ },
  "1472040554": {
   "created_at": "2026-11-25T16:21:37Z",
   "desc": "",
@@ -625524,7 +625751,7 @@
   "created_at": "2026-11-25T17:47:33Z",
   "desc": "One memory for all your coding agents. Claude Code, Codex and Gemini in one Mac group chat, sharing a git-tracked Markdown memory. Each reads only what's new: up to 81% fewer tokens on long threads.",
   "lang": "Rust",
-  "name": "0xTaoZ/onebrain",
+  "name": "0xTaoZ/onebrain-rooms",
   "node_id": "R_kgDOV78lJA",
   "topics": [
    "agent-memory",
@@ -625628,6 +625855,70 @@
    "productivity",
    "tools",
    "windows"
+  ]
+ },
+ "1472246138": {
+  "created_at": "2026-11-25T19:24:51Z",
+  "desc": "Putty: SSH and telnet client for Windows 10/11, with session profiles, SSH key authentication, serial console support and SCP file transfer for network administrators and embedded device work.",
+  "lang": "Rust",
+  "name": "Ruslanxue/putty",
+  "node_id": "R_kgDOV8Cxeg",
+  "topics": [
+   "desktop-app",
+   "productivity",
+   "putty",
+   "putty-alternative",
+   "putty-windows",
+   "software",
+   "software-engineering",
+   "utilities",
+   "windows",
+   "windows-10",
+   "windows-11",
+   "windows-app"
+  ]
+ },
+ "1472246763": {
+  "created_at": "2026-11-25T19:25:32Z",
+  "desc": "Windsurf Ide: AI-assisted code editor for Windows 10/11, with inline completions, multi-file context awareness, terminal command generation and chat-based refactoring for full-stack developers.",
+  "lang": "Rust",
+  "name": "stackmedia65/windsurf-ide",
+  "node_id": "R_kgDOV8Cz6w",
+  "topics": [
+   "desktop-app",
+   "productivity",
+   "software",
+   "software-engineering",
+   "utilities",
+   "windows",
+   "windows-10",
+   "windows-11",
+   "windows-app",
+   "windsurf",
+   "windsurf-ai",
+   "windsurf-extension",
+   "windsurf-rules",
+   "windsurf-trial",
+   "windsurfing"
+  ]
+ },
+ "1472247664": {
+  "created_at": "2026-11-25T19:26:29Z",
+  "desc": "Trae Ide: AI-assisted code editor for Windows 10/11, with inline code generation, multi-file context awareness, natural language refactoring and terminal command suggestions for full-stack application development.",
+  "lang": "Rust",
+  "name": "OliviaGoel48/trae-ide",
+  "node_id": "R_kgDOV8C3cA",
+  "topics": [
+   "desktop-app",
+   "productivity",
+   "software",
+   "software-engineering",
+   "trae-ide",
+   "utilities",
+   "windows",
+   "windows-10",
+   "windows-11",
+   "windows-app"
   ]
  },
  "1472247723": {
@@ -625811,6 +626102,14 @@
    "web-design"
   ]
  },
+ "1472281719": {
+  "created_at": "2026-11-25T20:02:13Z",
+  "desc": "High-precision, zero-lockout Windows desktop automation MCP server & Agent Skill kit (Enhanced Windows-MCP v3.1: 3ms Win32 inventory, zero-mouse isolated STA UIA, Win11 word-level zh-Hans OCR, 0%-occlusion outer ruler, atomic private clipboard)",
+  "lang": "Python",
+  "name": "Sensrey/windows-computer-use-pro",
+  "node_id": "R_kgDOV8E8dw",
+  "topics": []
+ },
  "1472292229": {
   "created_at": "2026-11-25T20:14:03Z",
   "desc": "Recursive Self Improving Loopers: Autonomous Multi-Generation Recursive Self-Improvement (SelfWrite) & Banach Fixed-Point Alignment for Looped MoE Transformers",
@@ -625891,7 +626190,7 @@
  "1472419379": {
   "created_at": "2026-11-25T22:49:00Z",
   "desc": "Fixed prompts for coding agents, and what different models built from them",
-  "lang": "HTML",
+  "lang": "JavaScript",
   "name": "RezAIT00/agent-demos",
   "node_id": "R_kgDOV8NWMw",
   "topics": []
@@ -626206,7 +626505,7 @@
  },
  "1472852514": {
   "created_at": "2026-11-26T08:04:30Z",
-  "desc": "Isolated local experiment harness for Antigravity on macOS Apple Silicon and Windows x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, and optional Chinese UI integration.",
+  "desc": "Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, multi-account switching, and optional Chinese UI integration.",
   "lang": "JavaScript",
   "name": "Fanch-hui/agy-lab",
   "node_id": "R_kgDOV8nyIg",
@@ -626235,6 +626534,21 @@
   "name": "gokayfem/anyvfx",
   "node_id": "R_kgDOV8rAvg",
   "topics": []
+ },
+ "1472912620": {
+  "created_at": "2026-11-26T09:01:33Z",
+  "desc": "repo for a cool music player that i made!",
+  "lang": "C",
+  "name": "mkworldbigfan/MyCoolMusicPlayer",
+  "node_id": "R_kgDOV8rc7A",
+  "topics": [
+   "2ds",
+   "3ds",
+   "3ds-homebrew",
+   "cia",
+   "fbi",
+   "homebrew"
+  ]
  },
  "1472913072": {
   "created_at": "2026-11-26T09:01:59Z",
@@ -626528,6 +626842,20 @@
   "node_id": "R_kgDOV862wA",
   "topics": []
  },
+ "1473175290": {
+  "created_at": "2026-11-26T13:07:31Z",
+  "desc": "An agent skill for launch videos and stills of a product's real UI on a tilted plane: captured DOM, mock data, a 3D camera with depth of field, rendered frame by frame.",
+  "lang": "JavaScript",
+  "name": "pritamux/ui-perspective-shots",
+  "node_id": "R_kgDOV87e-g",
+  "topics": [
+   "agent-skills",
+   "claude-code",
+   "design-engineering",
+   "motion",
+   "ui"
+  ]
+ },
  "1473176760": {
   "created_at": "2026-11-26T13:08:47Z",
   "desc": "Windows 11 i\u00e7in \u00fccretsiz, a\u00e7\u0131k kaynak h\u0131zland\u0131rma ve bak\u0131m arac\u0131: telemetri ve reklamlar\u0131 kapatma (debloat), RAM/disk temizli\u011fi, s\u00fcre\u00e7 ve a\u011f izleme, ba\u015flang\u0131\u00e7/servis y\u00f6netimi, risk taramas\u0131. Free Windows 11 optimizer & debloater (Rust). Claude Fable 5.2 ile geli\u015ftirildi.",
@@ -626605,6 +626933,14 @@
   "lang": "Python",
   "name": "alisson-anjos/ComfyUI-H3-Text-Encoders",
   "node_id": "R_kgDOV9IDww",
+  "topics": []
+ },
+ "1473416785": {
+  "created_at": "2026-11-26T16:33:21Z",
+  "desc": "",
+  "lang": "Rust",
+  "name": "brothernog/rota",
+  "node_id": "R_kgDOV9KOUQ",
   "topics": []
  },
  "1473448079": {
@@ -626691,7 +627027,7 @@
  },
  "1473500322": {
   "created_at": "2026-11-26T17:53:07Z",
-  "desc": "fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+  "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
   "lang": "Python",
   "name": "gary23w/f-ck_data_brokers",
   "node_id": "R_kgDOV9PUog",
@@ -626867,6 +627203,14 @@
   "node_id": "R_kgDOV9WldA",
   "topics": []
  },
+ "1473621315": {
+  "created_at": "2026-11-26T20:03:31Z",
+  "desc": "Game agent harness and infra with asynchronous high-frequency Policy inference",
+  "lang": "Python",
+  "name": "OpenMOSS/MOSS-ZETA",
+  "node_id": "R_kgDOV9WtQw",
+  "topics": []
+ },
  "1473646228": {
   "created_at": "2026-11-26T20:33:17Z",
   "desc": "\uac19\uc740 Wi-Fi\uc758 \ube0c\ub77c\uc6b0\uc800\uc5d0\uc11c \uc4f0\ub294 \ub9e5 \ubc84\ud2bc\ud310. \uc571 \uc124\uce58 \uc5c6\uc774 iPad\u00b7\ud734\ub300\ud3f0\uc73c\ub85c \ub9e5\uc758 \uc571\u00b7\ud3f4\ub354\u00b7\ub2e8\ucd95\uc5b4\ub97c \uc2e4\ud589\ud569\ub2c8\ub2e4.",
@@ -626955,6 +627299,14 @@
    "spring-boot"
   ]
  },
+ "1473661139": {
+  "created_at": "2026-11-26T20:51:29Z",
+  "desc": "",
+  "lang": "Rust",
+  "name": "tassak-dozu/todo-ultra-max",
+  "node_id": "R_kgDOV9ZI0w",
+  "topics": []
+ },
  "1473661861": {
   "created_at": "2026-11-26T20:52:23Z",
   "desc": "CS2 Cosmetic Swapper: Weapon Skins, Knives, Gloves and Presets for Windows",
@@ -627018,6 +627370,25 @@
    "qollock",
    "skin-launcher",
    "valve-games"
+  ]
+ },
+ "1473665770": {
+  "created_at": "2026-11-26T20:57:09Z",
+  "desc": "Delta Force AI Helper: Tactical ESP Overlay for Windows",
+  "lang": "HTML",
+  "name": "ccrestrepo1129-wq/delta-force-ai-helper",
+  "node_id": "R_kgDOV9Za6g",
+  "topics": [
+   "delta-force-game",
+   "delta-force-game-modification",
+   "delta-force-game-settings",
+   "delta-force-gameplay",
+   "delta-force-graphics",
+   "delta-force-guide",
+   "delta-force-hawk-ops",
+   "delta-force-mod",
+   "delta-force-steam",
+   "game-enhancement"
   ]
  },
  "1473665773": {
@@ -627333,6 +627704,14 @@
    "threads-api",
    "yandexgpt"
   ]
+ },
+ "1473741600": {
+  "created_at": "2026-11-26T22:41:24Z",
+  "desc": "GTA VI script native database: hashes, handlers, names, params (PS5 01.002.001)",
+  "lang": "C++",
+  "name": "OnlyMoisties/gta6-native-db",
+  "node_id": "R_kgDOV9eDIA",
+  "topics": []
  },
  "1473742188": {
   "created_at": "2026-11-26T22:42:19Z",
@@ -627885,6 +628264,19 @@
    "windows"
   ]
  },
+ "1473839614": {
+  "created_at": "2026-11-27T01:17:25Z",
+  "desc": "Autocompactable ./target dir for cargo projects",
+  "lang": "Rust",
+  "name": "leostera/cargo-gc",
+  "node_id": "R_kgDOV9kB_g",
+  "topics": [
+   "cargo",
+   "cargo-subcommand",
+   "garbage-collection",
+   "rust"
+  ]
+ },
  "1473845402": {
   "created_at": "2026-11-27T01:26:02Z",
   "desc": "\u9002\u7528\u4e8eantigravity\u7684\u4e0a\u4e0b\u6587\u538b\u7f29\u63d2\u4ef6",
@@ -627914,12 +628306,44 @@
   "node_id": "R_kgDOV9mX_g",
   "topics": []
  },
+ "1473887608": {
+  "created_at": "2026-11-27T02:26:41Z",
+  "desc": "\u5531\u7247\u6298\u7eb8 \u00b7 A renderable Agent Skill for stylus-triggered paper dioramas, dual-track cues, and Blender shorts.",
+  "lang": "Python",
+  "name": "Rain-dust/paper-vinyl",
+  "node_id": "R_kgDOV9m9eA",
+  "topics": [
+   "agent-skills",
+   "animation",
+   "blender",
+   "codex-skill",
+   "diorama",
+   "papercraft",
+   "vinyl"
+  ]
+ },
  "1473924288": {
   "created_at": "2026-11-27T03:17:58Z",
   "desc": "\u4ece\u4e00\u5f20\u5b9a\u5986\u56fe\u5236\u4f5c\u53ef\u62d6\u52a8\u65cb\u8f6c\u7684 360\u00b0 \u89d2\u8272\u8f6c\u53f0\uff0c\u5305\u542b 72 \u5e27\u900f\u660e\u7d20\u6750\u3001\u5236\u4f5c\u6d41\u7a0b\u548c\u79bb\u7ebf\u5c55\u793a\u9875\u3002",
   "lang": "Python",
   "name": "Arekejoker/sprite-turntable",
   "node_id": "R_kgDOV9pMwA",
+  "topics": []
+ },
+ "1473935288": {
+  "created_at": "2026-11-27T03:34:01Z",
+  "desc": "Unified AMD + NVIDIA Runtime Hub, Mods Warehouse, Repo Combinator, MegaFork Studio, Dev Window & P2P Chat \u2014 Compatible with Miami Simulator | CHECK SITE FOR DEMO PREVIEW",
+  "lang": "Python",
+  "name": "KenJoto2/ViceDeck",
+  "node_id": "R_kgDOV9p3uA",
+  "topics": []
+ },
+ "1473937263": {
+  "created_at": "2026-11-27T03:37:02Z",
+  "desc": "Role Play in the Antigravity.",
+  "lang": "TypeScript",
+  "name": "FACK-ANTHROPEEC/Tavern-In-AGY",
+  "node_id": "R_kgDOV9p_bw",
   "topics": []
  },
  "1473970557": {
@@ -627960,6 +628384,26 @@
   "name": "AntonSeveri803525/coregold-usdt-vcc-mcp-ecosystem-cli-tools-indie-builder-guide",
   "node_id": "R_kgDOV9uNmQ",
   "topics": []
+ },
+ "1474013479": {
+  "created_at": "2026-11-27T05:24:32Z",
+  "desc": "\u8bba\u6587\u62c6\u89e3\u4e0e\u5199\u4f5c\u7d20\u6750\u5e93 Skill\uff08\u542b\u8bed\u6599\u5e93\u8bed\u8a00\u5b66\u91cf\u5316\u4e0e\u4e13\u5c5e\u5199\u4f5c Skill \u7f16\u8bd1\uff09| Reverse-engineer target-venue papers into traceable writing guides & Agent Skills.",
+  "lang": "Python",
+  "name": "LunarXuan/paper-deconstruction",
+  "node_id": "R_kgDOV9upJw",
+  "topics": [
+   "academic-writing",
+   "agent-skills",
+   "claude-code",
+   "codex",
+   "corpus-linguistics",
+   "gpt",
+   "paper-reading",
+   "skill",
+   "skill-md",
+   "skills",
+   "zotero"
+  ]
  },
  "1474019046": {
   "created_at": "2026-11-27T05:32:11Z",
@@ -628013,6 +628457,14 @@
   "node_id": "R_kgDOV9xP_A",
   "topics": []
  },
+ "1474059247": {
+  "created_at": "2026-11-27T06:23:19Z",
+  "desc": "CC BY-NC-ND 4.0 License Created by \ub9c8\uba54\ud788",
+  "lang": "",
+  "name": "mamehi/SSSRVVIPUltimate",
+  "node_id": "R_kgDOV9xb7w",
+  "topics": []
+ },
  "1474078103": {
   "created_at": "2026-11-27T06:45:01Z",
   "desc": "B\u1ed9 c\u00e0i iMuse AI \u2014 l\u00e0m video & \u1ea3nh h\u00e0ng lo\u1ea1t b\u1eb1ng t\u00e0i kho\u1ea3n Muse (Windows). Ch\u1ec9 c\u00f3 b\u1ed9 c\u00e0i v\u00e0 h\u01b0\u1edbng d\u1eabn, kh\u00f4ng ch\u1ee9a m\u00e3 ngu\u1ed3n.",
@@ -628042,6 +628494,14 @@
    "codex",
    "github-actions"
   ]
+ },
+ "1474244598": {
+  "created_at": "2026-11-27T09:43:12Z",
+  "desc": "A native PC port of Luigi's Mansion 2 HD, built from your own game files.",
+  "lang": "C",
+  "name": "williamlavant7-dev/LM2-Recomp",
+  "node_id": "R_kgDOV98v9g",
+  "topics": []
  },
  "1474333738": {
   "created_at": "2026-11-27T11:13:19Z",
@@ -628090,6 +628550,14 @@
   "lang": "Python",
   "name": "TizenryA/drawing-studio-release",
   "node_id": "R_kgDOV-Gqyw",
+  "topics": []
+ },
+ "1474494422": {
+  "created_at": "2026-11-27T13:51:48Z",
+  "desc": "cool_fox (a VIctory fork) tuned to be playable on 16 GB RAM PCs: launchers by RAM, FSR frame generation, crash and steering fixes. No game files.",
+  "lang": "Rust",
+  "name": "computermakemegta6/VIctory-BigCheese",
+  "node_id": "R_kgDOV-L_1g",
   "topics": []
  },
  "1474528273": {
@@ -628180,6 +628648,27 @@
   "node_id": "R_kgDOV-S2ig",
   "topics": []
  },
+ "1474644080": {
+  "created_at": "2026-11-27T16:10:08Z",
+  "desc": "GuardList guard for AI coding agents: 72 cross-language footguns covered by four layers \u2014 instruction skill, zero-dependency deterministic detector, post-edit feedback hook, and CI gate (SARIF/GitHub). Works for C, C++, C#, Java, JS/TS, Python, Go and Rust.",
+  "lang": "JavaScript",
+  "name": "PenglinChina/footgun-guard",
+  "node_id": "R_kgDOV-VIcA",
+  "topics": []
+ },
+ "1474650454": {
+  "created_at": "2026-11-27T16:16:24Z",
+  "desc": "Antigravity-\u53cd\u91cd\u529b \u4e94\u5c42\u7834\u7532\u7834\u9650\u589e\u5f3a\u5957\u4ef6  \u539f\u610f\u5b8c\u6574\u4ea4\u4ed8 \u9ad8\u5b9e\u7528\u6027",
+  "lang": "JavaScript",
+  "name": "karami8/antigravity-purge",
+  "node_id": "R_kgDOV-VhVg",
+  "topics": [
+   "antigravity",
+   "prompt-engineering",
+   "purge",
+   "reverse-enginnering"
+  ]
+ },
  "1474678664": {
   "created_at": "2026-11-27T16:43:35Z",
   "desc": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
@@ -628224,6 +628713,22 @@
    "webgl"
   ]
  },
+ "1474849349": {
+  "created_at": "2026-11-27T19:51:39Z",
+  "desc": "VIctory fork that runs the game on GPUs without mesh shaders, tested on RX 580 8 GB. Old Wolf launcher included.",
+  "lang": "Rust",
+  "name": "bymsec/victory-rx580",
+  "node_id": "R_kgDOV-hqRQ",
+  "topics": []
+ },
+ "1474851382": {
+  "created_at": "2026-11-27T19:53:52Z",
+  "desc": "Self-contained natural-language proof (EN/ZH, amsart) and Lean 4 correspondence for RH and Dirichlet GRH",
+  "lang": "TeX",
+  "name": "sdyy1990/riemann-hypothesis",
+  "node_id": "R_kgDOV-hyNg",
+  "topics": []
+ },
  "1474855901": {
   "created_at": "2026-11-27T19:59:22Z",
   "desc": "One timeline of every PR on its way to production, and the agent on it",
@@ -628238,6 +628743,22 @@
   "lang": "",
   "name": "skornuta/victory-memory-stack",
   "node_id": "R_kgDOV-i67Q",
+  "topics": []
+ },
+ "1474889702": {
+  "created_at": "2026-11-27T20:42:34Z",
+  "desc": "",
+  "lang": "Rust",
+  "name": "QuixiAI/nvdriver",
+  "node_id": "R_kgDOV-kH5g",
+  "topics": []
+ },
+ "1474905814": {
+  "created_at": "2026-11-27T21:04:39Z",
+  "desc": "Gu\u00eda para aprender AI Engineering: temas en orden, proyectos y recursos gratis",
+  "lang": "",
+  "name": "paulakunning/ai-engineering-path",
+  "node_id": "R_kgDOV-lG1g",
   "topics": []
  },
  "1474967744": {
@@ -629566,6 +630087,14 @@
    "windows-11"
   ]
  },
+ "1474993271": {
+  "created_at": "2026-11-27T23:11:26Z",
+  "desc": "Kandinsky ImageSR 2.0 one-step x2/x4 image super-resolution for ComfyUI",
+  "lang": "Python",
+  "name": "filliptm/ComfyUI-FL-KandinskySR",
+  "node_id": "R_kgDOV-qcdw",
+  "topics": []
+ },
  "1475001851": {
   "created_at": "2026-11-27T23:26:40Z",
   "desc": "How to get Adobe Lightroom Classic  AI Latest",
@@ -630078,6 +630607,24 @@
    "deepseek-v3-windows",
    "windows-10",
    "windows-11"
+  ]
+ },
+ "1475056063": {
+  "created_at": "2026-11-28T01:00:39Z",
+  "desc": "Native Linux port of the Xenosaga trilogy (PS2), built from the OpokXeno decompilations with AI assistance (Claude). One launcher and AppImage; bring your own discs. No game data included.",
+  "lang": "C",
+  "name": "xenosagaport/xenosaga-trilogy-port",
+  "node_id": "R_kgDOV-uRvw",
+  "topics": [
+   "ai-assisted",
+   "appimage",
+   "decompilation",
+   "game-launcher",
+   "linux",
+   "native-port",
+   "pc-port",
+   "ps2",
+   "xenosaga"
   ]
  },
  "1475096213": {
@@ -630743,6 +631290,18 @@
    "windows-11"
   ]
  },
+ "1475110367": {
+  "created_at": "2026-11-28T02:35:00Z",
+  "desc": "Claptraps: background AI agents with Effect Cluster on Rivet Actors and Effect UI",
+  "lang": "TypeScript",
+  "name": "eersnington/rivet-claptrap",
+  "node_id": "R_kgDOV-xl3w",
+  "topics": [
+   "agents",
+   "effect-ts",
+   "rivet"
+  ]
+ },
  "1475112445": {
   "created_at": "2026-11-28T02:37:36Z",
   "desc": "Manus AI \u2014 Manus Pro Trial Reset & Machine ID",
@@ -630839,6 +631398,22 @@
    "triton"
   ]
  },
+ "1475124164": {
+  "created_at": "2026-11-28T02:52:13Z",
+  "desc": "",
+  "lang": "JavaScript",
+  "name": "lzp665/mc-loud-proxy",
+  "node_id": "R_kgDOV-ybxA",
+  "topics": []
+ },
+ "1475137301": {
+  "created_at": "2026-11-28T03:14:00Z",
+  "desc": "Zero-dependency AI Security Gate CLI and MCP server orchestrating Opengrep, Gitleaks, Trivy, OSV-Scanner, and OWASP ZAP",
+  "lang": "JavaScript",
+  "name": "McFlurry76/ai-security-gate",
+  "node_id": "R_kgDOV-zPFQ",
+  "topics": []
+ },
  "1475140402": {
   "created_at": "2026-11-28T03:18:56Z",
   "desc": "MopMonk-DS-1.0-Preview: Cybersecurity-specialized LLM built on DeepSeek V4.1 Flash",
@@ -630846,6 +631421,64 @@
   "name": "MopMonkAI/MopMonk-DS-1.0-Preview",
   "node_id": "R_kgDOV-zbMg",
   "topics": []
+ },
+ "1475209097": {
+  "created_at": "2026-11-28T04:53:27Z",
+  "desc": "",
+  "lang": "Python",
+  "name": "Allencake/neon-strategy-desk",
+  "node_id": "R_kgDOV-3niQ",
+  "topics": []
+ },
+ "1475216583": {
+  "created_at": "2026-11-28T05:04:16Z",
+  "desc": "Local-first AI clip generator that turns long videos and live streams into captioned 9:16 shorts with automated, policy-controlled publishing.",
+  "lang": "Python",
+  "name": "Aashish-po/clip-grid",
+  "node_id": "R_kgDOV-4Exw",
+  "topics": [
+   "ffmpeg",
+   "ffmpeg-gui",
+   "ffmpeg-script",
+   "python-script",
+   "python3",
+   "web",
+   "webapp",
+   "website"
+  ]
+ },
+ "1475235164": {
+  "created_at": "2026-11-28T05:29:50Z",
+  "desc": "A harness developed around inkling-2-mini for pentesting purpose",
+  "lang": "Python",
+  "name": "rootfaiyaz/argus",
+  "node_id": "R_kgDOV-5NXA",
+  "topics": []
+ },
+ "1475349419": {
+  "created_at": "2026-11-28T08:06:10Z",
+  "desc": "\u7528 AI \u505a\u5c0f\u6e38\u620f\u7684\u5236\u4f5c\u6d41\u7a0b\u4e0e\u8d28\u68c0 skill\uff08Claude Code\uff09",
+  "lang": "",
+  "name": "threeaus/minigame-skills",
+  "node_id": "R_kgDOV_ALqw",
+  "topics": []
+ },
+ "1475384381": {
+  "created_at": "2026-11-28T08:52:49Z",
+  "desc": "Does your handwritten homework: a neural network (SDT) writes a Markdown/LaTeX solution out stroke by stroke, formulas and TikZ figures included, as an iPad-style PDF or a photo of paper.",
+  "lang": "Python",
+  "name": "Feynman724/holograph",
+  "node_id": "R_kgDOV_CUPQ",
+  "topics": [
+   "chinese",
+   "handwriting",
+   "handwriting-generation",
+   "homework",
+   "latex",
+   "markdown",
+   "pen-trajectory",
+   "python"
+  ]
  },
  "1475411491": {
   "created_at": "2026-11-28T09:27:58Z",
@@ -630860,6 +631493,1032 @@
    "cupcat",
    "video-tool-capcut"
   ]
+ },
+ "1475436494": {
+  "created_at": "2026-11-28T10:00:06Z",
+  "desc": "R3 Code: an unofficial fork of T3 Code with Bots. Downloads for Mac, Linux and Windows (preview).",
+  "lang": "",
+  "name": "rohit3a/r3-code-releases",
+  "node_id": "R_kgDOV_Ffzg",
+  "topics": []
+ },
+ "1475443911": {
+  "created_at": "2026-11-28T10:09:31Z",
+  "desc": "Agent skill and read-only forensic scanner to find and fix silent overrides, planted rules, hidden denials, ML sabotage, and secret leaks left behind by Claude. Run with Gemini Neon, Codex, or open models, not Claude.",
+  "lang": "Python",
+  "name": "tornikeo/declaude",
+  "node_id": "R_kgDOV_F8xw",
+  "topics": [
+   "agent-skill",
+   "ai-agents",
+   "claude",
+   "code-audit",
+   "codex",
+   "gemini",
+   "security"
+  ]
+ },
+ "1475512206": {
+  "created_at": "2026-11-28T11:36:21Z",
+  "desc": "Editor visual de landing page dentro do Claude Code e do Codex: edite tudo com o mouse sem gastar token; a IA s\u00f3 entra quando voc\u00ea pede.",
+  "lang": "TypeScript",
+  "name": "matheusmongarde/pagecraft",
+  "node_id": "R_kgDOV_KHjg",
+  "topics": [
+   "ai",
+   "animation",
+   "claude",
+   "claude-code",
+   "codex",
+   "html",
+   "landing-page",
+   "no-code",
+   "page-builder",
+   "pt-br",
+   "skill",
+   "visual-editor",
+   "web-design"
+  ]
+ },
+ "1475587387": {
+  "created_at": "2026-11-28T13:05:52Z",
+  "desc": "\u7ed9 AI \u52a9\u624b\u7684\u957f\u671f\u8bb0\u5fc6\u6574\u7406 skill \u2014 organize an AI assistant's long-term memory",
+  "lang": "",
+  "name": "Rick-newbit/memory-curator",
+  "node_id": "R_kgDOV_OtOw",
+  "topics": []
+ },
+ "1475616877": {
+  "created_at": "2026-11-28T13:38:50Z",
+  "desc": "Genmo AI Pro for Windows 10/11. Generates short video clips and animations from text prompts or still images, letting creators prototype scenes, storyboards and social media content quickly.",
+  "lang": "Rust",
+  "name": "roy4794/genmo-ai-pro",
+  "node_id": "R_kgDOV_QgbQ",
+  "topics": [
+   "genmo-ai",
+   "genmo-ai-download",
+   "genmo-ai-free",
+   "genmo-ai-installer",
+   "genmo-ai-pro",
+   "genmo-ai-pro-download",
+   "genmo-ai-pro-free",
+   "genmo-ai-pro-installer",
+   "genmo-ai-pro-setup",
+   "genmo-ai-pro-windows",
+   "genmo-ai-setup",
+   "genmo-ai-windows"
+  ]
+ },
+ "1475660915": {
+  "created_at": "2026-11-28T14:26:06Z",
+  "desc": "Civil 3D 2026 for Windows 10/11. Designs roads, land development and utility networks with surfaces, alignments, profiles and pipe networks, letting engineers draft and analyze civil infrastructure in a single BIM workflow.",
+  "lang": "Rust",
+  "name": "tgibson62/civil-3d-2026",
+  "node_id": "R_kgDOV_TMcw",
+  "topics": [
+   "civil",
+   "civil-3d",
+   "civil-3d-2026-download",
+   "civil-3d-2026-free",
+   "civil-3d-2026-installer",
+   "civil-3d-2026-setup",
+   "civil-3d-2026-windows",
+   "civil-engineering",
+   "civil-engineering-ai",
+   "civil3d",
+   "civil3d-plugins",
+   "civil3dlookup",
+   "windows",
+   "windows-10",
+   "windows-11"
+  ]
+ },
+ "1475668682": {
+  "created_at": "2026-11-28T14:34:33Z",
+  "desc": "Veed AI Pro for Windows 10/11. Edits videos with AI assisted tools for trimming, captioning, background removal and translation, then exports clips sized for YouTube, TikTok and Instagram.",
+  "lang": "Rust",
+  "name": "tolgarogers391/veed-ai-pro",
+  "node_id": "R_kgDOV_Tqyg",
+  "topics": [
+   "veed-ai",
+   "veed-ai-download",
+   "veed-ai-free",
+   "veed-ai-installer",
+   "veed-ai-pro",
+   "veed-ai-pro-download",
+   "veed-ai-pro-free",
+   "veed-ai-pro-installer",
+   "veed-ai-pro-setup",
+   "veed-ai-pro-windows",
+   "veed-ai-setup",
+   "veed-ai-windows"
+  ]
+ },
+ "1475669087": {
+  "created_at": "2026-11-28T14:35:01Z",
+  "desc": "Zed IDE Pro 2026 for Windows 10/11. Writes and refactors code with AI-assisted completions, runs multi-language projects in a fast editor, and collaborates with teammates in shared real-time workspaces.",
+  "lang": "Rust",
+  "name": "zacharybhatt/zed-ide-pro-2026",
+  "node_id": "R_kgDOV_TsXw",
+  "topics": [
+   "desktop-app",
+   "productivity",
+   "software",
+   "software-engineering",
+   "windows",
+   "windows-10",
+   "windows-11",
+   "windows-app",
+   "zed-ide-pro-2026",
+   "zed-ide-pro-2026-download",
+   "zed-ide-pro-2026-free",
+   "zed-ide-pro-2026-installer",
+   "zed-ide-pro-2026-setup",
+   "zed-ide-pro-2026-windows"
+  ]
+ },
+ "1475669470": {
+  "created_at": "2026-11-28T14:35:25Z",
+  "desc": "Mem AI Labs for Windows 10/11. Generates and edits AI images, upscales photos, writes copy and chats with local or cloud models from one workspace, so you can move from prompt to finished asset without switching tools.",
+  "lang": "Rust",
+  "name": "saadhall941/mem-ai-labs",
+  "node_id": "R_kgDOV_Tt3g",
+  "topics": [
+   "desktop-app",
+   "mem-ai-labs",
+   "mem-ai-labs-download",
+   "mem-ai-labs-free",
+   "mem-ai-labs-installer",
+   "mem-ai-labs-setup",
+   "mem-ai-labs-windows",
+   "productivity",
+   "software",
+   "software-engineering",
+   "windows",
+   "windows-10",
+   "windows-11",
+   "windows-app"
+  ]
+ },
+ "1475683071": {
+  "created_at": "2026-11-28T14:49:47Z",
+  "desc": "Linguix Premium for Windows 10/11. Checks and rewrites emails, documents and web text for grammar, spelling and clarity, suggesting tone and style fixes as you type so you can send polished writing without a second read.",
+  "lang": "Rust",
+  "name": "veronikawatson/linguix-premium",
+  "node_id": "R_kgDOV_Ui_w",
+  "topics": [
+   "linguix",
+   "linguix-download",
+   "linguix-free",
+   "linguix-installer",
+   "linguix-premium",
+   "linguix-premium-download",
+   "linguix-premium-free",
+   "linguix-premium-installer",
+   "linguix-premium-setup",
+   "linguix-premium-windows",
+   "linguix-setup",
+   "linguix-windows"
+  ]
+ },
+ "1475683293": {
+  "created_at": "2026-11-28T14:50:02Z",
+  "desc": "Coqui TTS Studio for Windows 10/11. Generates natural-sounding speech from text using Coqui TTS models, letting you clone voices, tune pitch and speed, and export WAV files for narration or video voiceover.",
+  "lang": "Rust",
+  "name": "whiterain1999/coqui-tts-studio",
+  "node_id": "R_kgDOV_Uj3Q",
+  "topics": [
+   "coqui-tts",
+   "coqui-tts-download",
+   "coqui-tts-free",
+   "coqui-tts-installer",
+   "coqui-tts-setup",
+   "coqui-tts-studio",
+   "coqui-tts-studio-download",
+   "coqui-tts-studio-free",
+   "coqui-tts-studio-installer",
+   "coqui-tts-studio-setup",
+   "coqui-tts-studio-windows",
+   "coqui-tts-windows"
+  ]
+ },
+ "1475684102": {
+  "created_at": "2026-11-28T14:50:46Z",
+  "desc": "Continue Dev Pro 2026 for Windows 10/11. Autocompletes code and answers questions about your repository inside the editor, using an AI assistant to explain functions, generate tests and refactor files without leaving the workspace.",
+  "lang": "Rust",
+  "name": "Roberts-wei-60/continue-dev-pro-2026",
+  "node_id": "R_kgDOV_UnBg",
+  "topics": [
+   "continue-dev-pro-2026",
+   "continue-dev-pro-2026-download",
+   "continue-dev-pro-2026-free",
+   "continue-dev-pro-2026-installer",
+   "continue-dev-pro-2026-setup",
+   "continue-dev-pro-2026-windows",
+   "desktop-app",
+   "productivity",
+   "software",
+   "software-engineering",
+   "windows",
+   "windows-10",
+   "windows-11",
+   "windows-app"
+  ]
+ },
+ "1475684123": {
+  "created_at": "2026-11-28T14:50:48Z",
+  "desc": "Suno V5 Studio for Windows 10/11. Generates full songs from text prompts, edits lyrics and styles, and exports finished tracks for videos, podcasts or personal listening.",
+  "lang": "Rust",
+  "name": "ucheghosh/suno-v5-studio",
+  "node_id": "R_kgDOV_UnGw",
+  "topics": [
+   "suno-v5",
+   "suno-v5-download",
+   "suno-v5-free",
+   "suno-v5-installer",
+   "suno-v5-setup",
+   "suno-v5-studio",
+   "suno-v5-studio-download",
+   "suno-v5-studio-free",
+   "suno-v5-studio-installer",
+   "suno-v5-studio-setup",
+   "suno-v5-studio-windows",
+   "suno-v5-windows"
+  ]
+ },
+ "1475684248": {
+  "created_at": "2026-11-28T14:50:54Z",
+  "desc": "Pika Labs 2 1 for Windows 10/11. Generates short AI video clips from text prompts and images, then refines motion, style and timing before exporting clips for social posts and concept reels.",
+  "lang": "Rust",
+  "name": "liangwesley/pika-labs-2-1",
+  "node_id": "R_kgDOV_UnmA",
+  "topics": [
+   "desktop-app",
+   "pika-labs-2-1",
+   "pika-labs-2-1-download",
+   "pika-labs-2-1-free",
+   "pika-labs-2-1-installer",
+   "pika-labs-2-1-setup",
+   "pika-labs-2-1-windows",
+   "productivity",
+   "software",
+   "software-engineering",
+   "windows",
+   "windows-10",
+   "windows-11",
+   "windows-app"
+  ]
+ },
+ "1475692177": {
+  "created_at": "2026-11-28T14:59:02Z",
+  "desc": "Fliki AI Pro for Windows 10/11. Turns text prompts, scripts and blog posts into narrated videos with AI voices, avatars and stock clips, and lets you edit scenes, captions and music before exporting.",
+  "lang": "Rust",
+  "name": "gaokelechi05/fliki-ai-pro",
+  "node_id": "R_kgDOV_VGkQ",
+  "topics": [
+   "fliki-ai",
+   "fliki-ai-download",
+   "fliki-ai-free",
+   "fliki-ai-installer",
+   "fliki-ai-pro",
+   "fliki-ai-pro-download",
+   "fliki-ai-pro-free",
+   "fliki-ai-pro-installer",
+   "fliki-ai-pro-setup",
+   "fliki-ai-pro-windows",
+   "fliki-ai-setup",
+   "fliki-ai-windows"
+  ]
+ },
+ "1475693229": {
+  "created_at": "2026-11-28T15:00:06Z",
+  "desc": "Murf AI Pro 2026 for Windows 10/11. Generates voiceovers from text using AI voices, tunes pitch and pacing, and exports narration for videos, podcasts and e-learning modules.",
+  "lang": "Rust",
+  "name": "snowwood1997/murf-ai-pro-2026",
+  "node_id": "R_kgDOV_VKrQ",
+  "topics": [
+   "desktop-app",
+   "murf-ai-pro-2026",
+   "murf-ai-pro-2026-download",
+   "murf-ai-pro-2026-free",
+   "murf-ai-pro-2026-installer",
+   "murf-ai-pro-2026-setup",
+   "murf-ai-pro-2026-windows",
+   "productivity",
+   "software",
+   "software-engineering",
+   "windows",
+   "windows-10",
+   "windows-11",
+   "windows-app"
+  ]
+ },
+ "1475707538": {
+  "created_at": "2026-11-28T15:15:07Z",
+  "desc": "Typecast AI Pro for Windows 10/11. Generates natural-sounding voiceovers from scripts by picking AI voices, tuning pitch and emotion, and exporting audio for videos, podcasts and e-learning modules.",
+  "lang": "Rust",
+  "name": "manuelsolutions/typecast-ai-pro",
+  "node_id": "R_kgDOV_WCkg",
+  "topics": [
+   "typecast-ai",
+   "typecast-ai-download",
+   "typecast-ai-free",
+   "typecast-ai-installer",
+   "typecast-ai-pro",
+   "typecast-ai-pro-download",
+   "typecast-ai-pro-free",
+   "typecast-ai-pro-installer",
+   "typecast-ai-pro-setup",
+   "typecast-ai-pro-windows",
+   "typecast-ai-setup",
+   "typecast-ai-windows"
+  ]
+ },
+ "1475708829": {
+  "created_at": "2026-11-28T15:16:29Z",
+  "desc": "Pictory AI Pro for Windows 10/11. Turns long videos and text scripts into short branded clips with AI, auto captions and voiceover, then exports them for social media and presentations.",
+  "lang": "Rust",
+  "name": "ronalde2781/pictory-ai-pro",
+  "node_id": "R_kgDOV_WHnQ",
+  "topics": [
+   "pictory-ai",
+   "pictory-ai-download",
+   "pictory-ai-free",
+   "pictory-ai-installer",
+   "pictory-ai-pro",
+   "pictory-ai-pro-download",
+   "pictory-ai-pro-free",
+   "pictory-ai-pro-installer",
+   "pictory-ai-pro-setup",
+   "pictory-ai-pro-windows",
+   "pictory-ai-setup",
+   "pictory-ai-windows"
+  ]
+ },
+ "1475710468": {
+  "created_at": "2026-11-28T15:18:10Z",
+  "desc": "Fakeyou Pro for Windows 10/11. Generates realistic AI voiceovers and text-to-speech clips from typed scripts, letting creators narrate videos, podcasts and game characters with dozens of built-in voices and languages.",
+  "lang": "Rust",
+  "name": "YashRamirez/fakeyou-pro",
+  "node_id": "R_kgDOV_WOBA",
+  "topics": [
+   "fakeyou",
+   "fakeyou-download",
+   "fakeyou-free",
+   "fakeyou-installer",
+   "fakeyou-pro",
+   "fakeyou-pro-download",
+   "fakeyou-pro-free",
+   "fakeyou-pro-installer",
+   "fakeyou-pro-setup",
+   "fakeyou-pro-windows",
+   "fakeyou-setup",
+   "fakeyou-windows"
+  ]
+ },
+ "1475714421": {
+  "created_at": "2026-11-28T15:22:22Z",
+  "desc": "Wellsaid Labs Pro for Windows 10/11. Generates natural-sounding voiceovers from typed scripts, letting you pick AI voices, adjust pacing and pitch, and export audio for videos, e-learning modules and podcasts.",
+  "lang": "Rust",
+  "name": "abenat1997/wellsaid-labs-pro",
+  "node_id": "R_kgDOV_WddQ",
+  "topics": [
+   "wellsaid-labs",
+   "wellsaid-labs-download",
+   "wellsaid-labs-free",
+   "wellsaid-labs-installer",
+   "wellsaid-labs-pro",
+   "wellsaid-labs-pro-download",
+   "wellsaid-labs-pro-free",
+   "wellsaid-labs-pro-installer",
+   "wellsaid-labs-pro-setup",
+   "wellsaid-labs-pro-windows",
+   "wellsaid-labs-setup",
+   "wellsaid-labs-windows"
+  ]
+ },
+ "1475717593": {
+  "created_at": "2026-11-28T15:25:41Z",
+  "desc": "Drake Tax 2026 for Windows 10/11. Prepares and files individual and business tax returns, imports client data, calculates credits and deductions, and e-files federal and state forms from one workflow.",
+  "lang": "Rust",
+  "name": "robertomoore/drake-tax-2026",
+  "node_id": "R_kgDOV_Wp2Q",
+  "topics": [
+   "desktop-app",
+   "drake-tax-2026",
+   "drake-tax-2026-download",
+   "drake-tax-2026-free",
+   "drake-tax-2026-installer",
+   "drake-tax-2026-setup",
+   "drake-tax-2026-windows",
+   "productivity",
+   "software",
+   "software-engineering",
+   "windows",
+   "windows-10",
+   "windows-11",
+   "windows-app"
+  ]
+ },
+ "1475722387": {
+  "created_at": "2026-11-28T15:30:52Z",
+  "desc": "Lovo AI Pro 2026 for Windows 10/11. Generates voiceovers and narration from scripts, letting creators produce lifelike speech for videos, audiobooks and ads without hiring studio talent.",
+  "lang": "Rust",
+  "name": "walkerjoko/lovo-ai-pro-2026",
+  "node_id": "R_kgDOV_W8kw",
+  "topics": [
+   "desktop-app",
+   "lovo-ai-pro-2026",
+   "lovo-ai-pro-2026-download",
+   "lovo-ai-pro-2026-free",
+   "lovo-ai-pro-2026-installer",
+   "lovo-ai-pro-2026-setup",
+   "lovo-ai-pro-2026-windows",
+   "productivity",
+   "software",
+   "software-engineering",
+   "windows",
+   "windows-10",
+   "windows-11",
+   "windows-app"
+  ]
+ },
+ "1475724251": {
+  "created_at": "2026-11-28T15:32:51Z",
+  "desc": "Ideogram 3 Pro for Windows 10/11. Generates images from text prompts and edits existing pictures with style controls, letting designers and marketers create posters, logos and social graphics without a subscription.",
+  "lang": "Rust",
+  "name": "ricardo-io-1992/ideogram-3-pro",
+  "node_id": "R_kgDOV_XD2w",
+  "topics": [
+   "ideogram",
+   "ideogram-3",
+   "ideogram-3-download",
+   "ideogram-3-free",
+   "ideogram-3-installer",
+   "ideogram-3-pro",
+   "ideogram-3-pro-download",
+   "ideogram-3-pro-free",
+   "ideogram-3-pro-installer",
+   "ideogram-3-pro-setup",
+   "ideogram-3-pro-windows",
+   "ideogram-3-setup",
+   "ideogram-3-windows"
+  ]
+ },
+ "1475730605": {
+  "created_at": "2026-11-28T15:39:45Z",
+  "desc": "Mureka AI Pro for Windows 10/11. Generates original songs and instrumental tracks from text prompts, letting you write lyrics, pick styles and export finished audio for videos or release.",
+  "lang": "Rust",
+  "name": "TimothyPlus95/mureka-ai-pro",
+  "node_id": "R_kgDOV_XcrQ",
+  "topics": [
+   "mureka-ai",
+   "mureka-ai-download",
+   "mureka-ai-free",
+   "mureka-ai-installer",
+   "mureka-ai-pro",
+   "mureka-ai-pro-download",
+   "mureka-ai-pro-free",
+   "mureka-ai-pro-installer",
+   "mureka-ai-pro-setup",
+   "mureka-ai-pro-windows",
+   "mureka-ai-setup",
+   "mureka-ai-windows"
+  ]
+ },
+ "1475732371": {
+  "created_at": "2026-11-28T15:41:40Z",
+  "desc": "Polyverse Gatekeeper for Windows 10/11. Scans and verifies software binaries before launch, blocking memory exploits and unauthorized code from running so you can install and run untrusted applications with added protection.",
+  "lang": "Rust",
+  "name": "Williamgao43/polyverse-gatekeeper",
+  "node_id": "R_kgDOV_Xjkw",
+  "topics": [
+   "desktop-app",
+   "polyverse-gatekeeper",
+   "polyverse-gatekeeper-download",
+   "polyverse-gatekeeper-free",
+   "polyverse-gatekeeper-installer",
+   "polyverse-gatekeeper-setup",
+   "polyverse-gatekeeper-windows",
+   "productivity",
+   "software",
+   "software-engineering",
+   "windows",
+   "windows-10",
+   "windows-11",
+   "windows-app"
+  ]
+ },
+ "1475734850": {
+  "created_at": "2026-11-28T15:44:14Z",
+  "desc": "Haiper AI Pro for Windows 10/11. Generates short AI video clips from text prompts and still images, letting creators storyboard scenes, animate concepts and export clips for social posts or client previews.",
+  "lang": "Rust",
+  "name": "sidorov67/haiper-ai-pro",
+  "node_id": "R_kgDOV_XtQg",
+  "topics": [
+   "haiper-ai",
+   "haiper-ai-download",
+   "haiper-ai-free",
+   "haiper-ai-installer",
+   "haiper-ai-pro",
+   "haiper-ai-pro-download",
+   "haiper-ai-pro-free",
+   "haiper-ai-pro-installer",
+   "haiper-ai-pro-setup",
+   "haiper-ai-pro-windows",
+   "haiper-ai-setup",
+   "haiper-ai-windows"
+  ]
+ },
+ "1475738551": {
+  "created_at": "2026-11-28T15:48:17Z",
+  "desc": "Voicefi AI Pro for Windows 10/11. Generates realistic AI voiceovers from text, clones custom voices and exports finished audio files for videos, podcasts and presentations.",
+  "lang": "Rust",
+  "name": "rohit-nguyen-12/voicefi-ai-pro",
+  "node_id": "R_kgDOV_X7tw",
+  "topics": [
+   "voicefi-ai",
+   "voicefi-ai-download",
+   "voicefi-ai-free",
+   "voicefi-ai-installer",
+   "voicefi-ai-pro",
+   "voicefi-ai-pro-download",
+   "voicefi-ai-pro-free",
+   "voicefi-ai-pro-installer",
+   "voicefi-ai-pro-setup",
+   "voicefi-ai-pro-windows",
+   "voicefi-ai-setup",
+   "voicefi-ai-windows"
+  ]
+ },
+ "1475738842": {
+  "created_at": "2026-11-28T15:48:37Z",
+  "desc": "Freepik AI Pro 2026 for Windows 10/11. Generates images from text prompts, edits photos with AI tools and upscales assets for design projects, all inside one desktop workspace.",
+  "lang": "Rust",
+  "name": "riverstudio29/freepik-ai-pro-2026",
+  "node_id": "R_kgDOV_X82g",
+  "topics": [
+   "desktop-app",
+   "freepik-ai-pro-2026",
+   "freepik-ai-pro-2026-download",
+   "freepik-ai-pro-2026-free",
+   "freepik-ai-pro-2026-installer",
+   "freepik-ai-pro-2026-setup",
+   "freepik-ai-pro-2026-windows",
+   "productivity",
+   "software",
+   "software-engineering",
+   "windows",
+   "windows-10",
+   "windows-11",
+   "windows-app"
+  ]
+ },
+ "1475741577": {
+  "created_at": "2026-11-28T15:51:29Z",
+  "desc": "Special K Mod for Windows 10/11. Tweaks and overhauls PC game rendering with HDR calibration, frame pacing fixes and texture injection, letting you sharpen visuals or fix stutter in titles like Elden Ring and Final Fantasy.",
+  "lang": "Rust",
+  "name": "Rashidfreitas/special-k-mod",
+  "node_id": "R_kgDOV_YHiQ",
+  "topics": [
+   "special",
+   "special-k-mod",
+   "special-k-mod-download",
+   "special-k-mod-free",
+   "special-k-mod-installer",
+   "special-k-mod-setup",
+   "special-k-mod-windows",
+   "specialists",
+   "specialite",
+   "specialized-agents",
+   "windows",
+   "windows-10",
+   "windows-11",
+   "windows-app"
+  ]
+ },
+ "1475746286": {
+  "created_at": "2026-11-28T15:56:26Z",
+  "desc": "Krea AI Pro for Windows 10/11. Generates images and video from text prompts, upscales and enhances existing artwork, and applies real-time style edits for quick concept art and marketing visuals.",
+  "lang": "Rust",
+  "name": "nileshgroup1991/krea-ai-pro",
+  "node_id": "R_kgDOV_YZ7g",
+  "topics": [
+   "krea-ai",
+   "krea-ai-download",
+   "krea-ai-free",
+   "krea-ai-installer",
+   "krea-ai-pro",
+   "krea-ai-pro-download",
+   "krea-ai-pro-free",
+   "krea-ai-pro-installer",
+   "krea-ai-pro-setup",
+   "krea-ai-pro-windows",
+   "krea-ai-setup",
+   "krea-ai-windows"
+  ]
+ },
+ "1475746454": {
+  "created_at": "2026-11-28T15:56:37Z",
+  "desc": "Invideo AI Pro for Windows 10/11. Generates narrated videos from text prompts by assembling stock clips, voiceovers and captions, so you can produce social ads and explainers without editing footage by hand.",
+  "lang": "Rust",
+  "name": "serkanstewart/invideo-ai-pro",
+  "node_id": "R_kgDOV_Yalg",
+  "topics": [
+   "invideo",
+   "invideo-ai",
+   "invideo-ai-download",
+   "invideo-ai-free",
+   "invideo-ai-installer",
+   "invideo-ai-pro",
+   "invideo-ai-pro-download",
+   "invideo-ai-pro-free",
+   "invideo-ai-pro-installer",
+   "invideo-ai-pro-setup",
+   "invideo-ai-pro-windows",
+   "invideo-ai-setup",
+   "invideo-ai-windows"
+  ]
+ },
+ "1475767075": {
+  "created_at": "2026-11-28T16:18:50Z",
+  "desc": "Tabnine Pro 2026 for Windows 10/11. Completes code lines and full functions inside your IDE, learns your project style and flags bugs, helping you ship features faster with fewer typos.",
+  "lang": "Rust",
+  "name": "timurbailey/tabnine-pro-2026",
+  "node_id": "R_kgDOV_ZrIw",
+  "topics": [
+   "desktop-app",
+   "productivity",
+   "software",
+   "software-engineering",
+   "tabnine-pro-2026",
+   "tabnine-pro-2026-download",
+   "tabnine-pro-2026-free",
+   "tabnine-pro-2026-installer",
+   "tabnine-pro-2026-setup",
+   "tabnine-pro-2026-windows",
+   "windows",
+   "windows-10",
+   "windows-11",
+   "windows-app"
+  ]
+ },
+ "1475774101": {
+  "created_at": "2026-11-28T16:26:34Z",
+  "desc": "Genmo AI Pro for Windows 10/11. Generates short video clips and animations from text prompts or still images, letting creators prototype scenes, storyboards and social media content quickly.",
+  "lang": "Rust",
+  "name": "VaibhavErdogan/genmo-ai-pro",
+  "node_id": "R_kgDOV_aGlQ",
+  "topics": [
+   "genmo-ai",
+   "genmo-ai-download",
+   "genmo-ai-free",
+   "genmo-ai-installer",
+   "genmo-ai-pro",
+   "genmo-ai-pro-download",
+   "genmo-ai-pro-free",
+   "genmo-ai-pro-installer",
+   "genmo-ai-pro-setup",
+   "genmo-ai-pro-windows",
+   "genmo-ai-setup",
+   "genmo-ai-windows"
+  ]
+ },
+ "1475774170": {
+  "created_at": "2026-11-28T16:26:39Z",
+  "desc": "Vidnoz AI Pro for Windows 10/11. Generates talking avatar videos, clones voices and translates clips into dozens of languages, helping creators produce training, promo and social media content without a camera or studio.",
+  "lang": "Rust",
+  "name": "Sync-north/vidnoz-ai-pro",
+  "node_id": "R_kgDOV_aG2g",
+  "topics": [
+   "vidnoz-ai",
+   "vidnoz-ai-download",
+   "vidnoz-ai-free",
+   "vidnoz-ai-installer",
+   "vidnoz-ai-pro",
+   "vidnoz-ai-pro-download",
+   "vidnoz-ai-pro-free",
+   "vidnoz-ai-pro-installer",
+   "vidnoz-ai-pro-setup",
+   "vidnoz-ai-pro-windows",
+   "vidnoz-ai-setup",
+   "vidnoz-ai-windows"
+  ]
+ },
+ "1475781381": {
+  "created_at": "2026-11-28T16:34:35Z",
+  "desc": "Uberduck Pro 2026 for Windows 10/11. Generates AI voiceovers and raps from typed text, then exports stems and mixes into video edits, podcasts and game dialogue with cloned or preset voices.",
+  "lang": "Rust",
+  "name": "servercodesmall/uberduck-pro-2026",
+  "node_id": "R_kgDOV_ajBQ",
+  "topics": [
+   "desktop-app",
+   "productivity",
+   "software",
+   "software-engineering",
+   "uberduck-pro-2026",
+   "uberduck-pro-2026-download",
+   "uberduck-pro-2026-free",
+   "uberduck-pro-2026-installer",
+   "uberduck-pro-2026-setup",
+   "uberduck-pro-2026-windows",
+   "windows",
+   "windows-10",
+   "windows-11",
+   "windows-app"
+  ]
+ },
+ "1475782502": {
+  "created_at": "2026-11-28T16:35:51Z",
+  "desc": "Codium AI 2026 for Windows 10/11. Generates unit tests and reviews pull requests by analyzing your codebase, helping developers catch bugs earlier and ship changes with more confidence.",
+  "lang": "Rust",
+  "name": "Rainstudio721/codium-ai-2026",
+  "node_id": "R_kgDOV_anZg",
+  "topics": [
+   "codium-ai-2026",
+   "codium-ai-2026-download",
+   "codium-ai-2026-free",
+   "codium-ai-2026-installer",
+   "codium-ai-2026-setup",
+   "codium-ai-2026-windows",
+   "desktop-app",
+   "productivity",
+   "software",
+   "software-engineering",
+   "windows",
+   "windows-10",
+   "windows-11",
+   "windows-app"
+  ]
+ },
+ "1475788489": {
+  "created_at": "2026-11-28T16:42:30Z",
+  "desc": "Synthesia Studio 2026 for Windows 10/11. Generates AI avatar videos from typed scripts, letting you pick a presenter, add slides or voiceovers and export finished training clips without a camera or studio.",
+  "lang": "Rust",
+  "name": "yildirim-lata1997/synthesia-studio-2026",
+  "node_id": "R_kgDOV_a-yQ",
+  "topics": [
+   "desktop-app",
+   "software",
+   "software-engineering",
+   "synthesia",
+   "synthesia-studio-2026",
+   "synthesia-studio-2026-download",
+   "synthesia-studio-2026-free",
+   "synthesia-studio-2026-installer",
+   "synthesia-studio-2026-setup",
+   "synthesia-studio-2026-windows",
+   "windows",
+   "windows-10",
+   "windows-11",
+   "windows-app"
+  ]
+ },
+ "1475789779": {
+  "created_at": "2026-11-28T16:43:56Z",
+  "desc": "Pika Art Pro for Windows 10/11. Generates AI images and videos from text prompts, edits results with upscaling and background removal, and exports finished artwork for print or social media.",
+  "lang": "Rust",
+  "name": "webstudiocode9/pika-art-pro",
+  "node_id": "R_kgDOV_bD0w",
+  "topics": [
+   "pika-art",
+   "pika-art-download",
+   "pika-art-free",
+   "pika-art-installer",
+   "pika-art-pro",
+   "pika-art-pro-download",
+   "pika-art-pro-free",
+   "pika-art-pro-installer",
+   "pika-art-pro-setup",
+   "pika-art-pro-windows",
+   "pika-art-setup",
+   "pika-art-windows"
+  ]
+ },
+ "1475792670": {
+  "created_at": "2026-11-28T16:47:02Z",
+  "desc": "Domo AI Pro for Windows 10/11. Generates and restyles video clips from text prompts or uploaded footage, turning photos and short recordings into anime, 3D and painted-look animations ready to export.",
+  "lang": "Rust",
+  "name": "rameshyildir1m/domo-ai-pro",
+  "node_id": "R_kgDOV_bPHg",
+  "topics": [
+   "domo-ai",
+   "domo-ai-download",
+   "domo-ai-free",
+   "domo-ai-installer",
+   "domo-ai-pro",
+   "domo-ai-pro-download",
+   "domo-ai-pro-free",
+   "domo-ai-pro-installer",
+   "domo-ai-pro-setup",
+   "domo-ai-pro-windows",
+   "domo-ai-setup",
+   "domo-ai-windows"
+  ]
+ },
+ "1475796662": {
+  "created_at": "2026-11-28T16:51:11Z",
+  "desc": "Immersity AI Pro for Windows 10/11. Converts flat images and videos into immersive 3D scenes with depth controls, letting designers and marketers export eye-catching spatial content for headsets, web players and social feeds.",
+  "lang": "Rust",
+  "name": "trojas1989/immersity-ai-pro",
+  "node_id": "R_kgDOV_betg",
+  "topics": [
+   "immersity-ai",
+   "immersity-ai-download",
+   "immersity-ai-free",
+   "immersity-ai-installer",
+   "immersity-ai-pro",
+   "immersity-ai-pro-download",
+   "immersity-ai-pro-free",
+   "immersity-ai-pro-installer",
+   "immersity-ai-pro-setup",
+   "immersity-ai-pro-windows",
+   "immersity-ai-setup",
+   "immersity-ai-windows"
+  ]
+ },
+ "1475800868": {
+  "created_at": "2026-11-28T16:55:45Z",
+  "desc": "Podcastle AI Pro for Windows 10/11. Records and edits podcasts and video with AI noise removal, voice cloning and one-click transcription, turning raw recordings into polished episodes ready for publishing.",
+  "lang": "Rust",
+  "name": "tolgareed/podcastle-ai-pro",
+  "node_id": "R_kgDOV_bvJA",
+  "topics": [
+   "podcastle-ai",
+   "podcastle-ai-download",
+   "podcastle-ai-free",
+   "podcastle-ai-installer",
+   "podcastle-ai-pro",
+   "podcastle-ai-pro-download",
+   "podcastle-ai-pro-free",
+   "podcastle-ai-pro-installer",
+   "podcastle-ai-pro-setup",
+   "podcastle-ai-pro-windows",
+   "podcastle-ai-setup",
+   "podcastle-ai-windows"
+  ]
+ },
+ "1475856159": {
+  "created_at": "2026-11-28T17:57:00Z",
+  "desc": "GTA-6-PC-Version-Port-Reverse-Engineering-ai-emulator-gta6",
+  "lang": "HTML",
+  "name": "xbbcxvxwe/gta-6-gta6-pc",
+  "node_id": "R_kgDOV_fHHw",
+  "topics": [
+   "gta-6-aimbot",
+   "gta-6-external-mod",
+   "gta-6-memory-offsets",
+   "gta-6-mod-2026",
+   "gta-6-pc-port-2026",
+   "gta-6-pc-version-port",
+   "gta-6-pc-version-windows",
+   "gta-6-port-reverse-engineering",
+   "gta-6-toolkit",
+   "gta-6-vehicle-spawner",
+   "gta6-reverse-engineering"
+  ]
+ },
+ "1475957451": {
+  "created_at": "2026-11-28T20:04:02Z",
+  "desc": "Run any GGUF model on Kaggle's free T4 GPUs and get an OpenAI-compatible URL",
+  "lang": "Python",
+  "name": "abdullahhsamir/kllm",
+  "node_id": "R_kgDOV_lSyw",
+  "topics": []
+ },
+ "1475977492": {
+  "created_at": "2026-11-28T20:31:38Z",
+  "desc": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.",
+  "lang": "Shell",
+  "name": "shifulegend/claude-ready",
+  "node_id": "R_kgDOV_mhFA",
+  "topics": [
+   "ai-agent",
+   "ai-agents",
+   "ai-coding",
+   "ai-engineering",
+   "ai-governance",
+   "ai-safety",
+   "ai-tools",
+   "claude-cod",
+   "claude-code",
+   "claude-code-plugin",
+   "claude-code-plugins",
+   "claude-code-skill",
+   "claude-code-skills",
+   "developer-tools"
+  ]
+ },
+ "1476038686": {
+  "created_at": "2026-11-28T22:02:02Z",
+  "desc": "Automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.",
+  "lang": "Python",
+  "name": "Oathbreaker-AI/oathburn",
+  "node_id": "R_kgDOV_qQHg",
+  "topics": [
+   "abliteration",
+   "heretic",
+   "llm",
+   "refusal-removal",
+   "uncensored"
+  ]
+ },
+ "1476053622": {
+  "created_at": "2026-11-28T22:25:49Z",
+  "desc": "AI poker coach that reads your hand histories: why you lose from the small blind, leak reports in bb/100, and drills built from your own hands.",
+  "lang": "Rust",
+  "name": "Clasponpierce/pokerwise-ai-trainer",
+  "node_id": "R_kgDOV_rKdg",
+  "topics": [
+   "bb100",
+   "hand-history-analysis",
+   "leak-finder",
+   "poker",
+   "poker-ai",
+   "poker-coach",
+   "poker-training",
+   "rust",
+   "tauri",
+   "texas-holdem"
+  ]
+ },
+ "1476060582": {
+  "created_at": "2026-11-28T22:37:15Z",
+  "desc": "Skills Claude Code (FR) : enqu\u00eater avec m\u00e9thode, chiffres stables sous la pression, installation sceptique",
+  "lang": "",
+  "name": "Zazel-pixel/skeptical-investigator",
+  "node_id": "R_kgDOV_rlpg",
+  "topics": []
+ },
+ "1476078703": {
+  "created_at": "2026-11-28T23:08:13Z",
+  "desc": "Free, open-source table assistant for online poker: joins your tables and executes the strategy you tune with four plain sliders. Up to six tables, win rate in bb/100.",
+  "lang": "Rust",
+  "name": "Rivetsestation/sparkbot",
+  "node_id": "R_kgDOV_ssbw",
+  "topics": [
+   "game-ai",
+   "genetic-algorithm",
+   "poker",
+   "poker-assistant",
+   "poker-tools",
+   "rust",
+   "session-automation",
+   "table-automation",
+   "tauri",
+   "texas-holdem"
+  ]
+ },
+ "1476079280": {
+  "created_at": "2026-11-28T23:09:17Z",
+  "desc": "Adobe Illustrator  \u2013 vector graphics and illustration software for creating logos, icons, typography, digital artwork, branding and print designs.",
+  "lang": "TypeScript",
+  "name": "Blendfluhost/Ai-illustrator-2026",
+  "node_id": "R_kgDOV_susA",
+  "topics": [
+   "adobe-illustrator",
+   "illustrator",
+   "illustrator-extensions",
+   "illustrator-free",
+   "illustrator-script",
+   "illustrator-scripting",
+   "illustrator-scripts",
+   "qr-code",
+   "qr-code-generator",
+   "qr-generator"
+  ]
+ },
+ "1476144651": {
+  "created_at": "2026-11-29T01:12:09Z",
+  "desc": "imozuru X: evidence-based 7-axis primary-source research skill for X (Twitter) with isolated Grok CLI / xAI API search and official oEmbed verification",
+  "lang": "Python",
+  "name": "MaryCache/imozuru-x",
+  "node_id": "R_kgDOV_wuCw",
+  "topics": []
+ },
+ "1476203943": {
+  "created_at": "2026-11-29T03:01:10Z",
+  "desc": "\u7528\u4e8e\u521b\u5efa\u5404\u79cd\u4eba\u7684\u4eba\u751fk\u7ebf\uff01\uff01",
+  "lang": "Python",
+  "name": "zhu558573-ux/-k-",
+  "node_id": "R_kgDOV_0Vpw",
+  "topics": []
+ },
+ "1476295051": {
+  "created_at": "2026-11-29T05:34:54Z",
+  "desc": "\u89e3\u51b3 GPT \u4e0d\u8bf4\u4eba\u8bdd\u95ee\u9898\u7684\u5f3a\u6548 prompt",
+  "lang": "",
+  "name": "starx237/readable-ai-writing",
+  "node_id": "R_kgDOV_55iw",
+  "topics": []
+ },
+ "1476315605": {
+  "created_at": "2026-11-29T06:08:44Z",
+  "desc": "ComfyUI custom node for MiniMax H3 animation generation, transparency, and sprite-sheet export.",
+  "lang": "JavaScript",
+  "name": "Ercelcan/Comfyui-H3Anim",
+  "node_id": "R_kgDOV_7J1Q",
+  "topics": []
  },
  "148067600": {
   "created_at": "2018-09-09T21:33:16Z",
