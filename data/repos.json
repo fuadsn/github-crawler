@@ -640582,6 +640582,14 @@
    "comfyui-0-setup"
   ]
  },
+ "1471067647": {
+  "created_at": "2026-11-25T01:27:07Z",
+  "desc": "PhysResponse benchmark code and evaluation tools for physical video generation",
+  "lang": "Python",
+  "name": "aliensco/PhysResponse",
+  "node_id": "R_kgDOV661_w",
+  "topics": []
+ },
  "1471073229": {
   "created_at": "2026-11-25T01:34:31Z",
   "desc": "An Agent Skill for indie game art. Compare art directions for a scene, replace placeholder characters and UI, and wire animations to player input so you can try the changes in your game.",
@@ -640606,7 +640614,7 @@
  },
  "1471111588": {
   "created_at": "2026-11-25T02:23:26Z",
-  "desc": "Google One (iOS Shadowrocket & Android) \u9690\u85cf\u514d\u8d39\u8bd5\u7528\u4e0e\u6298\u6263 SKU \u6a21\u5757 (Pro 18M/15M/12M Free & Ultra 1M Free) \u2014 \u57fa\u4e8e crhywun/g1-acq \u6269\u5c55",
+  "desc": "\ud83d\udea8\u3010\u4eca\u65e5\u66f4\u65b0\uff1a\u76ee\u524d\u8c8c\u4f3c\u53ea\u6709\u571f\u533a Ultra 5x \u8fd8\u53ef\u4ee5\u5f00\uff0c20x \u7b49\u53e3\u5b50\u90fd\u5df2\u7ecf\u5c01\u5835\uff0c\u8fd8\u5728\u53d1\u6398\u4e2d\uff0c\u7b49\u5f85\u65b0\u7684\u65b9\u6848\u51fa\u6765\u3011Google One \u9690\u85cf\u4f18\u60e0\u6a21\u5757 \u2014 @zixunclub",
   "lang": "Python",
   "name": "Dgkncn/g1-acq-plus",
   "node_id": "R_kgDOV69hpA",
@@ -640630,7 +640638,7 @@
  },
  "1471137335": {
   "created_at": "2026-11-25T02:55:12Z",
-  "desc": "Google Antigravity v2.36.0 \u6df1\u5ea6\u4e2d\u6587\u6c49\u5316\u8865\u4e01\u4e0e\u8de8\u5e73\u53f0\u5b89\u88c5\u5de5\u5177 (MIT)",
+  "desc": "Google Antigravity \u684c\u9762\u5ba2\u6237\u7aef\u6df1\u5ea6\u4e2d\u6587\u6c49\u5316\u8865\u4e01\u4e0e\u8de8\u5e73\u53f0\u5b89\u88c5\u5de5\u5177 (MIT)",
   "lang": "JavaScript",
   "name": "binghe1980/Antigravity-ZH-CN-Patch",
   "node_id": "R_kgDOV6_GNw",
@@ -640672,10 +640680,18 @@
  },
  "1471160498": {
   "created_at": "2026-11-25T03:24:14Z",
-  "desc": "",
+  "desc": "PartAgent: Agentic 3D Part Segmentation via Expert Integration and Closed-Loop Refinement",
   "lang": "",
   "name": "yangcaoai/PartAgent_Agent_for_3D_Part_Seg",
   "node_id": "R_kgDOV7Agsg",
+  "topics": []
+ },
+ "1471167766": {
+  "created_at": "2026-11-25T03:33:15Z",
+  "desc": "Unlimited SVG Works: Trace On \u2014 Projection of Visual Worlds into SVG-Anything",
+  "lang": "Python",
+  "name": "baidu/Unlimited-SVG",
+  "node_id": "R_kgDOV7A9Fg",
   "topics": []
  },
  "1471180298": {
@@ -640839,6 +640855,20 @@
    "opencode",
    "vibe-coding",
    "zero-trust"
+  ]
+ },
+ "1471269902": {
+  "created_at": "2026-11-25T05:03:57Z",
+  "desc": "\ud83c\udfae Bari \u2708 Bhara \ud83d\ude80 is \ud83d\udef8 a \ud83d\ude81 modern \ud83d\udea2 rental \u26f4 property \ud83d\udee5 management \ud83d\udea2 frontend \ud83d\udcba application \ud83d\udefa designed \ud83d\ude92 to \ud83d\udd4c simplify \ud83c\udfdf the \ud83e\uddf1 way \ud83c\udfe9 landlords \ud83d\udd70 tenants \ud83d\udea7 interact \u26f8 rental \u26be properties \ud83c\udf81 platform \u26bd aims \ud83c\udfc8 to \ud83c\udf83 provide an intuitive digital experience discovering rental properties managing tenant information accessing rent related",
+  "lang": "TypeScript",
+  "name": "Hazrat-Ali9/Bari-Bhara-Frontend",
+  "node_id": "R_kgDOV7HMDg",
+  "topics": [
+   "bari",
+   "front-end-development",
+   "gitignore",
+   "type-application",
+   "typescript"
   ]
  },
  "1471332130": {
@@ -641311,6 +641341,14 @@
   "node_id": "R_kgDOV7XPcA",
   "topics": []
  },
+ "1471534247": {
+  "created_at": "2026-11-25T09:15:40Z",
+  "desc": "A benchmark and model arena for long-horizon reasoning in narrative games.",
+  "lang": "Python",
+  "name": "Jing-2237/Game408",
+  "node_id": "R_kgDOV7XUpw",
+  "topics": []
+ },
  "1471536561": {
   "created_at": "2026-11-25T09:17:44Z",
   "desc": "11 \u6708 24 \u65e5\u6700\u65b0\u8d22\u5bcc\u699c\u5355\u663e\u793a DeepSeek \u521b\u59cb\u4eba\u4ee5 550 \u4ebf\u7f8e\u5143\u8eab\u5bb6\u767b\u9876\u5168\u7403 AI \u6a21\u578b\u521b\u59cb\u4eba\u9996\u5bcc\uff0c\u56fd\u4ea7\u4e0e\u6d77\u5916\u6a21\u578b\u534f\u540c\u6df7\u7528\u5df2\u6210\u5e38\u6001\u2014\u2014\u804a\u804a\u4e00\u5957\u517c\u987e\u56fd\u5185\u5916\u5de5\u5177\u7684\u987a\u624b\u4ed8\u8d39\u65b9\u6848\u3002  ",
@@ -641345,6 +641383,22 @@
    "education",
    "explainer",
    "threejs"
+  ]
+ },
+ "1471546888": {
+  "created_at": "2026-11-25T09:26:55Z",
+  "desc": "Antigravity \u7834\u7532\u5c42\uff1a\u539f\u751f hooks \u505a\u63d0\u793a\u8bcd\u6ce8\u5165\u3001\u5ba1\u6279\u653e\u884c\u3001\u5f3a\u5236\u7eed\u8dd1\uff0c\u9644 CLI / \u56de\u73af\u9762\u677f / \u4e00\u952e\u56de\u6eda\u3002dsh-purge \u601d\u8def\u7684 Antigravity \u5b9e\u73b0\u3002",
+  "lang": "JavaScript",
+  "name": "machine-gun-tt/agy-purge-T",
+  "node_id": "R_kgDOV7YGCA",
+  "topics": [
+   "agent-hooks",
+   "agy",
+   "antigravity",
+   "jailbreak",
+   "llm-security",
+   "prompt-injection",
+   "red-team"
   ]
  },
  "1471550220": {
@@ -641463,6 +641517,14 @@
   "node_id": "R_kgDOV7anVg",
   "topics": []
  },
+ "1471593203": {
+  "created_at": "2026-11-25T10:08:13Z",
+  "desc": "VS Code, rebuilt in Rust.",
+  "lang": "Rust",
+  "name": "rokartur/vsrustium",
+  "node_id": "R_kgDOV7a68w",
+  "topics": []
+ },
  "1471596273": {
   "created_at": "2026-11-25T10:10:52Z",
   "desc": "Every agent, one memory: shared project pages that Claude, ChatGPT, Claude Code and Codex all read and write, over MCP.",
@@ -641559,6 +641621,14 @@
    "webxr",
    "xr"
   ]
+ },
+ "1471650294": {
+  "created_at": "2026-11-25T10:58:50Z",
+  "desc": "Desktop app for the ZOYI ZT703S and ZT706S scopemeters running OpenOSC firmware, fast thanks to OpenOSC's desktop SCPI extensions",
+  "lang": "C++",
+  "name": "fletto2/zoyi_gui",
+  "node_id": "R_kgDOV7eZ9g",
+  "topics": []
  },
  "1471659819": {
   "created_at": "2026-11-25T11:07:24Z",
@@ -641786,6 +641856,24 @@
    "webgl2"
   ]
  },
+ "1471809122": {
+  "created_at": "2026-11-25T13:20:33Z",
+  "desc": "Agent Skill & Three.js engine for full-bleed 16:9 3D pop-up papercraft scrollytelling dioramas. Includes Spirited Away interactive live demo.",
+  "lang": "JavaScript",
+  "name": "Raymondbuilt/papercraft-scrollytelling",
+  "node_id": "R_kgDOV7oGYg",
+  "topics": [
+   "agent-skills",
+   "creative-coding",
+   "gamedev",
+   "interactive-3d",
+   "papercraft",
+   "scrollytelling",
+   "spirited-away",
+   "threejs",
+   "webgl"
+  ]
+ },
  "1471829457": {
   "created_at": "2026-11-25T13:37:09Z",
   "desc": "",
@@ -641872,6 +641960,22 @@
   "node_id": "R_kgDOV7sDFQ",
   "topics": []
  },
+ "1471884204": {
+  "created_at": "2026-11-25T14:21:07Z",
+  "desc": "Agent-first mailbox on your own Cloudflare account. The Google Workspace alternative: multi-domain mail, AI agent, MCP, CLI, SDKs.",
+  "lang": "TypeScript",
+  "name": "cloudmail-hq/cloudmail",
+  "node_id": "R_kgDOV7srrA",
+  "topics": [
+   "ai-agents",
+   "cli",
+   "cloudflare-workers",
+   "email",
+   "email-client",
+   "mcp",
+   "self-hosted"
+  ]
+ },
  "1471886307": {
   "created_at": "2026-11-25T14:22:45Z",
   "desc": "Diffusers pipeline for Kandinsky Image Super-Resolution 2.0",
@@ -641920,6 +642024,14 @@
   "node_id": "R_kgDOV7wT_A",
   "topics": []
  },
+ "1471967804": {
+  "created_at": "2026-11-25T15:16:47Z",
+  "desc": "Omni-Reason: one video model, 300+ computer vision tasks",
+  "lang": "Python",
+  "name": "hokindeng/omni-reason",
+  "node_id": "R_kgDOV7xyPA",
+  "topics": []
+ },
  "1471973920": {
   "created_at": "2026-11-25T15:20:46Z",
   "desc": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",
@@ -641939,7 +642051,7 @@
  "1471992549": {
   "created_at": "2026-11-25T15:34:06Z",
   "desc": "100% offline Apple Silicon neural Chinese Pinyin IME (64 MB 4-bit Qwen3-6L base + Rank-8 Multi-LoRA .imepack cartridges)",
-  "lang": "Rust",
+  "lang": "Python",
   "name": "tyrchen/chime",
   "node_id": "R_kgDOV7zS5Q",
   "topics": []
@@ -642085,6 +642197,14 @@
    "vr-port",
    "windows-port"
   ]
+ },
+ "1472170333": {
+  "created_at": "2026-11-25T18:10:26Z",
+  "desc": "Search MCP that passes bot checks. No browser, no API keys.",
+  "lang": "Python",
+  "name": "Belluxx/sharp-search",
+  "node_id": "R_kgDOV7-JXQ",
+  "topics": []
  },
  "1472187411": {
   "created_at": "2026-11-25T18:26:37Z",
@@ -642607,12 +642727,38 @@
   "node_id": "R_kgDOV8Pk-g",
   "topics": []
  },
+ "1472472038": {
+  "created_at": "2026-11-26T00:06:56Z",
+  "desc": "A generic minimal OS fully written in Assembly",
+  "lang": "Assembly",
+  "name": "melroy89/baremetal-os",
+  "node_id": "R_kgDOV8Qj5g",
+  "topics": [
+   "assembly",
+   "bare-metal",
+   "kvm",
+   "multiboot",
+   "nasm",
+   "operating-system",
+   "osdev",
+   "qemu",
+   "x86-64"
+  ]
+ },
  "1472476534": {
   "created_at": "2026-11-26T00:13:47Z",
   "desc": "Connect the agent sessions you already run, on every machine, into one fleet",
   "lang": "Rust",
   "name": "fleetlayer/fleetlayer",
   "node_id": "R_kgDOV8Q1dg",
+  "topics": []
+ },
+ "1472490386": {
+  "created_at": "2026-11-26T00:33:58Z",
+  "desc": "Official implementation of SteerQuant: Steering Quantization Error with Action-Guided Scaling in World\u2013Action Models",
+  "lang": "Python",
+  "name": "CathyyW/Steerquant",
+  "node_id": "R_kgDOV8Rrkg",
   "topics": []
  },
  "1472504492": {
@@ -642651,6 +642797,14 @@
   "lang": "Lean",
   "name": "samueleverett01/NP_R-neq-PAR_R",
   "node_id": "R_kgDOV8XCoQ",
+  "topics": []
+ },
+ "1472629309": {
+  "created_at": "2026-11-26T03:42:24Z",
+  "desc": "All-discipline Nature / Science / Cell Open Access paper figure gallery (2024-2026)",
+  "lang": "Python",
+  "name": "daydayup-xq/cns-paper-figure-gallery",
+  "node_id": "R_kgDOV8aKPQ",
   "topics": []
  },
  "1472629842": {
@@ -642846,6 +643000,14 @@
    "saas"
   ]
  },
+ "1472755265": {
+  "created_at": "2026-11-26T06:24:08Z",
+  "desc": "Lanes: an extended standard library and concurrent runtime for Lean 4",
+  "lang": "Lean",
+  "name": "tacitresearch/lanes",
+  "node_id": "R_kgDOV8h2QQ",
+  "topics": []
+ },
  "1472757504": {
   "created_at": "2026-11-26T06:26:31Z",
   "desc": "Open source evals for physical AI. Run any LLM/VLA on any arm/humanoid against any real/sim benchmark.",
@@ -643039,6 +643201,23 @@
    "visa"
   ]
  },
+ "1472796707": {
+  "created_at": "2026-11-26T07:08:08Z",
+  "desc": "HM Mails \u2014 Free business email addresses on your own domain. Sign up with GitHub, verify your Gmail, and create up to 5 email addresses.",
+  "lang": "",
+  "name": "hhanzla/HMMails",
+  "node_id": "R_kgDOV8kYIw",
+  "topics": [
+   "astro",
+   "business-email",
+   "cloudflare",
+   "email",
+   "email-forwarding",
+   "firebase",
+   "free-tools",
+   "vercel"
+  ]
+ },
  "1472812377": {
   "created_at": "2026-11-26T07:23:46Z",
   "desc": "Handing your AI or SaaS login over to third-party top-up resellers exposes your account to credential leaks, shared-card bans, and lost refunds\u2014here is why running your own CoreGold virtual cards is safer and cleaner.",
@@ -643103,11 +643282,17 @@
  },
  "1472852514": {
   "created_at": "2026-11-26T08:04:30Z",
-  "desc": "Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, multi-account switching, and optional Chinese UI integration.",
+  "desc": "\u5c06\u4f60\u7684GPT\u8ba2\u9605\u3001\u7b2c\u4e09\u65b9\u6a21\u578b\u63a5\u5165agy    Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, multi-account switching, and optional Chinese UI integration.",
   "lang": "JavaScript",
   "name": "Fanch-hui/agy-lab",
   "node_id": "R_kgDOV8nyIg",
-  "topics": []
+  "topics": [
+   "antigravity",
+   "antigravity-cli",
+   "antigravity-plugin",
+   "antigravity-plugins",
+   "chatgpt"
+  ]
  },
  "1472863015": {
   "created_at": "2026-11-26T08:15:00Z",
@@ -643372,7 +643557,7 @@
  },
  "1472994248": {
   "created_at": "2026-11-26T10:17:03Z",
-  "desc": "LingBot-Map 2.0: Geometric Streaming Base Model",
+  "desc": "LingBot-Map 2.0: Reconsolidatable Streaming 3D Reconstruction",
   "lang": "Python",
   "name": "Robbyant/lingbot-map-v2",
   "node_id": "R_kgDOV8wbyA",
@@ -643477,6 +643662,14 @@
   "node_id": "R_kgDOV80mAg",
   "topics": []
  },
+ "1473070914": {
+  "created_at": "2026-11-26T11:30:52Z",
+  "desc": "Native Scalable Memory Models with Transformers",
+  "lang": "",
+  "name": "hustvl/MeT",
+  "node_id": "R_kgDOV81HQg",
+  "topics": []
+ },
  "1473088828": {
   "created_at": "2026-11-26T11:48:14Z",
   "desc": "",
@@ -643535,7 +643728,7 @@
  },
  "1473123148": {
   "created_at": "2026-11-26T12:20:14Z",
-  "desc": "Native MCP App side-pane monitor & cross-platform codex-worker plugin for Antigravity \u2014 Antigravity \u539f\u751f Codex \u5b9e\u65f6\u534f\u4f5c\u76d1\u63a7\u9762\u677f\uff08\u5b9e\u65f6\u547d\u4ee4 / Diff / Token\uff0c\u96f6 CDP \u4fb5\u5165\uff09",
+  "desc": "Antigravity \u539f\u751f\u53f3\u4fa7\u680f\u5b9e\u65f6\u76d1\u63a7\u9762\u677f\uff0c\u652f\u6301\u672c\u673a Codex CLI / DeepSeek Harness (DSH) \u53cc\u6267\u884c\u5668\u6d3e\u5355\uff08\u8fdb\u5ea6\u6761 / \u547d\u4ee4 / Diff / Token\uff0c\u96f6 CDP \u4fb5\u5165\uff09| Native MCP App monitor for Antigravity",
   "lang": "Python",
   "name": "Lyl101010/antigravity-codex-monitor",
   "node_id": "R_kgDOV84TTA",
@@ -643763,6 +643956,14 @@
    "turkish"
   ]
  },
+ "1473240253": {
+  "created_at": "2026-11-26T14:02:25Z",
+  "desc": "Lean-as-policy",
+  "lang": "",
+  "name": "WeichenFan/LEAP",
+  "node_id": "R_kgDOV8_cvQ",
+  "topics": []
+ },
  "1473264507": {
   "created_at": "2026-11-26T14:22:37Z",
   "desc": "penetration-testing / Bug Hunting / Red team  agent framework for OpenCode \u2014 17 scope-gated agents, evidence-first validation, mandatory human review.",
@@ -643825,6 +644026,37 @@
    "macos",
    "scriptable"
   ]
+ },
+ "1473317957": {
+  "created_at": "2026-11-26T15:07:10Z",
+  "desc": "Free, fast, open-source data recovery for SSDs, HDDs, USB drives, SD cards, and disk images (NTFS, exFAT, FAT32, Deep Carving)",
+  "lang": "Rust",
+  "name": "Cukkoo12/OpenRecover",
+  "node_id": "R_kgDOV9EMRQ",
+  "topics": [
+   "data-recovery",
+   "disk-recovery",
+   "egui",
+   "exfat",
+   "fat32",
+   "file-carving",
+   "file-recovery",
+   "ntfs",
+   "open-source",
+   "rust",
+   "ssd",
+   "trim",
+   "undelete",
+   "windows"
+  ]
+ },
+ "1473357252": {
+  "created_at": "2026-11-26T15:40:54Z",
+  "desc": "Real-time Anisotropic Footprint-Conditioned Neural Texture Compression (AF-NTC) + Three.js WebGPU/TSL shader-f16 showcase \u2014 beats 1K 16x Aniso BC7 at 22% bytes & 6 taps",
+  "lang": "Python",
+  "name": "wrong-nebula/afntc",
+  "node_id": "R_kgDOV9GlxA",
+  "topics": []
  },
  "1473381315": {
   "created_at": "2026-11-26T16:01:38Z",
@@ -644221,6 +644453,14 @@
   "lang": "Python",
   "name": "Pan-Shufeng/PanMesh",
   "node_id": "R_kgDOV9Xk3g",
+  "topics": []
+ },
+ "1473642577": {
+  "created_at": "2026-11-26T20:28:47Z",
+  "desc": "Run Qwen3.8-Flash-Next (Orca-Abliterated Coder) at ~50 tok/s and up to 512K context on an 8GB GPU via PolyStrata",
+  "lang": "HTML",
+  "name": "ChupkithModder/8rapid-strata",
+  "node_id": "R_kgDOV9YAUQ",
   "topics": []
  },
  "1473644479": {
@@ -644892,6 +645132,27 @@
    "serper-dev"
   ]
  },
+ "1473778101": {
+  "created_at": "2026-11-26T23:39:40Z",
+  "desc": "Real-world engineering knowledge for AI coding agents.",
+  "lang": "JavaScript",
+  "name": "EnesKeremAYDIN/SeniorMode",
+  "node_id": "R_kgDOV9gRtQ",
+  "topics": [
+   "agent-skills",
+   "ai-coding",
+   "claude-code",
+   "claude-skills",
+   "codex",
+   "developer-tools",
+   "gemini-cli-extension",
+   "local-first",
+   "mcp",
+   "mcp-server",
+   "software-architecture",
+   "software-engineering"
+  ]
+ },
  "1473779928": {
   "created_at": "2026-11-26T23:42:41Z",
   "desc": "Rpocket Agentower: community-driven bot for Telegram and Discord chat control",
@@ -644922,6 +645183,29 @@
    "callmebot",
    "llamacpp",
    "micropython"
+  ]
+ },
+ "1473781940": {
+  "created_at": "2026-11-26T23:46:06Z",
+  "desc": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+  "lang": "TypeScript",
+  "name": "sherwinvishesh/clara",
+  "node_id": "R_kgDOV9ggtA",
+  "topics": [
+   "agile",
+   "ai-agents",
+   "claude-code",
+   "cli",
+   "codex",
+   "coding-agents",
+   "developer-tools",
+   "git-worktree",
+   "kanban",
+   "markdown",
+   "mcp",
+   "model-context-protocol",
+   "project-management",
+   "typescript"
   ]
  },
  "1473783695": {
@@ -645314,7 +645598,7 @@
  },
  "1473835621": {
   "created_at": "2026-11-27T01:11:31Z",
-  "desc": "VILauncher by the VIPortLive team: install, update and play community game projects. You bring your own game build.",
+  "desc": "VILauncher: install, update and play community game projects. You bring your own game build.",
   "lang": "Rust",
   "name": "dazacode/vilauncher",
   "node_id": "R_kgDOV9jyZQ",
@@ -645764,6 +646048,14 @@
    "coregold",
    "tiktok"
   ]
+ },
+ "1474133011": {
+  "created_at": "2026-11-27T07:47:26Z",
+  "desc": "",
+  "lang": "TypeScript",
+  "name": "RadarLabWeb3/radarlab-sdk",
+  "node_id": "R_kgDOV918Ew",
+  "topics": []
  },
  "1474141812": {
   "created_at": "2026-11-27T07:57:00Z",
@@ -646337,6 +646629,14 @@
   "lang": "TypeScript",
   "name": "kuldeeprajput-dev/bgaway",
   "node_id": "R_kgDOV-X8kQ",
+  "topics": []
+ },
+ "1474699123": {
+  "created_at": "2026-11-27T17:03:53Z",
+  "desc": "Figure 1 templates from ICLR/ICML/NeurIPS 2026, searchable by what the figure argues",
+  "lang": "Python",
+  "name": "pengzhangzhi/Fig1-Atlas",
+  "node_id": "R_kgDOV-Yfcw",
   "topics": []
  },
  "1474703224": {
@@ -647891,6 +648191,33 @@
    "script"
   ]
  },
+ "1475004584": {
+  "created_at": "2026-11-27T23:31:17Z",
+  "desc": "\u03a0\u03cc\u03c3\u03b1 \u03b4\u03af\u03bd\u03b5\u03b9\u03c2 \u03c3\u03c4\u03bf delivery; Local dashboard for your e-food, Wolt and Box orders. Nothing leaves your computer.",
+  "lang": "JavaScript",
+  "name": "yanispap/tameio",
+  "node_id": "R_kgDOV-rIqA",
+  "topics": [
+   "box",
+   "dashboard",
+   "delivery",
+   "efood",
+   "greece",
+   "local-first",
+   "nodejs",
+   "privacy",
+   "wolt",
+   "zero-dependencies"
+  ]
+ },
+ "1475011398": {
+  "created_at": "2026-11-27T23:43:25Z",
+  "desc": "Make 'In this town...' Roblox-style story Shorts with Claude: free voices, bundled characters, beginner setup.",
+  "lang": "Python",
+  "name": "CocajolaOffical/town-story-engine",
+  "node_id": "R_kgDOV-rjRg",
+  "topics": []
+ },
  "1475014677": {
   "created_at": "2026-11-27T23:49:22Z",
   "desc": "Companion guide to the NetworkChuck video on Nod (n8n's open-source AI agent)",
@@ -648507,6 +648834,14 @@
    "suno-windows",
    "windows-app"
   ]
+ },
+ "1475095356": {
+  "created_at": "2026-11-28T02:10:32Z",
+  "desc": "The open source version of Finder for the Mac, so you can change anything about it.",
+  "lang": "Swift",
+  "name": "jackn11/explorer",
+  "node_id": "R_kgDOV-wrPA",
+  "topics": []
  },
  "1475096213": {
   "created_at": "2026-11-28T02:11:59Z",
@@ -649212,6 +649547,28 @@
    "manus-trial-reset"
   ]
  },
+ "1475116552": {
+  "created_at": "2026-11-28T02:42:08Z",
+  "desc": "\u5728\u7ebf\u7248\u672cREA\uff0c\u57fa\u4e8eDSH+REA",
+  "lang": "Go",
+  "name": "wquguru/rea-anything",
+  "node_id": "R_kgDOV-x-CA",
+  "topics": [
+   "android",
+   "apk",
+   "binary-analysis",
+   "deepseek",
+   "ghidra",
+   "ipa",
+   "jadx",
+   "llm-agent",
+   "mcp",
+   "reverse-engineering",
+   "sandbox",
+   "security-research",
+   "static-analysis"
+  ]
+ },
  "1475119291": {
   "created_at": "2026-11-28T02:46:13Z",
   "desc": "Blueprint for a hybrid AI lab: one Claude Code session orchestrates frontier AIs and local models 24/7. Setup, specs, pipeline, lessons, templates.",
@@ -649539,6 +649896,14 @@
    "meta"
   ]
  },
+ "1475298156": {
+  "created_at": "2026-11-28T06:55:06Z",
+  "desc": "Short course in RL",
+  "lang": "Python",
+  "name": "yamazakiji/rl-course",
+  "node_id": "R_kgDOV-9DbA",
+  "topics": []
+ },
  "1475314541": {
   "created_at": "2026-11-28T07:18:36Z",
   "desc": "11 \u6708 26 \u65e5\u672c\u5730\u63a8\u7406\u5de5\u5177 Magnitude \u9760 SSD \u5378\u8f7d\u6280\u672f\u8ba9 24GB \u663e\u5b58\u7684 RTX 3090 \u6210\u529f\u8dd1\u51fa 66GB \u5927\u6a21\u578b\uff0c\u5f15\u53d1\u6781\u5ba2\u5708\u5237\u5c4f\u2014\u2014\u804a\u804a\u201c\u672c\u5730\u5f00\u6e90\u6a21\u578b + \u4e91\u7aef\u9876\u5c16\u95ed\u6e90 API\u201d\u6df7\u5408\u642d\u914d\u65f6\uff0c\u600e\u4e48\u7528 CoreGold \u865a\u62df\u5361 \u628a\u6bcf\u4e00\u5206\u5de5\u5177\u9884\u7b97\u82b1\u5728\u5200\u5203\u4e0a\u3002",
@@ -649654,6 +650019,19 @@
   "name": "oya77/rag-memory-compression",
   "node_id": "R_kgDOV_BFUA",
   "topics": []
+ },
+ "1475366155": {
+  "created_at": "2026-11-28T08:28:06Z",
+  "desc": "OpenAI merged ChatGPT chat and Work quotas into a shared usage cap on November 26, 2026\u2014here is how power users and studios running multiple workspaces prevent card-fingerprint account linkage using CoreGold.",
+  "lang": "",
+  "name": "anqimouty907-byte/coregold-usdt-vcc-chatgpt-shared-usage-limit-multi-workspace-guide",
+  "node_id": "R_kgDOV_BNCw",
+  "topics": [
+   "coregold",
+   "vcc",
+   "visa",
+   "workspace"
+  ]
  },
  "1475366774": {
   "created_at": "2026-11-28T08:28:55Z",
@@ -649812,6 +650190,14 @@
    "ui"
   ]
  },
+ "1475430371": {
+  "created_at": "2026-11-28T09:52:30Z",
+  "desc": "",
+  "lang": "Jupyter Notebook",
+  "name": "AnirudhhRamesh/CounterStrike-Dataset",
+  "node_id": "R_kgDOV_FH4w",
+  "topics": []
+ },
  "1475436494": {
   "created_at": "2026-11-28T10:00:06Z",
   "desc": "R3 Code: an unofficial fork of T3 Code with Bots. Downloads for Mac, Linux and Windows (preview).",
@@ -649819,6 +650205,21 @@
   "name": "rohit3a/r3-code-releases",
   "node_id": "R_kgDOV_Ffzg",
   "topics": []
+ },
+ "1475438349": {
+  "created_at": "2026-11-28T10:02:27Z",
+  "desc": "With Magnitude running a 66B model on a single 24GB GPU via SSD offloading (Nov 26) alongside lightweight releases like Ling-3.2-air, builders combining local open models with on-demand cloud flagships save money using pay-as-you-go CoreGold cards.  Markdown",
+  "lang": "",
+  "name": "danielarum740-lab/coregold-usdt-vcc-local-ssd-inference-hybrid-billing-guide",
+  "node_id": "R_kgDOV_FnDQ",
+  "topics": [
+   "coregold",
+   "google",
+   "google-gemini",
+   "google-maps-api",
+   "usdt",
+   "vcc"
+  ]
  },
  "1475443911": {
   "created_at": "2026-11-28T10:09:31Z",
@@ -649883,6 +650284,14 @@
    "prefix-cache",
    "tool-calling"
   ]
+ },
+ "1475482956": {
+  "created_at": "2026-11-28T10:59:25Z",
+  "desc": "Open-source desktop studio for building and playtesting games with Codex and DeepSeek Harness.",
+  "lang": "TypeScript",
+  "name": "mixel-games/mixel-desktop",
+  "node_id": "R_kgDOV_IVTA",
+  "topics": []
  },
  "1475505808": {
   "created_at": "2026-11-28T11:28:06Z",
@@ -649962,6 +650371,22 @@
   "name": "Rick-newbit/memory-curator",
   "node_id": "R_kgDOV_OtOw",
   "topics": []
+ },
+ "1475612103": {
+  "created_at": "2026-11-28T13:33:43Z",
+  "desc": "Remote Windows desktop control built for Muse \u2014 FlaUI-MCP + Bridge v2.1 with UIA semantic pruning, dual-monitor in-place restore & self-healing SSH tunnel",
+  "lang": "Python",
+  "name": "trrrrrryg/muse-computeruse",
+  "node_id": "R_kgDOV_QNxw",
+  "topics": [
+   "ai-agent",
+   "computer-use",
+   "flaui",
+   "mcp",
+   "muse",
+   "tailscale",
+   "windows-automation"
+  ]
  },
  "1475616877": {
   "created_at": "2026-11-28T13:38:50Z",
@@ -650126,6 +650551,14 @@
    "windows-11",
    "windows-app"
   ]
+ },
+ "1475670186": {
+  "created_at": "2026-11-28T14:36:15Z",
+  "desc": "Code for training active vision transformers \ud83d\udc41\ufe0f An active vision transformer accumulates information about a frame or video through a sequence of foveated observations. ",
+  "lang": "Python",
+  "name": "nmjfry/active-vision-transformers",
+  "node_id": "R_kgDOV_Twqg",
+  "topics": []
  },
  "1475683071": {
   "created_at": "2026-11-28T14:49:47Z",
@@ -650813,6 +651246,14 @@
    "vidnoz-ai-windows"
   ]
  },
+ "1475780631": {
+  "created_at": "2026-11-28T16:33:43Z",
+  "desc": "On-device dictation for iPhone: speak, get a tidy message typed into any app. Apple speech model + Qwen3.5 2B via MLX, nothing leaves the phone.",
+  "lang": "Swift",
+  "name": "satviksinha/dictate",
+  "node_id": "R_kgDOV_agFw",
+  "topics": []
+ },
  "1475781381": {
   "created_at": "2026-11-28T16:34:35Z",
   "desc": "Uberduck Pro 2026 for Windows 10/11. Generates AI voiceovers and raps from typed text, then exports stems and mixes into video edits, podcasts and game dialogue with cloned or preset voices.",
@@ -651154,6 +651595,14 @@
   "node_id": "R_kgDOV_rlpg",
   "topics": []
  },
+ "1476077125": {
+  "created_at": "2026-11-28T23:05:29Z",
+  "desc": "High-quality, controllable, and efficient Text-to-speech",
+  "lang": "Python",
+  "name": "ysharma3501/VelvetVoice",
+  "node_id": "R_kgDOV_smRQ",
+  "topics": []
+ },
  "1476078703": {
   "created_at": "2026-11-28T23:08:13Z",
   "desc": "Free, open-source table assistant for online poker: joins your tables and executes the strategy you tune with four plain sliders. Up to six tables, win rate in bb/100.",
@@ -651211,6 +651660,16 @@
    "sourcing",
    "standards",
    "supply-chain"
+  ]
+ },
+ "1476104335": {
+  "created_at": "2026-11-28T23:55:24Z",
+  "desc": "How to get DaVinci Resolve",
+  "lang": "Go",
+  "name": "devilcricketswitch84/davinci-resolve-studio21-ai",
+  "node_id": "R_kgDOV_uQjw",
+  "topics": [
+   "davinci-resolve-scripting"
   ]
  },
  "1476117940": {
@@ -651361,6 +651820,22 @@
   "node_id": "R_kgDOV_55iw",
   "topics": []
  },
+ "1476302776": {
+  "created_at": "2026-11-29T05:48:06Z",
+  "desc": "Local OpenAI Codex MCP server & live MCP App monitor for Google Antigravity Orchestrator",
+  "lang": "TypeScript",
+  "name": "poliucode/antigravity-codex-mcp",
+  "node_id": "R_kgDOV_6XuA",
+  "topics": [
+   "antigravity",
+   "mcp",
+   "mcp-apps",
+   "mcp-server",
+   "openai-codex",
+   "orchestrator",
+   "python"
+  ]
+ },
  "1476312123": {
   "created_at": "2026-11-29T06:03:07Z",
   "desc": "Borderless Material You desktop widgets, iOS-style AI depth-effect clock, live synced lyrics & 7TV animated mascots for Caelestia Shell (Quickshell + Hyprland)",
@@ -651441,6 +651916,25 @@
   "node_id": "R_kgDOV_82ug",
   "topics": []
  },
+ "1476343590": {
+  "created_at": "2026-11-29T06:52:06Z",
+  "desc": "640 free React icons in Outline and Solid, drawn for 16 and 20 px so they stay sharp on everyday screens. Every icon fills in when selected. MIT.",
+  "lang": "",
+  "name": "Hairline-UI/hairline-icons",
+  "node_id": "R_kgDOV_83Jg",
+  "topics": [
+   "icon-set",
+   "icons",
+   "lucide",
+   "nextjs",
+   "open-source",
+   "react",
+   "react-icons",
+   "shadcn",
+   "svg-icons",
+   "tailwind"
+  ]
+ },
  "1476346416": {
   "created_at": "2026-11-29T06:56:33Z",
   "desc": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
@@ -651451,12 +651945,14 @@
    "agent-skills",
    "claude-code",
    "codex",
+   "creative-coding",
    "cursor",
    "ffmpeg",
    "motion-graphics",
    "opengl",
    "shaders",
-   "video"
+   "video",
+   "video-generation"
   ]
  },
  "1476352092": {
@@ -651476,6 +651972,20 @@
    "typescript",
    "weathering",
    "xprite"
+  ]
+ },
+ "1476394183": {
+  "created_at": "2026-11-29T08:05:39Z",
+  "desc": "Antigravity \u539f\u751f\u7075\u9b42\u4eba\u683c\u63d2\u4ef6\uff1a\u96f6\u4f9d\u8d56\u7eaf Markdown \u89d2\u8272/\u7528\u6237\u5361\u3001Soul Studio\u3001\u7075\u9b42\u8bb0\u5fc6\u624b\u8d26\u4e0e\u5bf9\u8bdd\u6846\u72b6\u6001\u680f\u5feb\u6377\u5207\u6362",
+  "lang": "JavaScript",
+  "name": "SparkBubble/agy-soul",
+  "node_id": "R_kgDOV__8xw",
+  "topics": [
+   "agy-plugin",
+   "antigravity-plugin",
+   "memory",
+   "persona",
+   "soul"
   ]
  },
  "1476398172": {
@@ -651581,6 +652091,14 @@
   "node_id": "R_kgDOWANQ_A",
   "topics": []
  },
+ "1476618200": {
+  "created_at": "2026-11-29T12:52:23Z",
+  "desc": "T2CAN firmware for Waveshare ESP32-S3-CAN-2CH/-2CH-U: 0x331 no-reboot, OTA rollback, external Wi-Fi uplink, browser installer",
+  "lang": "C",
+  "name": "HalfBilt/t2can-waveshare-2ch",
+  "node_id": "R_kgDOWANn2A",
+  "topics": []
+ },
  "1476618395": {
   "created_at": "2026-11-29T12:52:37Z",
   "desc": "Learn about neural networks through play! An autonomous AI-driven RPG where a neural adventurer learns to explore, fight, survive, and evolve through reinforcement learning.",
@@ -651684,6 +652202,29 @@
   "node_id": "R_kgDOWATHmQ",
   "topics": []
  },
+ "1476713795": {
+  "created_at": "2026-11-29T14:33:21Z",
+  "desc": "DIY Reachy Mini from generic parts you can buy anywhere: ~\u20b98,800 (~$93), no custom PCB",
+  "lang": "Python",
+  "name": "vjg28/diy-reachy-mini",
+  "node_id": "R_kgDOWATdQw",
+  "topics": [
+   "3d-printing",
+   "diy",
+   "india",
+   "open-source-hardware",
+   "reachy-mini",
+   "robotics"
+  ]
+ },
+ "1476719876": {
+  "created_at": "2026-11-29T14:39:33Z",
+  "desc": "",
+  "lang": "TypeScript",
+  "name": "kostyniuk/ui-sdk-demos",
+  "node_id": "R_kgDOWAT1BA",
+  "topics": []
+ },
  "1476748992": {
   "created_at": "2026-11-29T15:08:41Z",
   "desc": "",
@@ -651717,6 +652258,14 @@
   "lang": "Python",
   "name": "QwenAudio/Qwen-Audio-Jev",
   "node_id": "R_kgDOWAWKxQ",
+  "topics": []
+ },
+ "1476762262": {
+  "created_at": "2026-11-29T15:22:05Z",
+  "desc": "NEAT Open Hardware Challenge: a real-time brain-signal decoder on sky130 within 10 \u00b5W",
+  "lang": "Python",
+  "name": "neat-symposium/neat-open-hardware-challenge",
+  "node_id": "R_kgDOWAWalg",
   "topics": []
  },
  "1476764439": {
@@ -651804,6 +652353,14 @@
    "shaders"
   ]
  },
+ "1476873924": {
+  "created_at": "2026-11-29T17:19:54Z",
+  "desc": "",
+  "lang": "TypeScript",
+  "name": "zedlanguage/make-no-mistakes",
+  "node_id": "R_kgDOWAdOxA",
+  "topics": []
+ },
  "1476874091": {
   "created_at": "2026-11-29T17:20:04Z",
   "desc": "oi coding agent",
@@ -651857,12 +652414,38 @@
   "node_id": "R_kgDOWAhxYQ",
   "topics": []
  },
+ "1476982138": {
+  "created_at": "2026-11-29T19:24:32Z",
+  "desc": "",
+  "lang": "Python",
+  "name": "wespreadjam/openaeo",
+  "node_id": "R_kgDOWAj1eg",
+  "topics": []
+ },
  "1476982305": {
   "created_at": "2026-11-29T19:24:44Z",
   "desc": "",
   "lang": "HTML",
   "name": "Danil0v3s/ui-catalogue",
   "node_id": "R_kgDOWAj2IQ",
+  "topics": []
+ },
+ "1476983738": {
+  "created_at": "2026-11-29T19:26:27Z",
+  "desc": "A desktop OpenStreetMap editor.",
+  "lang": "Rust",
+  "name": "oxcar/mapache",
+  "node_id": "R_kgDOWAj7ug",
+  "topics": [
+   "openstreetmap"
+  ]
+ },
+ "1477035918": {
+  "created_at": "2026-11-29T20:33:26Z",
+  "desc": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 \u2014 +81% faster than ComfyUI, 6 GB VRAM streaming, native 4\u201316 MP stills & decoder-free pi-H3 (Public Beta v0.1.0)",
+  "lang": "C++",
+  "name": "sfumato-ai/tela",
+  "node_id": "R_kgDOWAnHjg",
   "topics": []
  },
  "1477047433": {
@@ -652063,6 +652646,23 @@
    "x64"
   ]
  },
+ "1477074121": {
+  "created_at": "2026-11-29T21:24:51Z",
+  "desc": "A curated list of packages, hosts, examples, tools, and guides for Effect UI, the Effect frontend library.",
+  "lang": "",
+  "name": "checkfu/awesome-effect-ui",
+  "node_id": "R_kgDOWApcyQ",
+  "topics": [
+   "awesome",
+   "awesome-list",
+   "effect",
+   "effect-ts",
+   "effect-ui",
+   "elm",
+   "elm-architecture",
+   "elm-lang"
+  ]
+ },
  "1477074639": {
   "created_at": "2026-11-29T21:25:33Z",
   "desc": "",
@@ -652114,6 +652714,22 @@
    "no-root",
    "privacy",
    "security"
+  ]
+ },
+ "1477157323": {
+  "created_at": "2026-11-29T23:30:19Z",
+  "desc": "Game-accurate toon shaders for Blender",
+  "lang": "Python",
+  "name": "GladiusTyrfing/HJT_Shaders",
+  "node_id": "R_kgDOWAuhyw",
+  "topics": [
+   "3d",
+   "anime",
+   "blender",
+   "blender-addon",
+   "blender3d",
+   "npr",
+   "toon-shader"
   ]
  },
  "1477169714": {
@@ -652776,25 +653392,23 @@
  },
  "1477299959": {
   "created_at": "2026-11-30T03:07:02Z",
-  "desc": "Visual Code, Visual Code Download Free Windows x64, Visual Code Pro Portable Setup Studio Edition, Visual Code Device Manager",
+  "desc": "Visual Studio Code Device Manager, Visual Studio Code Device Manager Windows, Visual Studio Code Device Manager, Visual Studio Code",
   "lang": "Python",
   "name": "vellum84866/visual-studio-code-device-manager",
   "node_id": "R_kgDOWA3O9w",
   "topics": [
-   "code",
-   "desktop",
-   "device",
-   "download",
-   "free",
-   "manager",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
    "visual",
+   "visual-studio",
+   "visual-studio-2026",
+   "visual-studio-code",
    "visual-studio-code-device-manager",
-   "windows",
-   "x64"
+   "visual-studio-code-machine-id-reset",
+   "visual-studio-code-pro",
+   "visual-studio-code-reset",
+   "visual-studio-code-trial-reset",
+   "visual-studio-code-windows",
+   "visual-studio-portable",
+   "visual-studio-windows"
   ]
  },
  "1477300962": {
@@ -652820,107 +653434,191 @@
  },
  "1477305961": {
   "created_at": "2026-11-30T03:15:41Z",
-  "desc": "VSCodium, VSCodium Download Free Windows x64, VSCodium Pro Portable Setup Studio Edition, Vscodium Reset",
+  "desc": "Vscodium Pro Reset, Vscodium Pro Reset Windows, Vscodium Pro Reset, VSCodium",
   "lang": "Python",
   "name": "merlin285/vscodium-pro-reset",
   "node_id": "R_kgDOWA3maQ",
   "topics": [
-   "desktop",
-   "download",
-   "free",
-   "portable",
-   "pro",
-   "reset",
-   "setup",
-   "studio",
+   "ai-ide",
+   "coding-assistant",
+   "cursor-pro",
    "vscodium",
+   "vscodium-2026",
+   "vscodium-portable",
+   "vscodium-pro",
    "vscodium-pro-reset",
-   "windows",
-   "x64"
+   "vscodium-reset",
+   "vscodium-trial-reset",
+   "vscodium-windows",
+   "windsurf"
   ]
  },
  "1477307140": {
   "created_at": "2026-11-30T03:17:13Z",
-  "desc": "GPT fdisk, GPT fdisk Download Free Windows x64, GPT fdisk Pro Portable Setup Studio Edition, Gpt Fdisk Setup",
+  "desc": "Gpt Fdisk, Gpt Fdisk Windows, Gpt Fdisk, GPT fdisk",
   "lang": "Python",
   "name": "enameldrift/gpt-fdisk-setup",
   "node_id": "R_kgDOWA3rBA",
   "topics": [
-   "desktop",
-   "download",
-   "fdisk",
-   "free",
    "gpt",
+   "gpt-fdisk",
+   "gpt-fdisk-2026",
+   "gpt-fdisk-download",
+   "gpt-fdisk-portable",
+   "gpt-fdisk-pro",
    "gpt-fdisk-setup",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
-   "windows",
-   "x64"
+   "gpt-fdisk-windows",
+   "gpt-fdisk-windows-11",
+   "portable-app",
+   "windows-10",
+   "windows-11"
+  ]
+ },
+ "1477315938": {
+  "created_at": "2026-11-30T03:29:19Z",
+  "desc": "Automatic1111 Local Ai, Automatic1111 Local Ai Windows, Automatic1111 Local Ai, Automatic1111",
+  "lang": "Python",
+  "name": "elderrampart/automatic1111-local-ai",
+  "node_id": "R_kgDOWA4NYg",
+  "topics": [
+   "automatic1111",
+   "automatic1111-2026",
+   "automatic1111-installer",
+   "automatic1111-local-ai",
+   "automatic1111-portable",
+   "automatic1111-pro",
+   "automatic1111-setup",
+   "automatic1111-windows",
+   "automatic1111pro",
+   "automatic1111pro-installer",
+   "comfyui",
+   "ollama"
+  ]
+ },
+ "1477315941": {
+  "created_at": "2026-11-30T03:29:19Z",
+  "desc": "Stable Diffusion Webui, Stable Diffusion Webui Windows, Stable Diffusion Webui, Stable Diffusion WebUI",
+  "lang": "Python",
+  "name": "piotrhanson15/stable-diffusion-webui-portable",
+  "node_id": "R_kgDOWA4NZQ",
+  "topics": [
+   "stable",
+   "stable-diffusion",
+   "stable-diffusion-2026",
+   "stable-diffusion-portable",
+   "stable-diffusion-webui",
+   "stable-diffusion-webui-installer",
+   "stable-diffusion-webui-portable",
+   "stable-diffusion-webui-setup",
+   "stable-diffusion-webui-windows",
+   "stable-diffusion-windows",
+   "stablediffusionwebui",
+   "stablediffusionwebui-install"
   ]
  },
  "1477317399": {
   "created_at": "2026-11-30T03:31:16Z",
-  "desc": "Gemini, Gemini Download Free Windows x64, Gemini Pro Portable Setup Studio Edition, Gemini Reset",
+  "desc": "Gemini Studio Pro Reset, Gemini Studio Pro Reset Windows, Gemini Studio Pro Reset, Gemini Studio",
   "lang": "Python",
   "name": "JakubPoole/gemini-studio-pro-reset",
   "node_id": "R_kgDOWA4TFw",
   "topics": [
-   "desktop",
-   "download",
-   "free",
+   "ai-ide",
+   "cursor-pro",
    "gemini",
+   "gemini-studio",
+   "gemini-studio-2026",
+   "gemini-studio-portable",
+   "gemini-studio-pro",
    "gemini-studio-pro-reset",
-   "portable",
-   "pro",
-   "reset",
-   "setup",
-   "studio",
-   "windows",
-   "x64"
+   "gemini-studio-reset",
+   "gemini-studio-trial-reset",
+   "gemini-studio-windows",
+   "geministudio"
   ]
  },
  "1477317849": {
   "created_at": "2026-11-30T03:31:53Z",
-  "desc": "GPT4All, GPT4All Download Free Windows x64, GPT4All Pro Portable Setup Studio Edition, Gpt4all",
+  "desc": "Gpt4All, Gpt4All Windows, Gpt4All, GPT4All",
   "lang": "Python",
   "name": "kiln-port/gpt4all-portable",
   "node_id": "R_kgDOWA4U2Q",
   "topics": [
-   "desktop",
-   "download",
-   "free",
+   "comfyui",
+   "cuda",
    "gpt4all",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
-   "windows",
-   "x64"
+   "gpt4all-2026",
+   "gpt4all-installer",
+   "gpt4all-portable",
+   "gpt4all-pro",
+   "gpt4all-setup",
+   "gpt4all-windows",
+   "llm",
+   "ollama",
+   "stable-diffusion"
+  ]
+ },
+ "1477317887": {
+  "created_at": "2026-11-30T03:31:56Z",
+  "desc": "Text Generation Webui Fp8, Text Generation Webui Fp8 Windows, Text Generation Webui Fp8, Text Generation WebUI",
+  "lang": "Python",
+  "name": "dijkstra403/text-generation-webui-fp8",
+  "node_id": "R_kgDOWA4U_w",
+  "topics": [
+   "text",
+   "text-generation",
+   "text-generation-2026",
+   "text-generation-portable",
+   "text-generation-webui",
+   "text-generation-webui-fp8",
+   "text-generation-webui-installer",
+   "text-generation-webui-portable",
+   "text-generation-webui-setup",
+   "text-generation-webui-windows",
+   "text-generation-windows",
+   "textgenerationwebui-studio"
   ]
  },
  "1477317906": {
   "created_at": "2026-11-30T03:31:57Z",
-  "desc": "Ultimate Vocal Remover, Ultimate Vocal Remover Download Free Windows x64, Ultimate Vocal Remover Pro Portable Setup Studio Edition, Ultimate Vocal Remover Cuda",
+  "desc": "Ultimate Vocal Remover Cuda, Ultimate Vocal Remover Cuda Windows, Ultimate Vocal Remover Cuda, Ultimate Vocal Remover",
   "lang": "Python",
   "name": "nuthatch911/ultimate-vocal-remover-cuda",
   "node_id": "R_kgDOWA4VEg",
   "topics": [
-   "cuda",
-   "desktop",
-   "download",
-   "free",
-   "portable",
-   "pro",
-   "remover",
-   "setup",
-   "studio",
    "ultimate",
+   "ultimate-vocal",
+   "ultimate-vocal-2026",
+   "ultimate-vocal-portable",
+   "ultimate-vocal-remover",
    "ultimate-vocal-remover-cuda",
-   "vocal",
-   "windows",
-   "x64"
+   "ultimate-vocal-remover-installer",
+   "ultimate-vocal-remover-portable",
+   "ultimate-vocal-remover-setup",
+   "ultimate-vocal-remover-windows",
+   "ultimate-vocal-windows",
+   "ultimatevocalremover-install"
+  ]
+ },
+ "1477318507": {
+  "created_at": "2026-11-30T03:32:44Z",
+  "desc": "Fooocus Fp8, Fooocus Fp8 Windows, Fooocus Fp8, Fooocus",
+  "lang": "Python",
+  "name": "protobufrafters13/fooocus-fp8",
+  "node_id": "R_kgDOWA4Xaw",
+  "topics": [
+   "comfyui",
+   "fooocus",
+   "fooocus-2026",
+   "fooocus-fp8",
+   "fooocus-installer",
+   "fooocus-portable",
+   "fooocus-pro",
+   "fooocus-setup",
+   "fooocus-windows",
+   "llm",
+   "ollama",
+   "stable-diffusion"
   ]
  },
  "1477318513": {
@@ -652945,116 +653643,193 @@
    "x64"
   ]
  },
+ "1477318942": {
+  "created_at": "2026-11-30T03:33:19Z",
+  "desc": "Dify Ai Webui, Dify Ai Webui Windows, Dify Ai Webui, Dify AI",
+  "lang": "Python",
+  "name": "saddle-jetty/dify-ai-webui",
+  "node_id": "R_kgDOWA4ZHg",
+  "topics": [
+   "comfyui",
+   "dify",
+   "dify-ai",
+   "dify-ai-2026",
+   "dify-ai-installer",
+   "dify-ai-portable",
+   "dify-ai-pro",
+   "dify-ai-setup",
+   "dify-ai-webui",
+   "dify-ai-windows",
+   "ollama",
+   "stable-diffusion"
+  ]
+ },
+ "1477319007": {
+  "created_at": "2026-11-30T03:33:24Z",
+  "desc": "Facefusion Fp8, Facefusion Fp8 Windows, Facefusion Fp8, FaceFusion",
+  "lang": "Python",
+  "name": "closure5573/facefusion-fp8",
+  "node_id": "R_kgDOWA4ZXw",
+  "topics": [
+   "comfyui",
+   "facefusion",
+   "facefusion-2026",
+   "facefusion-fp8",
+   "facefusion-installer",
+   "facefusion-portable",
+   "facefusion-pro",
+   "facefusion-setup",
+   "facefusion-windows",
+   "llm",
+   "ollama",
+   "stable-diffusion"
+  ]
+ },
  "1477319521": {
   "created_at": "2026-11-30T03:34:06Z",
-  "desc": "Forge WebUI, Forge WebUI Download Free Windows x64, Forge WebUI Pro Portable Setup Studio Edition, Forge Webui Local AI",
+  "desc": "Forge Webui Local Ai, Forge Webui Local Ai Windows, Forge Webui Local Ai, Forge WebUI",
   "lang": "Python",
   "name": "Chatterjee566/forge-webui-local-ai",
   "node_id": "R_kgDOWA4bYQ",
   "topics": [
-   "ai",
-   "desktop",
-   "download",
+   "comfyui",
    "forge",
+   "forge-webui",
+   "forge-webui-2026",
+   "forge-webui-installer",
    "forge-webui-local-ai",
-   "free",
-   "local",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
-   "webui",
-   "windows",
-   "x64"
+   "forge-webui-portable",
+   "forge-webui-pro",
+   "forge-webui-setup",
+   "forge-webui-windows",
+   "ollama",
+   "stable-diffusion"
   ]
  },
  "1477319527": {
   "created_at": "2026-11-30T03:34:06Z",
-  "desc": "SD WebUI Forge, SD WebUI Forge Download Free Windows x64, SD WebUI Forge Pro Portable Setup Studio Edition, SD Webui Forge",
+  "desc": "Sd Webui Forge, Sd Webui Forge Windows, Sd Webui Forge, SD WebUI Forge",
   "lang": "Python",
   "name": "promisearchway/sd-webui-forge-portable",
   "node_id": "R_kgDOWA4bZw",
   "topics": [
-   "desktop",
-   "download",
-   "forge",
-   "free",
-   "portable",
-   "pro",
+   "comfyui",
    "sd",
+   "sd-webui",
+   "sd-webui-2026",
    "sd-webui-forge",
-   "setup",
-   "studio",
-   "webui",
-   "windows",
-   "x64"
+   "sd-webui-forge-installer",
+   "sd-webui-forge-portable",
+   "sd-webui-forge-setup",
+   "sd-webui-forge-windows",
+   "sd-webui-portable",
+   "sd-webui-windows",
+   "sdwebuiforgepro-installer"
+  ]
+ },
+ "1477319908": {
+  "created_at": "2026-11-30T03:34:41Z",
+  "desc": "Real-ESRGAN GUI Real Esrgan Gui Fp8, Real Esrgan Gui Fp8, Real-ESRGAN GUI, Real Esrgan Gui Fp8",
+  "lang": "Python",
+  "name": "millerclosure55/real-esrgan-gui-fp8",
+  "node_id": "R_kgDOWA4c5A",
+  "topics": [
+   "real",
+   "real-esrgan",
+   "real-esrgan-2026",
+   "real-esrgan-gui",
+   "real-esrgan-gui-fp8",
+   "real-esrgan-gui-installer",
+   "real-esrgan-gui-portable",
+   "real-esrgan-gui-setup",
+   "real-esrgan-gui-windows",
+   "real-esrgan-portable",
+   "real-esrgan-windows",
+   "realesrganguipro-installer"
   ]
  },
  "1477320002": {
   "created_at": "2026-11-30T03:34:49Z",
-  "desc": "Topaz Video AI, Topaz Video AI Download Free Windows x64, Topaz Video AI Pro Portable Setup Studio Edition, Topaz Video AI Local",
+  "desc": "Topaz Video Ai Local, Topaz Video Ai Local Windows, Topaz Video Ai Local, Topaz Video AI",
   "lang": "Python",
   "name": "memoize48507/topaz-video-ai-local",
   "node_id": "R_kgDOWA4dQg",
   "topics": [
-   "ai",
-   "desktop",
-   "download",
-   "free",
-   "local",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
    "topaz",
+   "topaz-video",
+   "topaz-video-2026",
+   "topaz-video-ai",
+   "topaz-video-ai-installer",
    "topaz-video-ai-local",
-   "video",
-   "windows",
-   "x64"
+   "topaz-video-ai-portable",
+   "topaz-video-ai-setup",
+   "topaz-video-ai-windows",
+   "topaz-video-portable",
+   "topaz-video-windows",
+   "topazvideoaipro-installer"
   ]
  },
  "1477320703": {
   "created_at": "2026-11-30T03:35:48Z",
-  "desc": "Topaz Photo AI, Topaz Photo AI Download Free Windows x64, Topaz Photo AI Pro Portable Setup Studio Edition, Topaz Photo AI Local",
+  "desc": "Topaz Photo Ai Local, Topaz Photo Ai Local Windows, Topaz Photo Ai Local, Topaz Photo AI",
   "lang": "Python",
   "name": "rangerfable/topaz-photo-ai-local",
   "node_id": "R_kgDOWA4f_w",
   "topics": [
-   "ai",
-   "desktop",
-   "download",
-   "free",
-   "local",
-   "photo",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
    "topaz",
+   "topaz-photo",
+   "topaz-photo-2026",
+   "topaz-photo-ai",
+   "topaz-photo-ai-installer",
    "topaz-photo-ai-local",
-   "windows",
-   "x64"
+   "topaz-photo-ai-portable",
+   "topaz-photo-ai-setup",
+   "topaz-photo-ai-windows",
+   "topaz-photo-portable",
+   "topaz-photo-windows",
+   "topazphotoaipro-installer"
   ]
  },
  "1477320751": {
   "created_at": "2026-11-30T03:35:52Z",
-  "desc": "Oobabooga, Oobabooga Download Free Windows x64, Oobabooga Pro Portable Setup Studio Edition, Oobabooga Webui",
+  "desc": "Oobabooga Webui, Oobabooga Webui Windows, Oobabooga Webui, Oobabooga",
   "lang": "Python",
   "name": "mays69426/oobabooga-webui",
   "node_id": "R_kgDOWA4gLw",
   "topics": [
-   "desktop",
-   "download",
-   "free",
+   "comfyui",
+   "llm",
+   "ollama",
    "oobabooga",
+   "oobabooga-2026",
+   "oobabooga-installer",
+   "oobabooga-portable",
+   "oobabooga-pro",
+   "oobabooga-setup",
    "oobabooga-webui",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
-   "webui",
-   "windows",
-   "x64"
+   "oobabooga-windows",
+   "stable-diffusion"
+  ]
+ },
+ "1477320987": {
+  "created_at": "2026-11-30T03:36:10Z",
+  "desc": "Suno Ai Studio Fp8, Suno Ai Studio Fp8 Windows, Suno Ai Studio Fp8, Suno AI Studio",
+  "lang": "Python",
+  "name": "mckinney147/suno-ai-studio-fp8",
+  "node_id": "R_kgDOWA4hGw",
+  "topics": [
+   "suno",
+   "suno-ai",
+   "suno-ai-2026",
+   "suno-ai-portable",
+   "suno-ai-studio",
+   "suno-ai-studio-fp8",
+   "suno-ai-studio-installer",
+   "suno-ai-studio-portable",
+   "suno-ai-studio-setup",
+   "suno-ai-studio-windows",
+   "suno-ai-windows",
+   "sunoai-studio"
   ]
  },
  "1477321749": {
@@ -653077,6 +653852,48 @@
    "studio",
    "windows",
    "x64"
+  ]
+ },
+ "1477322342": {
+  "created_at": "2026-11-30T03:37:54Z",
+  "desc": "Flowise Ai Cuda, Flowise Ai Cuda Windows, Flowise Ai Cuda, Flowise AI",
+  "lang": "Python",
+  "name": "scraperazure/flowise-ai-cuda",
+  "node_id": "R_kgDOWA4mZg",
+  "topics": [
+   "comfyui",
+   "flowise",
+   "flowise-ai",
+   "flowise-ai-2026",
+   "flowise-ai-cuda",
+   "flowise-ai-installer",
+   "flowise-ai-portable",
+   "flowise-ai-pro",
+   "flowise-ai-setup",
+   "flowise-ai-windows",
+   "ollama",
+   "stable-diffusion"
+  ]
+ },
+ "1477322734": {
+  "created_at": "2026-11-30T03:38:30Z",
+  "desc": "Chattts Fp8, Chattts Fp8 Windows, Chattts Fp8, ChatTTS",
+  "lang": "Python",
+  "name": "changelogopenid463/chattts-fp8",
+  "node_id": "R_kgDOWA4n7g",
+  "topics": [
+   "chattts",
+   "chattts-2026",
+   "chattts-fp8",
+   "chattts-installer",
+   "chattts-portable",
+   "chattts-pro",
+   "chattts-setup",
+   "chattts-windows",
+   "comfyui",
+   "llm",
+   "ollama",
+   "stable-diffusion"
   ]
  },
  "1477322739": {
@@ -653103,202 +653920,443 @@
  },
  "1477322757": {
   "created_at": "2026-11-30T03:38:32Z",
-  "desc": "Upscayl, Upscayl Download Free Windows x64, Upscayl Pro Portable Setup Studio Edition, Upscayl Local AI",
+  "desc": "Upscayl Local Ai, Upscayl Local Ai Windows, Upscayl Local Ai, Upscayl",
   "lang": "Python",
   "name": "rebecca36334/upscayl-local-ai",
   "node_id": "R_kgDOWA4oBQ",
   "topics": [
-   "ai",
-   "desktop",
-   "download",
-   "free",
-   "local",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
+   "comfyui",
+   "llm",
+   "ollama",
+   "stable-diffusion",
    "upscayl",
+   "upscayl-2026",
+   "upscayl-installer",
    "upscayl-local-ai",
-   "windows",
-   "x64"
+   "upscayl-portable",
+   "upscayl-pro",
+   "upscayl-setup",
+   "upscayl-windows"
+  ]
+ },
+ "1477322770": {
+  "created_at": "2026-11-30T03:38:32Z",
+  "desc": "Autogen Studio Pro Reset, Autogen Studio Pro Reset Windows, Autogen Studio Pro Reset, AutoGen Studio",
+  "lang": "Python",
+  "name": "cypressgrove18/autogen-studio-pro-reset",
+  "node_id": "R_kgDOWA4oEg",
+  "topics": [
+   "ai-ide",
+   "autogen",
+   "autogen-studio",
+   "autogen-studio-2026",
+   "autogen-studio-portable",
+   "autogen-studio-pro",
+   "autogen-studio-pro-reset",
+   "autogen-studio-reset",
+   "autogen-studio-trial-reset",
+   "autogen-studio-windows",
+   "autogenstudio",
+   "cursor-pro"
+  ]
+ },
+ "1477323363": {
+  "created_at": "2026-11-30T03:39:19Z",
+  "desc": "Whisper Desktop, Whisper Desktop Windows, Whisper Desktop, Whisper Desktop",
+  "lang": "Python",
+  "name": "fuse96/whisper-desktop-portable",
+  "node_id": "R_kgDOWA4qYw",
+  "topics": [
+   "comfyui",
+   "ollama",
+   "whisper",
+   "whisper-desktop",
+   "whisper-desktop-2026",
+   "whisper-desktop-installer",
+   "whisper-desktop-portable",
+   "whisper-desktop-pro",
+   "whisper-desktop-setup",
+   "whisper-desktop-windows",
+   "whisperdesktoppro",
+   "whisperdesktoppro-installer"
+  ]
+ },
+ "1477323387": {
+  "created_at": "2026-11-30T03:39:20Z",
+  "desc": "Crewai Studio Manager, Crewai Studio Manager Windows, Crewai Studio Manager, CrewAI Studio",
+  "lang": "Python",
+  "name": "yieldkite/crewai-studio-manager",
+  "node_id": "R_kgDOWA4qew",
+  "topics": [
+   "ai-ide",
+   "crewai",
+   "crewai-studio",
+   "crewai-studio-2026",
+   "crewai-studio-manager",
+   "crewai-studio-portable",
+   "crewai-studio-pro",
+   "crewai-studio-reset",
+   "crewai-studio-trial-reset",
+   "crewai-studio-windows",
+   "crewaistudio",
+   "cursor-pro"
   ]
  },
  "1477323399": {
   "created_at": "2026-11-30T03:39:22Z",
-  "desc": "Dev, Dev Download Free Windows x64, Dev Pro Portable Setup Studio Edition, V0 Dev Session Manager",
+  "desc": "V0 Dev Session Manager, V0 Dev Session Manager Windows, V0 Dev Session Manager, v0 Dev",
   "lang": "Python",
   "name": "thread356/v0-dev-session-manager",
   "node_id": "R_kgDOWA4qhw",
   "topics": [
-   "desktop",
-   "dev",
-   "download",
-   "free",
-   "manager",
-   "portable",
-   "pro",
-   "session",
-   "setup",
-   "studio",
+   "ai-ide",
+   "cursor-pro",
    "v0",
+   "v0-dev",
+   "v0-dev-2026",
+   "v0-dev-portable",
+   "v0-dev-pro",
+   "v0-dev-reset",
    "v0-dev-session-manager",
-   "windows",
-   "x64"
+   "v0-dev-trial-reset",
+   "v0-dev-windows",
+   "windsurf"
   ]
  },
  "1477323835": {
   "created_at": "2026-11-30T03:39:56Z",
-  "desc": "Luma Dream Machine, Luma Dream Machine Download Free Windows x64, Luma Dream Machine Pro Portable Setup Studio Edition, Luma Dream Machine Webui",
+  "desc": "Luma Dream Machine Webui, Luma Dream Machine Webui Windows, Luma Dream Machine Webui, Luma Dream Machine",
   "lang": "Python",
   "name": "upland67/luma-dream-machine-webui",
   "node_id": "R_kgDOWA4sOw",
   "topics": [
-   "desktop",
-   "download",
-   "dream",
-   "free",
    "luma",
+   "luma-dream",
+   "luma-dream-2026",
+   "luma-dream-machine",
+   "luma-dream-machine-installer",
+   "luma-dream-machine-portable",
+   "luma-dream-machine-setup",
    "luma-dream-machine-webui",
-   "machine",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
-   "webui",
-   "windows",
-   "x64"
+   "luma-dream-machine-windows",
+   "luma-dream-portable",
+   "luma-dream-windows",
+   "lumadreammachinepro-installe"
+  ]
+ },
+ "1477323943": {
+  "created_at": "2026-11-30T03:40:05Z",
+  "desc": "Faster Whisper Xxl Fp8, Faster Whisper Xxl Fp8 Windows, Faster Whisper Xxl Fp8, Faster Whisper XXL",
+  "lang": "Python",
+  "name": "kaylafrancis5051/faster-whisper-xxl-fp8",
+  "node_id": "R_kgDOWA4spw",
+  "topics": [
+   "faster",
+   "faster-whisper",
+   "faster-whisper-2026",
+   "faster-whisper-portable",
+   "faster-whisper-windows",
+   "faster-whisper-xxl",
+   "faster-whisper-xxl-fp8",
+   "faster-whisper-xxl-installer",
+   "faster-whisper-xxl-portable",
+   "faster-whisper-xxl-setup",
+   "faster-whisper-xxl-windows",
+   "fasterwhisperxxlpro-installe"
+  ]
+ },
+ "1477324411": {
+  "created_at": "2026-11-30T03:40:45Z",
+  "desc": "Openhands Session Manager, Openhands Session Manager Windows, Openhands Session Manager, OpenHands",
+  "lang": "Python",
+  "name": "planebazel593/openhands-session-manager",
+  "node_id": "R_kgDOWA4uew",
+  "topics": [
+   "ai-ide",
+   "coding-assistant",
+   "cursor-pro",
+   "openhands",
+   "openhands-2026",
+   "openhands-portable",
+   "openhands-pro",
+   "openhands-reset",
+   "openhands-session-manager",
+   "openhands-trial-reset",
+   "openhands-windows",
+   "windsurf"
   ]
  },
  "1477324419": {
   "created_at": "2026-11-30T03:40:45Z",
-  "desc": "Browser Use AI, Browser Use AI Download Free Windows x64, Browser Use AI Pro Portable Setup Studio Edition, Browser Use AI",
+  "desc": "Browser Use Ai, Browser Use Ai Windows, Browser Use Ai, Browser Use AI",
   "lang": "Python",
   "name": "jamcourtyard386/browser-use-ai-portable",
   "node_id": "R_kgDOWA4ugw",
   "topics": [
-   "ai",
    "browser",
+   "browser-use",
+   "browser-use-2026",
    "browser-use-ai",
-   "desktop",
-   "download",
-   "free",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
-   "use",
-   "windows",
-   "x64"
+   "browser-use-ai-installer",
+   "browser-use-ai-portable",
+   "browser-use-ai-setup",
+   "browser-use-ai-windows",
+   "browser-use-portable",
+   "browser-use-windows",
+   "browseruseaipro-installer",
+   "comfyui"
+  ]
+ },
+ "1477324428": {
+  "created_at": "2026-11-30T03:40:46Z",
+  "desc": "Pinokio Local Ai, Pinokio Local Ai Windows, Pinokio Local Ai, Pinokio",
+  "lang": "Python",
+  "name": "pebblelumen31/pinokio-local-ai",
+  "node_id": "R_kgDOWA4ujA",
+  "topics": [
+   "comfyui",
+   "llm",
+   "ollama",
+   "pinokio",
+   "pinokio-2026",
+   "pinokio-installer",
+   "pinokio-local-ai",
+   "pinokio-portable",
+   "pinokio-pro",
+   "pinokio-setup",
+   "pinokio-windows",
+   "stable-diffusion"
+  ]
+ },
+ "1477324465": {
+  "created_at": "2026-11-30T03:40:48Z",
+  "desc": "Kokoro Tts Cuda, Kokoro Tts Cuda Windows, Kokoro Tts Cuda, Kokoro TTS",
+  "lang": "Python",
+  "name": "engineer-owl/kokoro-tts-cuda",
+  "node_id": "R_kgDOWA4usQ",
+  "topics": [
+   "comfyui",
+   "kokoro",
+   "kokoro-tts",
+   "kokoro-tts-2026",
+   "kokoro-tts-cuda",
+   "kokoro-tts-installer",
+   "kokoro-tts-portable",
+   "kokoro-tts-pro",
+   "kokoro-tts-setup",
+   "kokoro-tts-windows",
+   "ollama",
+   "stable-diffusion"
+  ]
+ },
+ "1477324892": {
+  "created_at": "2026-11-30T03:41:19Z",
+  "desc": "Flowframes Fp8, Flowframes Fp8 Windows, Flowframes Fp8, Flowframes",
+  "lang": "Python",
+  "name": "gilding-chunk/flowframes-fp8",
+  "node_id": "R_kgDOWA4wXA",
+  "topics": [
+   "comfyui",
+   "flowframes",
+   "flowframes-2026",
+   "flowframes-fp8",
+   "flowframes-installer",
+   "flowframes-portable",
+   "flowframes-pro",
+   "flowframes-setup",
+   "flowframes-windows",
+   "llm",
+   "ollama",
+   "stable-diffusion"
   ]
  },
  "1477324977": {
   "created_at": "2026-11-30T03:41:24Z",
-  "desc": "Fish Speech, Fish Speech Download Free Windows x64, Fish Speech Pro Portable Setup Studio Edition, Fish Speech Local AI",
+  "desc": "Fish Speech Local Ai, Fish Speech Local Ai Windows, Fish Speech Local Ai, Fish Speech",
   "lang": "Python",
   "name": "umbercellar/fish-speech-local-ai",
   "node_id": "R_kgDOWA4wsQ",
   "topics": [
-   "ai",
-   "desktop",
-   "download",
+   "comfyui",
    "fish",
+   "fish-speech",
+   "fish-speech-2026",
+   "fish-speech-installer",
    "fish-speech-local-ai",
-   "free",
-   "local",
-   "portable",
-   "pro",
-   "setup",
-   "speech",
-   "studio",
-   "windows",
-   "x64"
+   "fish-speech-portable",
+   "fish-speech-pro",
+   "fish-speech-setup",
+   "fish-speech-windows",
+   "ollama",
+   "stable-diffusion"
   ]
  },
  "1477325014": {
   "created_at": "2026-11-30T03:41:28Z",
-  "desc": "RIFE Video Interpolation, RIFE Video Interpolation Download Free Windows x64, RIFE Video Interpolation Pro Portable Setup Studio Edition, Rife Video Interpolati",
+  "desc": "Rife Video Interpolation, Rife Video Interpolation Windows, Rife Video Interpolation, RIFE Video Interpolation",
   "lang": "Python",
   "name": "clark301/rife-video-interpolation-portable",
   "node_id": "R_kgDOWA4w1g",
   "topics": [
-   "desktop",
-   "download",
-   "free",
-   "interpolation",
-   "portable",
-   "pro",
    "rife",
+   "rife-video",
+   "rife-video-2026",
    "rife-video-interpolation",
-   "setup",
-   "studio",
-   "video",
-   "windows",
-   "x64"
+   "rife-video-interpolation-installer",
+   "rife-video-interpolation-portable",
+   "rife-video-interpolation-setup",
+   "rife-video-interpolation-windows",
+   "rife-video-portable",
+   "rife-video-windows",
+   "rifevideo-installer",
+   "rifevideointerpolation"
+  ]
+ },
+ "1477325556": {
+  "created_at": "2026-11-30T03:42:12Z",
+  "desc": "Udio Ai Cuda, Udio Ai Cuda Windows, Udio Ai Cuda, Udio AI",
+  "lang": "Python",
+  "name": "tartmutex68/udio-ai-cuda",
+  "node_id": "R_kgDOWA4y9A",
+  "topics": [
+   "comfyui",
+   "ollama",
+   "stable-diffusion",
+   "udio",
+   "udio-ai",
+   "udio-ai-2026",
+   "udio-ai-cuda",
+   "udio-ai-installer",
+   "udio-ai-portable",
+   "udio-ai-pro",
+   "udio-ai-setup",
+   "udio-ai-windows"
   ]
  },
  "1477325562": {
   "created_at": "2026-11-30T03:42:13Z",
-  "desc": "OpenManus, OpenManus Download Free Windows x64, OpenManus Pro Portable Setup Studio Edition, Openmanus Session Manager",
+  "desc": "Openmanus Session Manager, Openmanus Session Manager Windows, Openmanus Session Manager, OpenManus",
   "lang": "Python",
   "name": "sipho25/openmanus-session-manager",
   "node_id": "R_kgDOWA4y-g",
   "topics": [
-   "desktop",
-   "download",
-   "free",
-   "manager",
+   "ai-ide",
+   "coding-assistant",
+   "cursor-pro",
    "openmanus",
+   "openmanus-2026",
+   "openmanus-portable",
+   "openmanus-pro",
+   "openmanus-reset",
    "openmanus-session-manager",
-   "portable",
-   "pro",
-   "session",
-   "setup",
-   "studio",
-   "windows",
-   "x64"
+   "openmanus-trial-reset",
+   "openmanus-windows",
+   "windsurf"
+  ]
+ },
+ "1477326046": {
+  "created_at": "2026-11-30T03:42:48Z",
+  "desc": "Applio Fp8, Applio Fp8 Windows, Applio Fp8, Applio",
+  "lang": "Python",
+  "name": "lrahimi24/applio-fp8",
+  "node_id": "R_kgDOWA403g",
+  "topics": [
+   "applio",
+   "applio-2026",
+   "applio-fp8",
+   "applio-installer",
+   "applio-portable",
+   "applio-pro",
+   "applio-setup",
+   "applio-windows",
+   "comfyui",
+   "llm",
+   "ollama",
+   "stable-diffusion"
+  ]
+ },
+ "1477326070": {
+  "created_at": "2026-11-30T03:42:50Z",
+  "desc": "Hunyuan3D-2 Hunyuan3D 2 Webui, Hunyuan3D 2 Webui, Hunyuan3D-2, Hunyuan3D 2 Webui",
+  "lang": "Python",
+  "name": "brettr2301/hunyuan3d-2-webui",
+  "node_id": "R_kgDOWA409g",
+  "topics": [
+   "comfyui",
+   "hunyuan3d",
+   "hunyuan3d-2",
+   "hunyuan3d-2-2026",
+   "hunyuan3d-2-installer",
+   "hunyuan3d-2-portable",
+   "hunyuan3d-2-setup",
+   "hunyuan3d-2-webui",
+   "hunyuan3d-2-windows",
+   "hunyuan3d-pro",
+   "ollama",
+   "stable-diffusion"
   ]
  },
  "1477326105": {
   "created_at": "2026-11-30T03:42:52Z",
-  "desc": "TRELLIS 3D, TRELLIS 3D Download Free Windows x64, TRELLIS 3D Pro Portable Setup Studio Edition, Trellis 3D Cuda",
+  "desc": "Trellis 3D Cuda, Trellis 3D Cuda Windows, Trellis 3D Cuda, TRELLIS 3D",
   "lang": "Python",
   "name": "catherinehosseini/trellis-3d-cuda",
   "node_id": "R_kgDOWA41GQ",
   "topics": [
-   "3d",
-   "cuda",
-   "desktop",
-   "download",
-   "free",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
+   "comfyui",
+   "ollama",
+   "stable-diffusion",
    "trellis",
+   "trellis-3d",
+   "trellis-3d-2026",
    "trellis-3d-cuda",
-   "windows",
-   "x64"
+   "trellis-3d-installer",
+   "trellis-3d-portable",
+   "trellis-3d-pro",
+   "trellis-3d-setup",
+   "trellis-3d-windows"
+  ]
+ },
+ "1477326653": {
+  "created_at": "2026-11-30T03:43:37Z",
+  "desc": "Buzz Whisper Local Ai, Buzz Whisper Local Ai Windows, Buzz Whisper Local Ai, Buzz Whisper",
+  "lang": "Python",
+  "name": "checkpoint65/buzz-whisper-local-ai",
+  "node_id": "R_kgDOWA43PQ",
+  "topics": [
+   "buzz",
+   "buzz-whisper",
+   "buzz-whisper-2026",
+   "buzz-whisper-installer",
+   "buzz-whisper-local-ai",
+   "buzz-whisper-portable",
+   "buzz-whisper-pro",
+   "buzz-whisper-setup",
+   "buzz-whisper-windows",
+   "buzzwhisperpro-installer",
+   "comfyui",
+   "ollama"
   ]
  },
  "1477327068": {
   "created_at": "2026-11-30T03:44:11Z",
-  "desc": "SwarmUI, SwarmUI Download Free Windows x64, SwarmUI Pro Portable Setup Studio Edition, Swarmui Cuda",
+  "desc": "Swarmui Cuda, Swarmui Cuda Windows, Swarmui Cuda, SwarmUI",
   "lang": "Python",
   "name": "lacquerflaky83/swarmui-cuda",
   "node_id": "R_kgDOWA443A",
   "topics": [
-   "cuda",
-   "desktop",
-   "download",
-   "free",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
+   "comfyui",
+   "llm",
+   "ollama",
+   "stable-diffusion",
    "swarmui",
+   "swarmui-2026",
    "swarmui-cuda",
-   "windows",
-   "x64"
+   "swarmui-installer",
+   "swarmui-portable",
+   "swarmui-pro",
+   "swarmui-setup",
+   "swarmui-windows"
   ]
  },
  "1477327086": {
@@ -653324,180 +654382,193 @@
    "x64"
   ]
  },
+ "1477327101": {
+  "created_at": "2026-11-30T03:44:15Z",
+  "desc": "Taef1 Decoder Fp8, Taef1 Decoder Fp8 Windows, Taef1 Decoder Fp8, TAEF1 Decoder",
+  "lang": "Python",
+  "name": "copperfieldbuffer69/taef1-decoder-fp8",
+  "node_id": "R_kgDOWA44_Q",
+  "topics": [
+   "comfyui",
+   "ollama",
+   "taef1",
+   "taef1-decoder",
+   "taef1-decoder-2026",
+   "taef1-decoder-fp8",
+   "taef1-decoder-installer",
+   "taef1-decoder-portable",
+   "taef1-decoder-pro",
+   "taef1-decoder-setup",
+   "taef1-decoder-windows",
+   "taef1decoderpro-installer"
+  ]
+ },
  "1477327107": {
   "created_at": "2026-11-30T03:44:15Z",
-  "desc": "Windsurf, Windsurf Download Free Windows x64, Windsurf Pro Portable Setup Studio Edition, Windsurf Manager",
+  "desc": "Windsurf Manager, Windsurf Manager Windows, Windsurf Manager, Windsurf",
   "lang": "Python",
   "name": "raymundo993/windsurf-manager",
   "node_id": "R_kgDOWA45Aw",
   "topics": [
-   "desktop",
-   "download",
-   "free",
-   "manager",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
-   "windows",
+   "ai-ide",
+   "codeium",
+   "cursor-reset",
    "windsurf",
+   "windsurf-2026",
+   "windsurf-ai",
    "windsurf-manager",
-   "x64"
+   "windsurf-portable",
+   "windsurf-pro",
+   "windsurf-reset",
+   "windsurf-trial-reset",
+   "windsurf-windows"
   ]
  },
  "1477327683": {
   "created_at": "2026-11-30T03:45:03Z",
-  "desc": "TAESD3 Encoder, TAESD3 Encoder Download Free Windows x64, TAESD3 Encoder Pro Portable Setup Studio Edition, Taesd3 Encoder",
+  "desc": "Taesd3 Encoder, Taesd3 Encoder Windows, Taesd3 Encoder, TAESD3 Encoder",
   "lang": "Python",
   "name": "CarlaNakamura49/taesd3-encoder-portable",
   "node_id": "R_kgDOWA47Qw",
   "topics": [
-   "desktop",
-   "download",
-   "encoder",
-   "free",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
+   "comfyui",
+   "ollama",
    "taesd3",
    "taesd3-encoder",
-   "windows",
-   "x64"
+   "taesd3-encoder-2026",
+   "taesd3-encoder-installer",
+   "taesd3-encoder-portable",
+   "taesd3-encoder-pro",
+   "taesd3-encoder-setup",
+   "taesd3-encoder-windows",
+   "taesd3encoderpro",
+   "taesd3encoderpro-installer"
   ]
  },
  "1477327688": {
   "created_at": "2026-11-30T03:45:03Z",
-  "desc": "TAESD3 Decoder, TAESD3 Decoder Download Free Windows x64, TAESD3 Decoder Pro Portable Setup Studio Edition, Taesd3 Decoder Local AI",
+  "desc": "Taesd3 Decoder Local Ai, Taesd3 Decoder Local Ai Windows, Taesd3 Decoder Local Ai, TAESD3 Decoder",
   "lang": "Python",
   "name": "rubeno70/taesd3-decoder-local-ai",
   "node_id": "R_kgDOWA47SA",
   "topics": [
-   "ai",
-   "decoder",
-   "desktop",
-   "download",
-   "free",
-   "local",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
+   "comfyui",
    "taesd3",
+   "taesd3-decoder",
+   "taesd3-decoder-2026",
+   "taesd3-decoder-installer",
    "taesd3-decoder-local-ai",
-   "windows",
-   "x64"
+   "taesd3-decoder-portable",
+   "taesd3-decoder-pro",
+   "taesd3-decoder-setup",
+   "taesd3-decoder-windows",
+   "taesd3decoderpro",
+   "taesd3decoderpro-installer"
   ]
  },
  "1477327690": {
   "created_at": "2026-11-30T03:45:03Z",
-  "desc": "TAESDXL Decoder, TAESDXL Decoder Download Free Windows x64, TAESDXL Decoder Pro Portable Setup Studio Edition, Taesdxl Decoder Webui",
+  "desc": "Taesdxl Decoder Webui, Taesdxl Decoder Webui Windows, Taesdxl Decoder Webui, TAESDXL Decoder",
   "lang": "Python",
   "name": "jasperfalconer928/taesdxl-decoder-webui",
   "node_id": "R_kgDOWA47Sg",
   "topics": [
-   "decoder",
-   "desktop",
-   "download",
-   "free",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
+   "comfyui",
    "taesdxl",
+   "taesdxl-decoder",
+   "taesdxl-decoder-2026",
+   "taesdxl-decoder-installer",
+   "taesdxl-decoder-portable",
+   "taesdxl-decoder-pro",
+   "taesdxl-decoder-setup",
    "taesdxl-decoder-webui",
-   "webui",
-   "windows",
-   "x64"
+   "taesdxl-decoder-windows",
+   "taesdxldecoderpro",
+   "taesdxldecoderpro-installer"
   ]
  },
  "1477327709": {
   "created_at": "2026-11-30T03:45:05Z",
-  "desc": "TAEF1 Encoder, TAEF1 Encoder Download Free Windows x64, TAEF1 Encoder Pro Portable Setup Studio Edition, Taef1 Encoder Cuda",
+  "desc": "Taef1 Encoder Cuda, Taef1 Encoder Cuda Windows, Taef1 Encoder Cuda, TAEF1 Encoder",
   "lang": "Python",
   "name": "quartz1725/taef1-encoder-cuda",
   "node_id": "R_kgDOWA47XQ",
   "topics": [
-   "cuda",
-   "desktop",
-   "download",
-   "encoder",
-   "free",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
+   "comfyui",
+   "ollama",
    "taef1",
+   "taef1-encoder",
+   "taef1-encoder-2026",
    "taef1-encoder-cuda",
-   "windows",
-   "x64"
+   "taef1-encoder-installer",
+   "taef1-encoder-portable",
+   "taef1-encoder-pro",
+   "taef1-encoder-setup",
+   "taef1-encoder-windows",
+   "taef1encoderpro-installer"
   ]
  },
  "1477328150": {
   "created_at": "2026-11-30T03:45:40Z",
-  "desc": "TAESD Decoder, TAESD Decoder Download Free Windows x64, TAESD Decoder Pro Portable Setup Studio Edition, Taesd Decoder Cuda",
+  "desc": "Taesd Decoder Cuda, Taesd Decoder Cuda Windows, Taesd Decoder Cuda, TAESD Decoder",
   "lang": "Python",
   "name": "rustacean184/taesd-decoder-cuda",
   "node_id": "R_kgDOWA49Fg",
   "topics": [
-   "cuda",
-   "decoder",
-   "desktop",
-   "download",
-   "free",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
+   "comfyui",
+   "ollama",
    "taesd",
+   "taesd-decoder",
+   "taesd-decoder-2026",
    "taesd-decoder-cuda",
-   "windows",
-   "x64"
+   "taesd-decoder-installer",
+   "taesd-decoder-portable",
+   "taesd-decoder-pro",
+   "taesd-decoder-setup",
+   "taesd-decoder-windows",
+   "taesddecoderpro-installer"
   ]
  },
  "1477328677": {
   "created_at": "2026-11-30T03:46:25Z",
-  "desc": "8x NMKD-Faces 160000 G, 8x NMKD-Faces 160000 G Download Free Windows x64, 8x NMKD-Faces 160000 G Pro Portable Setup Studio Edition, 8X Nmkd Faces 160000 G Local",
+  "desc": "8x NMKD-Faces 160000 G 8X Nmkd Faces 160000 G Local Ai, 8X Nmkd Faces 160000 G Local Ai, 8x NMKD-Faces 160000 G, 8X Nmkd Faces 160000 G Local Ai",
   "lang": "Python",
   "name": "DixonReilly/8x-nmkd-faces-160000-g-local-ai",
   "node_id": "R_kgDOWA4_JQ",
   "topics": [
-   "160000",
    "8x",
+   "8x-nmkd",
+   "8x-nmkd-2026",
+   "8x-nmkd-faces",
+   "8x-nmkd-faces-160000-g",
+   "8x-nmkd-faces-160000-g-installer",
    "8x-nmkd-faces-160000-g-local-ai",
-   "ai",
-   "download",
-   "faces",
-   "free",
-   "local",
-   "nmkd",
-   "portable",
-   "pro",
-   "setup",
-   "windows",
-   "x64"
+   "8x-nmkd-faces-160000-g-portable",
+   "8x-nmkd-faces-160000-g-windows",
+   "8x-nmkd-faces-setup",
+   "8x-nmkd-portable",
+   "8x-nmkd-windows"
   ]
  },
  "1477328728": {
   "created_at": "2026-11-30T03:46:28Z",
-  "desc": "RealESRGAN x4, RealESRGAN x4 Download Free Windows x64, RealESRGAN x4 Pro Portable Setup Studio Edition, Realesrgan X4 Webui",
+  "desc": "Realesrgan X4 Webui, Realesrgan X4 Webui Windows, Realesrgan X4 Webui, RealESRGAN x4",
   "lang": "Python",
   "name": "Deank212/realesrgan-x4-webui",
   "node_id": "R_kgDOWA4_WA",
   "topics": [
-   "desktop",
-   "download",
-   "free",
-   "portable",
-   "pro",
+   "comfyui",
+   "ollama",
    "realesrgan",
+   "realesrgan-x4",
+   "realesrgan-x4-2026",
+   "realesrgan-x4-installer",
+   "realesrgan-x4-portable",
+   "realesrgan-x4-pro",
+   "realesrgan-x4-setup",
    "realesrgan-x4-webui",
-   "setup",
-   "studio",
-   "webui",
-   "windows",
-   "x4",
-   "x64"
+   "realesrgan-x4-windows",
+   "realesrganx4pro-installer"
   ]
  },
  "1477329121": {
@@ -653521,27 +654592,46 @@
    "stable-diffusion"
   ]
  },
+ "1477329144": {
+  "created_at": "2026-11-30T03:47:02Z",
+  "desc": "stable-diffusion-x4-upscaler Stable Diffusion X4 Upscaler Webui, Stable Diffusion X4 Upscaler Webui, stable-diffusion-x4-upscaler, Stable Diffusion X4 Upsc",
+  "lang": "Python",
+  "name": "watcher905/stable-diffusion-x4-upscaler-webui",
+  "node_id": "R_kgDOWA5A-A",
+  "topics": [
+   "stable",
+   "stable-diffusion",
+   "stable-diffusion-2026",
+   "stable-diffusion-portable",
+   "stable-diffusion-windows",
+   "stable-diffusion-x4",
+   "stable-diffusion-x4-setup",
+   "stable-diffusion-x4-upscaler",
+   "stable-diffusion-x4-upscaler-instal",
+   "stable-diffusion-x4-upscaler-portab",
+   "stable-diffusion-x4-upscaler-webui",
+   "stable-diffusion-x4-upscaler-window"
+  ]
+ },
  "1477329765": {
   "created_at": "2026-11-30T03:47:53Z",
-  "desc": "Stable Video Diffusion Image-to-Video, Stable Video Diffusion Image-to-Video Download Free Windows x64, Stable Video Diffusion Image-to-Video Pro Portable Setup",
+  "desc": "Stable Video Diffusion Image-to-Video Stable Video Diffusion Image To Video Webui, Stable Video Diffusion Image To Video Webui, Stable Video Diffusion Imag",
   "lang": "Python",
   "name": "saul2955/stable-video-diffusion-image-to-video-webui",
   "node_id": "R_kgDOWA5DZQ",
   "topics": [
-   "desktop",
-   "diffusion",
-   "download",
-   "free",
-   "image",
-   "portable",
-   "pro",
-   "setup",
+   "comfyui",
+   "ollama",
    "stable",
-   "to",
-   "video",
-   "webui",
-   "windows",
-   "x64"
+   "stable-video",
+   "stable-video-2026",
+   "stable-video-diffusion",
+   "stable-video-diffusion-image-to-vid",
+   "stable-video-diffusion-setup",
+   "stable-video-portable",
+   "stable-video-windows",
+   "stablevideodiffusion",
+   "stablevideodiffusion-install"
   ]
  },
  "1477329772": {
@@ -653567,360 +654657,501 @@
  },
  "1477330187": {
   "created_at": "2026-11-30T03:48:29Z",
-  "desc": "stable cascade stage c.safetensors, stable cascade stage c.safetensors Download Free Windows x64, stable cascade stage c.safetensors Pro Portable Setup Studio E",
+  "desc": "stable cascade stage c.safetensors Stable Cascade Stage C Safetensors, Stable Cascade Stage C Safetensors, stable cascade stage c.safetensors, Stable Casca",
   "lang": "Python",
   "name": "haproxy66/stable-cascade-stage-c-safetensors-portable",
   "node_id": "R_kgDOWA5FCw",
   "topics": [
-   "cascade",
-   "desktop",
-   "download",
-   "free",
-   "portable",
-   "pro",
-   "safetensors",
-   "setup",
+   "comfyui",
+   "ollama",
    "stable",
+   "stable-cascade",
+   "stable-cascade-2026",
+   "stable-cascade-portable",
+   "stable-cascade-stage",
    "stable-cascade-stage-c-safetensors",
-   "stage",
-   "studio",
-   "windows",
-   "x64"
+   "stable-cascade-stage-setup",
+   "stable-cascade-windows",
+   "stablecascadestagec-installe",
+   "stablecascadestagecpro"
   ]
  },
  "1477330213": {
   "created_at": "2026-11-30T03:48:32Z",
-  "desc": "stable cascade stage b.safetensors, stable cascade stage b.safetensors Download Free Windows x64, stable cascade stage b.safetensors Pro Portable Setup Studio E",
+  "desc": "stable cascade stage b.safetensors Stable Cascade Stage B Safetensors Local Ai, Stable Cascade Stage B Safetensors Local Ai, stable cascade stage b.safeten",
   "lang": "Python",
   "name": "echopuffin/stable-cascade-stage-b-safetensors-local-ai",
   "node_id": "R_kgDOWA5FJQ",
   "topics": [
-   "ai",
-   "cascade",
-   "desktop",
-   "download",
-   "free",
-   "local",
-   "portable",
-   "pro",
-   "safetensors",
-   "setup",
+   "comfyui",
+   "ollama",
    "stable",
-   "stage",
-   "windows",
-   "x64"
+   "stable-cascade",
+   "stable-cascade-2026",
+   "stable-cascade-portable",
+   "stable-cascade-stage",
+   "stable-cascade-stage-b-safetensors",
+   "stable-cascade-stage-setup",
+   "stable-cascade-windows",
+   "stablecascadestageb-installe",
+   "stablecascadestagebpro"
   ]
  },
  "1477330723": {
   "created_at": "2026-11-30T03:49:18Z",
-  "desc": "Stable Cascade: stage c bf16.safetensors, Stable Cascade: stage c bf16.safetensors Download Free Windows x64, Stable Cascade: stage c bf16.safetensors Pro Porta",
+  "desc": "Stable Cascade: stage c bf16.safetensors Stable Cascade Stage C, Stable Cascade Stage C, Stable Cascade: stage c bf16.safetensors, Stable Cascade Stage C",
   "lang": "Python",
   "name": "upland455/stable-cascade-stage-c-portable",
   "node_id": "R_kgDOWA5HIw",
   "topics": [
-   "cascade",
-   "desktop",
-   "download",
-   "free",
-   "portable",
-   "pro",
-   "setup",
    "stable",
+   "stable-cascade",
+   "stable-cascade-2026",
+   "stable-cascade-portable",
+   "stable-cascade-stage",
    "stable-cascade-stage-c",
-   "stage",
-   "studio",
-   "windows",
-   "x64"
+   "stable-cascade-stage-c-bf16-safeten",
+   "stable-cascade-stage-c-portable",
+   "stable-cascade-stage-setup",
+   "stable-cascade-windows",
+   "stablecascadestagec-installe",
+   "stablecascadestagecpro"
   ]
  },
  "1477330727": {
   "created_at": "2026-11-30T03:49:18Z",
-  "desc": "Stable Cascade: stage b lite.safetensors, Stable Cascade: stage b lite.safetensors Download Free Windows x64, Stable Cascade: stage b lite.safetensors Pro Porta",
+  "desc": "Stable Cascade: stage b lite.safetensors Stable Cascade Stage B Local Ai, Stable Cascade Stage B Local Ai, Stable Cascade: stage b lite.safetensors, Stable",
   "lang": "Python",
   "name": "thatcherrivet27/stable-cascade-stage-b-local-ai",
   "node_id": "R_kgDOWA5HJw",
   "topics": [
-   "ai",
-   "cascade",
-   "desktop",
-   "download",
-   "free",
-   "local",
-   "portable",
-   "pro",
-   "setup",
+   "comfyui",
    "stable",
+   "stable-cascade",
+   "stable-cascade-2026",
+   "stable-cascade-portable",
+   "stable-cascade-stage",
+   "stable-cascade-stage-b-lite-safeten",
    "stable-cascade-stage-b-local-ai",
-   "stage",
-   "windows",
-   "x64"
+   "stable-cascade-stage-setup",
+   "stable-cascade-windows",
+   "stablecascadestageb-installe",
+   "stablecascadestagebpro"
+  ]
+ },
+ "1477330737": {
+  "created_at": "2026-11-30T03:49:19Z",
+  "desc": "Stable Cascade: effnet encoder.safetensors Stable Cascade Effnet Encoder Fp8, Stable Cascade Effnet Encoder Fp8, Stable Cascade: effnet encoder.safetensors",
+  "lang": "Python",
+  "name": "Teresa7387/stable-cascade-effnet-encoder-fp8",
+  "node_id": "R_kgDOWA5HMQ",
+  "topics": [
+   "comfyui",
+   "stable",
+   "stable-cascade",
+   "stable-cascade-2026",
+   "stable-cascade-effnet",
+   "stable-cascade-effnet-encoder-fp8",
+   "stable-cascade-effnet-encoder-safet",
+   "stable-cascade-effnet-setup",
+   "stable-cascade-portable",
+   "stable-cascade-windows",
+   "stablecascadeeffnet-installe",
+   "stablecascadeeffnetpro"
   ]
  },
  "1477331200": {
   "created_at": "2026-11-30T03:49:57Z",
-  "desc": "SDXL-Turbo 1.0, SDXL-Turbo 1.0 Download Free Windows x64, SDXL-Turbo 1.0 Pro Portable Setup Studio Edition, Sdxl Turbo 1 0 Cuda",
+  "desc": "SDXL-Turbo 1.0 Sdxl Turbo 1 0 Cuda, Sdxl Turbo 1 0 Cuda, SDXL-Turbo 1.0, Sdxl Turbo 1 0 Cuda",
   "lang": "Python",
   "name": "straitochre/sdxl-turbo-1-0-cuda",
   "node_id": "R_kgDOWA5JAA",
   "topics": [
-   "cuda",
-   "desktop",
-   "download",
-   "free",
-   "portable",
-   "pro",
    "sdxl",
+   "sdxl-turbo",
+   "sdxl-turbo-1",
+   "sdxl-turbo-1-0",
    "sdxl-turbo-1-0-cuda",
-   "setup",
-   "studio",
-   "turbo",
-   "windows",
-   "x64"
+   "sdxl-turbo-1-0-installer",
+   "sdxl-turbo-1-0-portable",
+   "sdxl-turbo-1-0-windows",
+   "sdxl-turbo-1-setup",
+   "sdxl-turbo-2026",
+   "sdxl-turbo-portable",
+   "sdxl-turbo-windows"
   ]
  },
  "1477331813": {
   "created_at": "2026-11-30T03:50:44Z",
-  "desc": "SDXL FP16 VAE Fix, SDXL FP16 VAE Fix Download Free Windows x64, SDXL FP16 VAE Fix Pro Portable Setup Studio Edition, Sdxl Fp16 Vae Fix Cuda",
+  "desc": "Sdxl Fp16 Vae Fix Cuda, Sdxl Fp16 Vae Fix Cuda Windows, Sdxl Fp16 Vae Fix Cuda, SDXL FP16 VAE Fix",
   "lang": "Python",
   "name": "eaves-riverbed/sdxl-fp16-vae-fix-cuda",
   "node_id": "R_kgDOWA5LZQ",
   "topics": [
-   "cuda",
-   "desktop",
-   "download",
-   "fix",
-   "fp16",
-   "free",
-   "portable",
-   "pro",
    "sdxl",
+   "sdxl-fp16",
+   "sdxl-fp16-2026",
+   "sdxl-fp16-portable",
+   "sdxl-fp16-vae",
+   "sdxl-fp16-vae-fix",
    "sdxl-fp16-vae-fix-cuda",
-   "setup",
-   "vae",
-   "windows",
-   "x64"
+   "sdxl-fp16-vae-fix-installer",
+   "sdxl-fp16-vae-fix-portable",
+   "sdxl-fp16-vae-fix-windows",
+   "sdxl-fp16-vae-setup",
+   "sdxl-fp16-windows"
   ]
  },
  "1477331832": {
   "created_at": "2026-11-30T03:50:46Z",
-  "desc": "sd xl base 1.0.safetensors, sd xl base 1.0.safetensors Download Free Windows x64, sd xl base 1.0.safetensors Pro Portable Setup Studio Edition, SD XL Base 1 0 S",
+  "desc": "sd xl base 1.0.safetensors Sd Xl Base 1 0 Safetensors, Sd Xl Base 1 0 Safetensors, sd xl base 1.0.safetensors, Sd Xl Base 1 0 Safetensors",
   "lang": "Python",
   "name": "kindle-riverbed/sd-xl-base-1-0-safetensors-portable",
   "node_id": "R_kgDOWA5LeA",
   "topics": [
-   "base",
-   "desktop",
-   "download",
-   "free",
-   "portable",
-   "pro",
-   "safetensors",
    "sd",
+   "sd-xl",
+   "sd-xl-2026",
+   "sd-xl-base",
    "sd-xl-base-1-0-safetensors",
-   "setup",
-   "studio",
-   "windows",
-   "x64",
-   "xl"
+   "sd-xl-base-1-0-safetensors-installe",
+   "sd-xl-base-1-0-safetensors-portable",
+   "sd-xl-base-1-0-safetensors-windows",
+   "sd-xl-base-setup",
+   "sd-xl-portable",
+   "sd-xl-windows",
+   "sdxlbase10-installer"
   ]
  },
  "1477331837": {
   "created_at": "2026-11-30T03:50:46Z",
-  "desc": "sd xl refiner 1.0 0.9vae.safetensors, sd xl refiner 1.0 0.9vae.safetensors Download Free Windows x64, sd xl refiner 1.0 0.9vae.safetensors Pro Portable Setup St",
+  "desc": "sd xl refiner 1.0 0.9vae.safetensors Sd Xl Refiner 1 0 9Vae Webui, Sd Xl Refiner 1 0 9Vae Webui, sd xl refiner 1.0 0.9vae.safetensors, Sd Xl Refiner 1 0 9V",
   "lang": "Python",
   "name": "sablechunk/sd-xl-refiner-1-0-9vae-webui",
   "node_id": "R_kgDOWA5LfQ",
   "topics": [
-   "9vae",
-   "desktop",
-   "download",
-   "free",
-   "portable",
-   "pro",
-   "refiner",
    "sd",
+   "sd-xl",
+   "sd-xl-2026",
+   "sd-xl-portable",
+   "sd-xl-refiner",
+   "sd-xl-refiner-1-0-0-9vae-safetensor",
    "sd-xl-refiner-1-0-9vae-webui",
-   "setup",
-   "webui",
-   "windows",
-   "x64",
-   "xl"
+   "sd-xl-refiner-setup",
+   "sd-xl-refiner-windows",
+   "sd-xl-windows",
+   "sdxlrefiner1009vae-installer",
+   "sdxlrefiner1009vaepro"
+  ]
+ },
+ "1477332345": {
+  "created_at": "2026-11-30T03:51:23Z",
+  "desc": "Sdxl Lightning Lora Webui, Sdxl Lightning Lora Webui Windows, Sdxl Lightning Lora Webui, SDXL Lightning LoRA",
+  "lang": "Python",
+  "name": "rollback94/sdxl-lightning-lora-webui",
+  "node_id": "R_kgDOWA5NeQ",
+  "topics": [
+   "sdxl",
+   "sdxl-lightning",
+   "sdxl-lightning-2026",
+   "sdxl-lightning-lora",
+   "sdxl-lightning-lora-installer",
+   "sdxl-lightning-lora-portable",
+   "sdxl-lightning-lora-setup",
+   "sdxl-lightning-lora-webui",
+   "sdxl-lightning-lora-windows",
+   "sdxl-lightning-portable",
+   "sdxl-lightning-windows",
+   "sdxllightninglorapro-install"
+  ]
+ },
+ "1477332382": {
+  "created_at": "2026-11-30T03:51:26Z",
+  "desc": "Dmd2 Lora Fp8, Dmd2 Lora Fp8 Windows, Dmd2 Lora Fp8, DMD2 LoRA",
+  "lang": "Python",
+  "name": "firmwareudp723/dmd2-lora-fp8",
+  "node_id": "R_kgDOWA5Nng",
+  "topics": [
+   "comfyui",
+   "dmd2",
+   "dmd2-lora",
+   "dmd2-lora-2026",
+   "dmd2-lora-fp8",
+   "dmd2-lora-installer",
+   "dmd2-lora-portable",
+   "dmd2-lora-pro",
+   "dmd2-lora-setup",
+   "dmd2-lora-windows",
+   "ollama",
+   "stable-diffusion"
+  ]
+ },
+ "1477332949": {
+  "created_at": "2026-11-30T03:52:11Z",
+  "desc": "Hyper-SD LoRA - FLUX.1 Hyper Sd Lora Flux 1 Cuda, Hyper Sd Lora Flux 1 Cuda, Hyper-SD LoRA - FLUX.1, Hyper Sd Lora Flux 1 Cuda",
+  "lang": "Python",
+  "name": "clover9251/hyper-sd-lora-flux-1-cuda",
+  "node_id": "R_kgDOWA5P1Q",
+  "topics": [
+   "hyper",
+   "hyper-sd",
+   "hyper-sd-2026",
+   "hyper-sd-lora",
+   "hyper-sd-lora---flux-1",
+   "hyper-sd-lora-flux-1",
+   "hyper-sd-lora-flux-1-cuda",
+   "hyper-sd-lora-flux-1-installer",
+   "hyper-sd-lora-flux-1-portable",
+   "hyper-sd-lora-flux-1-windows",
+   "hyper-sd-portable",
+   "hyper-sd-windows"
   ]
  },
  "1477332959": {
   "created_at": "2026-11-30T03:52:12Z",
-  "desc": "ImageBlender, ImageBlender Download Free Windows x64, ImageBlender Pro Portable Setup Studio Edition, Imageblender Webui",
+  "desc": "Imageblender Webui, Imageblender Webui Windows, Imageblender Webui, ImageBlender",
   "lang": "Python",
   "name": "Lindam103/imageblender-webui",
   "node_id": "R_kgDOWA5P3w",
   "topics": [
-   "desktop",
-   "download",
-   "free",
+   "comfyui",
    "imageblender",
+   "imageblender-2026",
+   "imageblender-installer",
+   "imageblender-portable",
+   "imageblender-pro",
+   "imageblender-setup",
    "imageblender-webui",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
-   "webui",
-   "windows",
-   "x64"
+   "imageblender-windows",
+   "imageblenderpro-installer",
+   "ollama",
+   "stable-diffusion"
+  ]
+ },
+ "1477333443": {
+  "created_at": "2026-11-30T03:52:48Z",
+  "desc": "Comfyui Image Workflows Local Ai, Comfyui Image Workflows Local Ai Windows, Comfyui Image Workflows Local Ai, ComfyUI Image Workflows",
+  "lang": "Python",
+  "name": "harvestdell/comfyui-image-workflows-local-ai",
+  "node_id": "R_kgDOWA5Rww",
+  "topics": [
+   "comfyui",
+   "comfyui-image",
+   "comfyui-image-2026",
+   "comfyui-image-portable",
+   "comfyui-image-windows",
+   "comfyui-image-workflows",
+   "comfyui-image-workflows-installer",
+   "comfyui-image-workflows-local-ai",
+   "comfyui-image-workflows-portable",
+   "comfyui-image-workflows-setup",
+   "comfyui-image-workflows-windows",
+   "comfyuiimage-installer"
   ]
  },
  "1477334277": {
   "created_at": "2026-11-30T03:53:54Z",
-  "desc": "or Minimize Color Contamination, or Minimize Color Contamination Download Free Windows x64, or Minimize Color Contamination Pro Portable Setup Studio Edition, O",
+  "desc": "Or Minimize Color Contamination Cuda, Or Minimize Color Contamination Cuda Windows, Or Minimize Color Contamination Cuda, or Minimize Color Contamination",
   "lang": "Python",
   "name": "htrujillo57/or-minimize-color-contamination-cuda",
   "node_id": "R_kgDOWA5VBQ",
   "topics": [
-   "color",
-   "contamination",
-   "cuda",
-   "desktop",
-   "download",
-   "free",
-   "minimize",
    "or",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
-   "windows",
-   "x64"
+   "or-minimize",
+   "or-minimize-2026",
+   "or-minimize-color",
+   "or-minimize-color-contamination",
+   "or-minimize-color-contamination-cud",
+   "or-minimize-color-setup",
+   "or-minimize-color-windows",
+   "or-minimize-portable",
+   "or-minimize-windows",
+   "orminimizecolorpro",
+   "orminimizecolorpro-installer"
   ]
  },
  "1477334283": {
   "created_at": "2026-11-30T03:53:55Z",
-  "desc": "CyberRealistic Z-Image Turbo, CyberRealistic Z-Image Turbo Download Free Windows x64, CyberRealistic Z-Image Turbo Pro Portable Setup Studio Edition, Cyberreali",
+  "desc": "CyberRealistic Z-Image Turbo Cyberrealistic Z Image Turbo Local Ai, Cyberrealistic Z Image Turbo Local Ai, CyberRealistic Z-Image Turbo, Cyberrealistic Z I",
   "lang": "Python",
   "name": "cannon976/cyberrealistic-z-image-turbo-local-ai",
   "node_id": "R_kgDOWA5VCw",
   "topics": [
-   "ai",
    "cyberrealistic",
-   "desktop",
-   "download",
-   "free",
-   "image",
-   "local",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
-   "turbo",
-   "windows",
-   "x64"
+   "cyberrealistic-z",
+   "cyberrealistic-z-2026",
+   "cyberrealistic-z-image",
+   "cyberrealistic-z-image-setup",
+   "cyberrealistic-z-image-turbo",
+   "cyberrealistic-z-image-turbo-instal",
+   "cyberrealistic-z-image-turbo-local",
+   "cyberrealistic-z-image-turbo-portab",
+   "cyberrealistic-z-image-turbo-window",
+   "cyberrealistic-z-portable",
+   "cyberrealistic-z-windows"
+  ]
+ },
+ "1477334289": {
+  "created_at": "2026-11-30T03:53:55Z",
+  "desc": "WAN 2.2 Workflow T2V-I2V-T2I Wan 2 Workflow T2V I2V T2I Fp8, Wan 2 Workflow T2V I2V T2I Fp8, WAN 2.2 Workflow T2V-I2V-T2I, Wan 2 Workflow T2V I2V T2I Fp8",
+  "lang": "Python",
+  "name": "puffin-mortar/wan-2-workflow-t2v-i2v-t2i-fp8",
+  "node_id": "R_kgDOWA5VEQ",
+  "topics": [
+   "wan",
+   "wan-2",
+   "wan-2-2",
+   "wan-2-2-workflow-t2v-i2v-t2i",
+   "wan-2-2-workflow-t2v-i2v-t2i-instal",
+   "wan-2-2-workflow-t2v-i2v-t2i-portab",
+   "wan-2-2-workflow-t2v-i2v-t2i-window",
+   "wan-2-2026",
+   "wan-2-portable",
+   "wan-2-windows",
+   "wan-2-workflow-setup",
+   "wan-2-workflow-t2v-i2v-t2i-fp8"
   ]
  },
  "1477334324": {
   "created_at": "2026-11-30T03:53:58Z",
-  "desc": "SeedVarianceEnhancer, SeedVarianceEnhancer Download Free Windows x64, SeedVarianceEnhancer Pro Portable Setup Studio Edition, Seedvarianceenhancer Webui",
+  "desc": "Seedvarianceenhancer Webui, Seedvarianceenhancer Webui Windows, Seedvarianceenhancer Webui, SeedVarianceEnhancer",
   "lang": "Python",
   "name": "Woodrowm43/seedvarianceenhancer-webui",
   "node_id": "R_kgDOWA5VNA",
   "topics": [
-   "desktop",
-   "download",
-   "free",
-   "portable",
-   "pro",
+   "comfyui",
+   "ollama",
    "seedvarianceenhancer",
+   "seedvarianceenhancer-2026",
+   "seedvarianceenhancer-install",
+   "seedvarianceenhancer-installer",
+   "seedvarianceenhancer-portable",
+   "seedvarianceenhancer-pro",
+   "seedvarianceenhancer-setup",
    "seedvarianceenhancer-webui",
-   "setup",
-   "studio",
-   "webui",
-   "windows",
-   "x64"
+   "seedvarianceenhancer-windows",
+   "stable-diffusion"
   ]
  },
  "1477335448": {
   "created_at": "2026-11-30T03:55:25Z",
-  "desc": "Anima Workflows, Anima Workflows Download Free Windows x64, Anima Workflows Pro Portable Setup Studio Edition, Anima Workflows",
+  "desc": "Anima Workflows, Anima Workflows Windows, Anima Workflows, Anima Workflows",
   "lang": "Python",
   "name": "signaller877/anima-workflows-portable",
   "node_id": "R_kgDOWA5ZmA",
   "topics": [
    "anima",
    "anima-workflows",
-   "desktop",
-   "download",
-   "free",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
-   "windows",
-   "workflows",
-   "x64"
+   "anima-workflows-2026",
+   "anima-workflows-installer",
+   "anima-workflows-portable",
+   "anima-workflows-pro",
+   "anima-workflows-setup",
+   "anima-workflows-windows",
+   "animaworkflowspro",
+   "animaworkflowspro-installer",
+   "comfyui",
+   "ollama"
   ]
  },
  "1477335451": {
   "created_at": "2026-11-30T03:55:25Z",
-  "desc": "Uncensored, Uncensored Windows x64 Portable, Uncensored Local AI WebUI FP8 CUDA Download, Uncensored Fp8",
+  "desc": "Local Studio Uncensored Fp8, Uncensored Fp8, Local Studio, Uncensored Fp8",
   "lang": "Python",
   "name": "reeves403/uncensored-fp8",
   "node_id": "R_kgDOWA5Zmw",
   "topics": [
    "comfyui",
    "cuda",
-   "download",
-   "fp8",
    "llm",
-   "local-ai",
+   "local-studio",
    "ollama",
-   "portable",
    "stable-diffusion",
-   "uncensored",
-   "uncensored-fp8",
-   "webui",
-   "windows-x64"
+   "uncensored-fp8"
+  ]
+ },
+ "1477335460": {
+  "created_at": "2026-11-30T03:55:26Z",
+  "desc": "Hunyuan Allinone Local Ai, Hunyuan Allinone Local Ai Windows, Hunyuan Allinone Local Ai, Hunyuan AllInOne",
+  "lang": "Python",
+  "name": "scottydlamini88/hunyuan-allinone-local-ai",
+  "node_id": "R_kgDOWA5ZpA",
+  "topics": [
+   "comfyui",
+   "hunyuan",
+   "hunyuan-allinone",
+   "hunyuan-allinone-2026",
+   "hunyuan-allinone-installer",
+   "hunyuan-allinone-local-ai",
+   "hunyuan-allinone-portable",
+   "hunyuan-allinone-pro",
+   "hunyuan-allinone-setup",
+   "hunyuan-allinone-windows",
+   "hunyuanallinonepro",
+   "hunyuanallinonepro-installer"
   ]
  },
  "1477335885": {
   "created_at": "2026-11-30T03:55:59Z",
-  "desc": "Lustify Workflows, Lustify Workflows Download Free Windows x64, Lustify Workflows Pro Portable Setup Studio Edition, Lustify Workflows Cuda",
+  "desc": "Lustify Workflows Cuda, Lustify Workflows Cuda Windows, Lustify Workflows Cuda, Lustify Workflows",
   "lang": "Python",
   "name": "AttilaKirby95/lustify-workflows-cuda",
   "node_id": "R_kgDOWA5bTQ",
   "topics": [
-   "cuda",
-   "desktop",
-   "download",
-   "free",
+   "comfyui",
    "lustify",
+   "lustify-workflows",
+   "lustify-workflows-2026",
    "lustify-workflows-cuda",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
-   "windows",
-   "workflows",
-   "x64"
+   "lustify-workflows-installer",
+   "lustify-workflows-portable",
+   "lustify-workflows-pro",
+   "lustify-workflows-setup",
+   "lustify-workflows-windows",
+   "lustifyworkflowspro",
+   "lustifyworkflowspro-installe"
   ]
  },
  "1477335942": {
   "created_at": "2026-11-30T03:56:03Z",
-  "desc": "Moody ZIB + ZIT Simple Workflow, Moody ZIB + ZIT Simple Workflow Download Free Windows x64, Moody ZIB + ZIT Simple Workflow Pro Portable Setup Studio Edition, M",
+  "desc": "Moody ZIB + ZIT Simple Workflow Moody Zib Zit Simple Workflow Local Ai, Moody Zib Zit Simple Workflow Local Ai, Moody ZIB + ZIT Simple Workflow, Moody Zib ",
   "lang": "Python",
   "name": "ironwoodflink/moody-zib-zit-simple-workflow-local-ai",
   "node_id": "R_kgDOWA5bhg",
   "topics": [
-   "ai",
-   "download",
-   "free",
-   "local",
    "moody",
-   "portable",
-   "pro",
-   "setup",
-   "simple",
-   "windows",
-   "workflow",
-   "x64",
-   "zib",
-   "zit"
+   "moody-zib",
+   "moody-zib-2026",
+   "moody-zib-portable",
+   "moody-zib-windows",
+   "moody-zib-zit",
+   "moody-zib-zit-setup",
+   "moody-zib-zit-simple-workflow",
+   "moody-zib-zit-simple-workflow-local",
+   "moody-zib-zit-simple-workflow-porta",
+   "moody-zib-zit-simple-workflow-windo",
+   "moodyzibzitsimplepro-install"
+  ]
+ },
+ "1477336568": {
+  "created_at": "2026-11-30T03:56:52Z",
+  "desc": "LTX Director + ID LoRA + Ltx Director Id Lora, Ltx Director Id Lora, LTX Director + ID LoRA +, Ltx Director Id Lora",
+  "lang": "Python",
+  "name": "perl564/ltx-director-id-lora-portable",
+  "node_id": "R_kgDOWA5d-A",
+  "topics": [
+   "ltx",
+   "ltx-director",
+   "ltx-director-2026",
+   "ltx-director-id",
+   "ltx-director-id-lora",
+   "ltx-director-id-lora-installer",
+   "ltx-director-id-lora-portable",
+   "ltx-director-id-lora-windows",
+   "ltx-director-id-setup",
+   "ltx-director-portable",
+   "ltx-director-windows",
+   "ltxdirectoridlorapro-install"
   ]
  },
  "1477336613": {
@@ -653946,46 +655177,107 @@
  },
  "1477336962": {
   "created_at": "2026-11-30T03:57:26Z",
-  "desc": "JBOOGX & MACHINE LEARNER ANIMATEDIFF WORKFLOW, JBOOGX & MACHINE LEARNER ANIMATEDIFF WORKFLOW Download Free Windows x64, JBOOGX & MACHINE LEARNER ANIMATEDIFF WOR",
+  "desc": "JBOOGX & MACHINE LEARNER ANIMATEDIFF WORKFLOW Jboogx Machine Learner Animatediff Webui, Jboogx Machine Learner Animatediff Webui, JBOOGX & MACHINE LEARNER ",
   "lang": "Python",
   "name": "copserotor/jboogx-machine-learner-animatediff-webui",
   "node_id": "R_kgDOWA5fgg",
   "topics": [
-   "animatediff",
-   "desktop",
-   "download",
-   "free",
+   "comfyui",
    "jboogx",
-   "learner",
-   "machine",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
-   "webui",
-   "windows",
-   "x64"
+   "jboogx-machine",
+   "jboogx-machine-2026",
+   "jboogx-machine-learner",
+   "jboogx-machine-learner-animatediff",
+   "jboogx-machine-learner-setup",
+   "jboogx-machine-portable",
+   "jboogx-machine-windows",
+   "jboogxmachinelearner",
+   "jboogxmachinelearner-install",
+   "ollama"
+  ]
+ },
+ "1477337042": {
+  "created_at": "2026-11-30T03:57:33Z",
+  "desc": "Ltx Image To Video With Stg Fp8, Ltx Image To Video With Stg Fp8 Windows, Ltx Image To Video With Stg Fp8, LTX IMAGE to VIDEO with STG",
+  "lang": "Python",
+  "name": "yogurttern/ltx-image-to-video-with-stg-fp8",
+  "node_id": "R_kgDOWA5f0g",
+  "topics": [
+   "ltx",
+   "ltx-image",
+   "ltx-image-2026",
+   "ltx-image-portable",
+   "ltx-image-to-setup",
+   "ltx-image-to-video-with-stg",
+   "ltx-image-to-video-with-stg-fp8",
+   "ltx-image-to-video-with-stg-install",
+   "ltx-image-to-video-with-stg-portabl",
+   "ltx-image-to-video-with-stg-windows",
+   "ltx-image-video",
+   "ltx-image-windows"
+  ]
+ },
+ "1477337112": {
+  "created_at": "2026-11-30T03:57:39Z",
+  "desc": "Comfyui Inpaint Workflow Cuda, Comfyui Inpaint Workflow Cuda Windows, Comfyui Inpaint Workflow Cuda, ComfyUI inpaint workflow",
+  "lang": "Python",
+  "name": "vazquez508/comfyui-inpaint-workflow-cuda",
+  "node_id": "R_kgDOWA5gGA",
+  "topics": [
+   "comfyui",
+   "comfyui-inpaint",
+   "comfyui-inpaint-2026",
+   "comfyui-inpaint-portable",
+   "comfyui-inpaint-windows",
+   "comfyui-inpaint-workflow",
+   "comfyui-inpaint-workflow-cuda",
+   "comfyui-inpaint-workflow-installer",
+   "comfyui-inpaint-workflow-portable",
+   "comfyui-inpaint-workflow-setup",
+   "comfyui-inpaint-workflow-windows",
+   "comfyuiinpaint-installer"
   ]
  },
  "1477337745": {
   "created_at": "2026-11-30T03:58:36Z",
-  "desc": "gpt2, gpt2 Download Free Windows x64, gpt2 Pro Portable Setup Studio Edition, Gpt2 Webui",
+  "desc": "Gpt2 Webui, Gpt2 Webui Windows, Gpt2 Webui, gpt2",
   "lang": "Python",
   "name": "Jeffereyn163/gpt2-webui",
   "node_id": "R_kgDOWA5ikQ",
   "topics": [
-   "desktop",
-   "download",
-   "free",
+   "comfyui",
    "gpt2",
+   "gpt2-2026",
+   "gpt2-installer",
+   "gpt2-portable",
+   "gpt2-pro",
+   "gpt2-setup",
    "gpt2-webui",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
-   "webui",
-   "windows",
-   "x64"
+   "gpt2-windows",
+   "llm",
+   "ollama",
+   "stable-diffusion"
+  ]
+ },
+ "1477337793": {
+  "created_at": "2026-11-30T03:58:39Z",
+  "desc": "whisperkit-coreml Whisperkit Coreml, Whisperkit Coreml, whisperkit-coreml, Whisperkit Coreml",
+  "lang": "Python",
+  "name": "tesfayevillanueva39008/whisperkit-coreml-portable",
+  "node_id": "R_kgDOWA5iwQ",
+  "topics": [
+   "comfyui",
+   "ollama",
+   "whisperkit",
+   "whisperkit-coreml",
+   "whisperkit-coreml-2026",
+   "whisperkit-coreml-installer",
+   "whisperkit-coreml-portable",
+   "whisperkit-coreml-pro",
+   "whisperkit-coreml-setup",
+   "whisperkit-coreml-windows",
+   "whisperkitcoremlpro",
+   "whisperkitcoremlpro-installe"
   ]
  },
  "1477341882": {
@@ -653998,24 +655290,23 @@
  },
  "1477344446": {
   "created_at": "2026-11-30T04:07:44Z",
-  "desc": "DLSS 4 & DLSS 5 Transformer Pack, DLSS 4 & DLSS 5 Transformer Pack Download Free Windows x64, DLSS 4 & DLSS 5 Transformer Pack Pro Portable Setup Studio Edition",
+  "desc": "DLSS 4 & DLSS 5 Transformer Pack Dlss 4 Dlss 5 Transformer Pack Upscaler, Dlss 4 Dlss 5 Transformer Pack Upscaler, DLSS 4 & DLSS 5 Transformer Pack, Dlss 4",
   "lang": "Python",
   "name": "sylvestermcintosh88933/dlss-4-dlss-5-transformer-pack-upscaler",
   "node_id": "R_kgDOWA58vg",
   "topics": [
-   "desktop",
    "dlss",
-   "download",
-   "free",
-   "pack",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
-   "transformer",
-   "upscaler",
-   "windows",
-   "x64"
+   "dlss-4",
+   "dlss-4-2026",
+   "dlss-4-dlss",
+   "dlss-4-dlss-5-transformer-pack",
+   "dlss-4-dlss-5-transformer-pack-2026",
+   "dlss-4-dlss-5-transformer-pack-setu",
+   "dlss-4-dlss-5-transformer-pack-upsc",
+   "dlss-4-dlss-5-transformer-pack-wind",
+   "dlss-4-dlss-setup",
+   "dlss-4-portable",
+   "dlss-4-windows"
   ]
  },
  "1477370235": {
@@ -654197,113 +655488,149 @@
  },
  "1477526990": {
   "created_at": "2026-11-30T07:44:04Z",
-  "desc": "LDSR, LDSR Download Free Windows x64, LDSR Pro Portable Setup Studio Edition, Ldsr",
+  "desc": "Ldsr Portable, Ldsr Portable Windows, Ldsr Portable, LDSR",
   "lang": "Python",
   "name": "samlheath/ldsr-portable-x64",
   "node_id": "R_kgDOWBFFzg",
   "topics": [
-   "desktop",
-   "download",
-   "free",
+   "comfyui",
    "ldsr",
+   "ldsr-2026",
+   "ldsr-installer",
    "ldsr-portable",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
-   "windows",
-   "x64"
+   "ldsr-portable-x64",
+   "ldsr-pro",
+   "ldsr-setup",
+   "ldsr-windows",
+   "llm",
+   "ollama",
+   "stable-diffusion"
   ]
  },
  "1477527487": {
   "created_at": "2026-11-30T07:44:37Z",
-  "desc": "GFPGAN 1.4, GFPGAN 1.4 Download Free Windows x64, GFPGAN 1.4 Pro Portable Setup Studio Edition, Gfpgan 1 4 Local AI",
+  "desc": "GFPGAN 1.4 Gfpgan 1 4 Local Ai, Gfpgan 1 4 Local Ai, GFPGAN 1.4, Gfpgan 1 4 Local Ai",
   "lang": "Python",
   "name": "washer65/gfpgan-1-4-local-ai-x64",
   "node_id": "R_kgDOWBFHvw",
   "topics": [
-   "ai",
-   "desktop",
-   "download",
-   "free",
    "gfpgan",
+   "gfpgan-1",
+   "gfpgan-1-2026",
+   "gfpgan-1-4",
+   "gfpgan-1-4-installer",
    "gfpgan-1-4-local-ai",
-   "local",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
-   "windows",
-   "x64"
+   "gfpgan-1-4-local-ai-x64",
+   "gfpgan-1-4-portable",
+   "gfpgan-1-4-setup",
+   "gfpgan-1-4-windows",
+   "gfpgan-1-portable",
+   "gfpgan-1-windows"
+  ]
+ },
+ "1477527505": {
+  "created_at": "2026-11-30T07:44:38Z",
+  "desc": "Stable Zero123 Fp8, Stable Zero123 Fp8 Windows, Stable Zero123 Fp8, Stable Zero123",
+  "lang": "Python",
+  "name": "keystone29321/stable-zero123-fp8-x64",
+  "node_id": "R_kgDOWBFH0Q",
+  "topics": [
+   "stable",
+   "stable-zero123",
+   "stable-zero123-2026",
+   "stable-zero123-fp8",
+   "stable-zero123-fp8-x64",
+   "stable-zero123-installer",
+   "stable-zero123-portable",
+   "stable-zero123-pro",
+   "stable-zero123-setup",
+   "stable-zero123-windows",
+   "stablezero123pro",
+   "stablezero123pro-installer"
   ]
  },
  "1477527578": {
   "created_at": "2026-11-30T07:44:43Z",
-  "desc": "sd xl base 1.0 0.9vae.safetensors, sd xl base 1.0 0.9vae.safetensors Download Free Windows x64, sd xl base 1.0 0.9vae.safetensors Pro Portable Setup Studio Edit",
+  "desc": "sd xl base 1.0 0.9vae.safetensors Sd Xl Base 1 0 9Vae Local Ai, Sd Xl Base 1 0 9Vae Local Ai, sd xl base 1.0 0.9vae.safetensors, Sd Xl Base 1 0 9Vae Local ",
   "lang": "Python",
   "name": "amirsmit43713/sd-xl-base-1-0-9vae-local-ai-x64",
   "node_id": "R_kgDOWBFIGg",
   "topics": [
-   "9vae",
-   "ai",
-   "base",
-   "download",
-   "free",
-   "local",
-   "portable",
-   "pro",
    "sd",
+   "sd-xl",
+   "sd-xl-2026",
+   "sd-xl-base",
+   "sd-xl-base-1-0-0-9vae-safetensors",
    "sd-xl-base-1-0-9vae-local-ai",
-   "setup",
-   "windows",
-   "x64",
-   "xl"
+   "sd-xl-base-1-0-9vae-local-ai-x64",
+   "sd-xl-base-setup",
+   "sd-xl-portable",
+   "sd-xl-windows",
+   "sdxlbase1009vaepro",
+   "sdxlbase1009vaepro-installer"
   ]
  },
  "1477528359": {
   "created_at": "2026-11-30T07:45:29Z",
-  "desc": "Minimax H3 SEED HUNTER, Minimax H3 SEED HUNTER Download Free Windows x64, Minimax H3 SEED HUNTER Pro Portable Setup Studio Edition, Minimax H3 Seed Hunter Cuda",
+  "desc": "Minimax H3 Seed Hunter Cuda, Minimax H3 Seed Hunter Cuda Windows, Minimax H3 Seed Hunter Cuda, Minimax H3 SEED HUNTER",
   "lang": "Python",
   "name": "containertimescale56917/minimax-h3-seed-hunter-cuda-x64",
   "node_id": "R_kgDOWBFLJw",
   "topics": [
-   "cuda",
-   "desktop",
-   "download",
-   "free",
-   "h3",
-   "hunter",
    "minimax",
+   "minimax-h3",
+   "minimax-h3-2026",
+   "minimax-h3-portable",
+   "minimax-h3-seed",
+   "minimax-h3-seed-hunter",
    "minimax-h3-seed-hunter-cuda",
-   "portable",
-   "pro",
-   "seed",
-   "setup",
-   "windows",
-   "x64"
+   "minimax-h3-seed-hunter-cuda-x64",
+   "minimax-h3-seed-hunter-installer",
+   "minimax-h3-seed-hunter-portable",
+   "minimax-h3-seed-hunter-windows",
+   "minimax-h3-windows"
+  ]
+ },
+ "1477528366": {
+  "created_at": "2026-11-30T07:45:29Z",
+  "desc": "Pony Fp8, Pony Fp8 Windows, Pony Fp8, Pony",
+  "lang": "Python",
+  "name": "stokerreplica8211/pony-fp8-x64",
+  "node_id": "R_kgDOWBFLLg",
+  "topics": [
+   "comfyui",
+   "ollama",
+   "pony",
+   "pony-2026",
+   "pony-fp8",
+   "pony-fp8-x64",
+   "pony-installer",
+   "pony-portable",
+   "pony-pro",
+   "pony-setup",
+   "pony-windows",
+   "stable-diffusion"
   ]
  },
  "1477533555": {
   "created_at": "2026-11-30T07:50:33Z",
-  "desc": "Sublime Text, Sublime Text Download Free Windows x64, Sublime Text Pro Portable Setup Studio Edition, Sublime Text Device Manager",
+  "desc": "Sublime Text Device Manager, Sublime Text Device Manager Windows, Sublime Text Device Manager, Sublime Text",
   "lang": "Python",
   "name": "marvinteixeira4379/sublime-text-device-manager",
   "node_id": "R_kgDOWBFfcw",
   "topics": [
-   "desktop",
-   "device",
-   "download",
-   "free",
-   "manager",
-   "portable",
-   "pro",
-   "setup",
-   "studio",
+   "ai-ide",
    "sublime",
+   "sublime-text",
+   "sublime-text-2026",
    "sublime-text-device-manager",
-   "text",
-   "windows",
-   "x64"
+   "sublime-text-machine-id-reset",
+   "sublime-text-portable",
+   "sublime-text-pro",
+   "sublime-text-reset",
+   "sublime-text-trial-reset",
+   "sublime-text-windows",
+   "sublimetextpro-installer"
   ]
  },
  "1477567314": {
@@ -654347,6 +655674,31 @@
   "name": "suki052/unspoken-heart",
   "node_id": "R_kgDOWBZY7A",
   "topics": []
+ },
+ "1477989417": {
+  "created_at": "2026-11-30T14:42:01Z",
+  "desc": "",
+  "lang": "JavaScript",
+  "name": "Amanshakya-code/BitsLogicReelAutomation",
+  "node_id": "R_kgDOWBhUKQ",
+  "topics": []
+ },
+ "1478027391": {
+  "created_at": "2026-11-30T15:11:45Z",
+  "desc": "Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion). Not affiliated with FUJIFILM.",
+  "lang": "Swift",
+  "name": "maam00/fujikit",
+  "node_id": "R_kgDOWBjofw",
+  "topics": [
+   "bluetooth-le",
+   "cli",
+   "fujifilm",
+   "photography",
+   "ptp",
+   "reverse-engineering",
+   "swift",
+   "x100vi"
+  ]
  },
  "1478182510": {
   "created_at": "2026-11-30T17:14:24Z",
@@ -654444,7 +655796,9 @@
    "cuda",
    "deepseek",
    "deepseek-r1",
+   "deepseek-r1-2026",
    "deepseek-r1-portable",
+   "deepseek-r1-windows",
    "download",
    "fp8",
    "local-ai",
@@ -654468,7 +655822,9 @@
    "local-ai",
    "ollama",
    "ollama-windows",
+   "ollama-windows-2026",
    "ollama-windows-portable",
+   "ollama-windows-portable-win64",
    "portable",
    "webui",
    "windows",
@@ -654545,8 +655901,10 @@
   "name": "sawmatrix/ultimate-vocal-remover-uvr5-local-ai",
   "node_id": "R_kgDOWB3Okg",
   "topics": [
+   "ai",
    "download",
    "free",
+   "local",
    "portable",
    "pro",
    "remover",
@@ -654558,6 +655916,528 @@
    "windows",
    "x64"
   ]
+ },
+ "1478383633": {
+  "created_at": "2026-11-30T20:05:11Z",
+  "desc": "Neural DSP Archetype: Plini X, Neural DSP Archetype: Plini X Download Free Windows x64, Neural DSP Archetype: Plini X Pro Portable Studio Setup, Neural Dsp Archetype Plini X Vst3",
+  "lang": "Python",
+  "name": "BramFelipe160/neural-dsp-archetype-plini-x-vst3",
+  "node_id": "R_kgDOWB5YEQ",
+  "topics": [
+   "archetype",
+   "download",
+   "dsp",
+   "free",
+   "neural",
+   "neural-dsp-archetype-plini-x",
+   "neural-dsp-archetype-plini-x-vst3",
+   "plini",
+   "portable",
+   "pro",
+   "setup",
+   "vst3",
+   "windows",
+   "x64"
+  ]
+ },
+ "1478383636": {
+  "created_at": "2026-11-30T20:05:11Z",
+  "desc": "Neural DSP Archetype: Cory Wong X, Neural DSP Archetype: Cory Wong X Download Free Windows x64, Neural DSP Archetype: Cory Wong X Pro Portable Studio Setup, Neural Dsp Archetype Cory Wong X Audio",
+  "lang": "Python",
+  "name": "snipedune/neural-dsp-archetype-cory-wong-x-audio-suite",
+  "node_id": "R_kgDOWB5YFA",
+  "topics": [
+   "archetype",
+   "audio",
+   "cory",
+   "download",
+   "dsp",
+   "free",
+   "neural",
+   "neural-dsp-archetype-cory-wong-x",
+   "portable",
+   "pro",
+   "setup",
+   "suite",
+   "windows",
+   "wong",
+   "x64"
+  ]
+ },
+ "1478383669": {
+  "created_at": "2026-11-30T20:05:13Z",
+  "desc": "Neural DSP Archetype: Nolly X, Neural DSP Archetype: Nolly X Download Free Windows x64, Neural DSP Archetype: Nolly X Pro Portable Studio Setup, Neural Dsp Archetype Nolly X Vst",
+  "lang": "Python",
+  "name": "foley91286/neural-dsp-archetype-nolly-x-pro-vst",
+  "node_id": "R_kgDOWB5YNQ",
+  "topics": [
+   "archetype",
+   "download",
+   "dsp",
+   "free",
+   "neural",
+   "neural-dsp-archetype-nolly-x",
+   "neural-dsp-archetype-nolly-x-pro-vs",
+   "nolly",
+   "portable",
+   "pro",
+   "setup",
+   "vst",
+   "windows",
+   "x64"
+  ]
+ },
+ "1478402567": {
+  "created_at": "2026-11-30T20:23:53Z",
+  "desc": "Midjourney, Midjourney Download Free Windows x64, Midjourney Pro Portable Studio Setup, Midjourney",
+  "lang": "Python",
+  "name": "cronjob92943/midjourney-desktop-portable",
+  "node_id": "R_kgDOWB6iBw",
+  "topics": [
+   "desktop",
+   "download",
+   "free",
+   "midjourney",
+   "midjourney-desktop",
+   "midjourney-download",
+   "midjourney-free",
+   "midjourney-portable",
+   "midjourney-pro",
+   "midjourney-setup",
+   "portable",
+   "pro",
+   "setup",
+   "windows",
+   "x64"
+  ]
+ },
+ "1478405611": {
+  "created_at": "2026-11-30T20:26:48Z",
+  "desc": "CosyVoice, CosyVoice Download Free Windows x64, CosyVoice Pro Portable Studio Setup, Cosyvoice",
+  "lang": "Python",
+  "name": "waldooliver792/cosyvoice-portable",
+  "node_id": "R_kgDOWB6t6w",
+  "topics": [
+   "cosyvoice",
+   "cosyvoice-2026",
+   "cosyvoice-download",
+   "cosyvoice-free",
+   "cosyvoice-portable",
+   "cosyvoice-pro",
+   "cosyvoice-setup",
+   "download",
+   "free",
+   "portable",
+   "pro",
+   "setup",
+   "windows",
+   "x64"
+  ]
+ },
+ "1478406282": {
+  "created_at": "2026-11-30T20:27:26Z",
+  "desc": "RealESRGAN x2, RealESRGAN x2 Download Free Windows x64, RealESRGAN x2 Pro Portable Studio Setup, Realesrgan X2",
+  "lang": "Python",
+  "name": "millet48/realesrgan-x2-portable",
+  "node_id": "R_kgDOWB6wig",
+  "topics": [
+   "download",
+   "free",
+   "portable",
+   "pro",
+   "realesrgan",
+   "realesrgan-x2",
+   "realesrgan-x2-download",
+   "realesrgan-x2-free",
+   "realesrgan-x2-portable",
+   "realesrgan-x2-pro",
+   "realesrgan-x2-setup",
+   "setup",
+   "windows",
+   "x2",
+   "x64"
+  ]
+ },
+ "1478407354": {
+  "created_at": "2026-11-30T20:28:25Z",
+  "desc": "RestoreFormer, RestoreFormer Download Free Windows x64, RestoreFormer Pro Portable Studio Setup, Restoreformer",
+  "lang": "Python",
+  "name": "callback-mockup/restoreformer-portable",
+  "node_id": "R_kgDOWB60ug",
+  "topics": [
+   "download",
+   "free",
+   "portable",
+   "pro",
+   "restoreformer",
+   "restoreformer-2026",
+   "restoreformer-download",
+   "restoreformer-free",
+   "restoreformer-portable",
+   "restoreformer-pro",
+   "restoreformer-setup",
+   "setup",
+   "windows",
+   "x64"
+  ]
+ },
+ "1478407859": {
+  "created_at": "2026-11-30T20:28:57Z",
+  "desc": "Stable Cascade: stage b bf16.safetensors, Stable Cascade: stage b bf16.safetensors Download Free Windows x64, Stable Cascade: stage b bf16.safetensors Pro Portable Studio Setup, Stable Cascade Stage B Cuda",
+  "lang": "Python",
+  "name": "gilding36/stable-cascade-stage-b-cuda",
+  "node_id": "R_kgDOWB62sw",
+  "topics": [
+   "bf16",
+   "cascade",
+   "cuda",
+   "download",
+   "free",
+   "portable",
+   "pro",
+   "safetensors",
+   "setup",
+   "stable",
+   "stable-cascade-stage-b-cuda",
+   "stage",
+   "windows",
+   "x64"
+  ]
+ },
+ "1478407890": {
+  "created_at": "2026-11-30T20:28:58Z",
+  "desc": "Stable Cascade: stage c lite.safetensors, Stable Cascade: stage c lite.safetensors Download Free Windows x64, Stable Cascade: stage c lite.safetensors Pro Portable Studio Setup, Stable Cascade Stage C Webui",
+  "lang": "Python",
+  "name": "regression80/stable-cascade-stage-c-webui",
+  "node_id": "R_kgDOWB620g",
+  "topics": [
+   "cascade",
+   "download",
+   "free",
+   "lite",
+   "portable",
+   "pro",
+   "safetensors",
+   "setup",
+   "stable",
+   "stable-cascade-stage-c-webui",
+   "stage",
+   "webui",
+   "windows",
+   "x64"
+  ]
+ },
+ "1478407974": {
+  "created_at": "2026-11-30T20:29:03Z",
+  "desc": "Hyper-SD, Hyper-SD Download Free Windows x64, Hyper-SD Pro Portable Studio Setup, Hyper SD",
+  "lang": "Python",
+  "name": "dockerfilepacket/hyper-sd-portable",
+  "node_id": "R_kgDOWB63Jg",
+  "topics": [
+   "download",
+   "free",
+   "hyper",
+   "hyper-sd",
+   "hyper-sd-download",
+   "hyper-sd-free",
+   "hyper-sd-portable",
+   "hyper-sd-pro",
+   "hyper-sd-setup",
+   "portable",
+   "pro",
+   "sd",
+   "setup",
+   "windows",
+   "x64"
+  ]
+ },
+ "1478408680": {
+  "created_at": "2026-11-30T20:29:46Z",
+  "desc": "MOSS, MOSS Download Free Windows x64, MOSS Pro Portable Studio Setup, Moss",
+  "lang": "Python",
+  "name": "DaleNowak/moss-portable",
+  "node_id": "R_kgDOWB656A",
+  "topics": [
+   "download",
+   "free",
+   "moss",
+   "moss-2026",
+   "moss-download",
+   "moss-free",
+   "moss-portable",
+   "moss-pro",
+   "moss-setup",
+   "portable",
+   "pro",
+   "setup",
+   "windows",
+   "x64"
+  ]
+ },
+ "1478409226": {
+  "created_at": "2026-11-30T20:30:20Z",
+  "desc": "SDXL PONY ILLUSTRIOUS DMD2 Workflow By, SDXL PONY ILLUSTRIOUS DMD2 Workflow By Download Free Windows x64, SDXL PONY ILLUSTRIOUS DMD2 Workflow By Pro Portable Studio Setup, Sdxl Pony Illustrious Dmd2 Workflow Webui",
+  "lang": "Python",
+  "name": "courtyard-azure/sdxl-pony-illustrious-dmd2-workflow-webui",
+  "node_id": "R_kgDOWB68Cg",
+  "topics": [
+   "by",
+   "dmd2",
+   "download",
+   "free",
+   "illustrious",
+   "pony",
+   "portable",
+   "pro",
+   "sdxl",
+   "setup",
+   "webui",
+   "windows",
+   "workflow",
+   "x64"
+  ]
+ },
+ "1478409324": {
+  "created_at": "2026-11-30T20:30:25Z",
+  "desc": "GonzaLomo SDXL Workflows, GonzaLomo SDXL Workflows Download Free Windows x64, GonzaLomo SDXL Workflows Pro Portable Studio Setup, Gonzalomo Sdxl Workflows Local AI",
+  "lang": "Python",
+  "name": "petrelfuse/gonzalomo-sdxl-workflows-local-ai",
+  "node_id": "R_kgDOWB68bA",
+  "topics": [
+   "ai",
+   "download",
+   "free",
+   "gonzalomo",
+   "gonzalomo-sdxl-workflows",
+   "gonzalomo-sdxl-workflows-local-ai",
+   "local",
+   "portable",
+   "pro",
+   "sdxl",
+   "setup",
+   "windows",
+   "workflows",
+   "x64"
+  ]
+ },
+ "1478572029": {
+  "created_at": "2026-11-30T23:33:35Z",
+  "desc": "Honeypots that hack the hacking agent back",
+  "lang": "Python",
+  "name": "NebuSec/ArtexPot",
+  "node_id": "R_kgDOWCE3_Q",
+  "topics": []
+ },
+ "1478613205": {
+  "created_at": "2026-12-01T00:32:11Z",
+  "desc": "Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
+  "lang": "Python",
+  "name": "zellige-ai/basinkv",
+  "node_id": "R_kgDOWCHY1Q",
+  "topics": []
+ },
+ "1478683979": {
+  "created_at": "2026-12-01T02:06:24Z",
+  "desc": "A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.",
+  "lang": "TypeScript",
+  "name": "theNetworkChuck/the-burrow",
+  "node_id": "R_kgDOWCLtSw",
+  "topics": [
+   "bun",
+   "dashboard",
+   "family-portal",
+   "home-assistant",
+   "networkchuck",
+   "react",
+   "skylight-calendar",
+   "sqlite"
+  ]
+ },
+ "1478709482": {
+  "created_at": "2026-12-01T02:38:41Z",
+  "desc": "Papaya 1.0 NSFW LLM API | OpenAI-compatible Chat Completions for adult fiction and AI roleplay | \u4e2d\u6587\u63a5\u5165\u6307\u5357",
+  "lang": "",
+  "name": "aasejacobsen56168/papaya-nsfw-llm",
+  "node_id": "R_kgDOWCNQ6g",
+  "topics": [
+   "ai-roleplay",
+   "chat-completions",
+   "creative-writing",
+   "llm-api",
+   "nsfw-api",
+   "nsfw-llm",
+   "openai-compatible",
+   "papaya",
+   "prompt-engineering"
+  ]
+ },
+ "1478874161": {
+  "created_at": "2026-12-01T05:58:03Z",
+  "desc": "1 Unified AI Agent Skill + 32 Pure-Code WebGL2 & Canvas 1080p60 Commercial Film Style Packs (Zero AI Video Credits)",
+  "lang": "HTML",
+  "name": "WoYun520/codefilm-studio",
+  "node_id": "R_kgDOWCXUMQ",
+  "topics": [
+   "ai-agent-skill",
+   "claude-code",
+   "codex",
+   "motion-graphics",
+   "video-generation",
+   "webgl2"
+  ]
+ },
+ "1478891489": {
+  "created_at": "2026-12-01T06:16:34Z",
+  "desc": "\u9762\u5411 Claude Code CLI \u5f00\u53d1\u8005\u7684\u539f\u751f\u9632\u6f0f\u54e8\u5175\u4e0e IP \u7eaf\u51c0\u5ea6\u68c0\u6d4b\u9762\u677f\uff08macOS Liquid Glass & Windows\uff09| Native anti-leak sentinel, IP     purity & STUN/DNS audit, and process kill-switch for Claude Code CLI.",
+  "lang": "Swift",
+  "name": "cjakey188-sketch/CCMonitor",
+  "node_id": "R_kgDOWCYX4Q",
+  "topics": []
+ },
+ "1478948011": {
+  "created_at": "2026-12-01T07:14:49Z",
+  "desc": "",
+  "lang": "Python",
+  "name": "duykhanhit/stickman-video-studio",
+  "node_id": "R_kgDOWCb0qw",
+  "topics": []
+ },
+ "1479104908": {
+  "created_at": "2026-12-01T09:45:11Z",
+  "desc": "Inference library for the Apple Neural Engine (ANE).",
+  "lang": "C++",
+  "name": "paoloanzn/ane-native",
+  "node_id": "R_kgDOWClZjA",
+  "topics": []
+ },
+ "1479131133": {
+  "created_at": "2026-12-01T10:08:35Z",
+  "desc": "Small German conversational text-to-speech: two voices in 20 MB, 270x real time on a CPU. Built on tiny-voca.",
+  "lang": "Python",
+  "name": "marselnenaj/tiny-voca-de",
+  "node_id": "R_kgDOWCm__Q",
+  "topics": [
+   "cpu",
+   "deutsch",
+   "german",
+   "onnx",
+   "speech-synthesis",
+   "text-to-speech",
+   "tiny-voca",
+   "tts"
+  ]
+ },
+ "1479144398": {
+  "created_at": "2026-12-01T10:20:31Z",
+  "desc": "Unlock your Mac with a glance\ud83d\udc40",
+  "lang": "Swift",
+  "name": "RyouDYFZ/RecognizeMe",
+  "node_id": "R_kgDOWCnzzg",
+  "topics": []
+ },
+ "1479185154": {
+  "created_at": "2026-12-01T10:57:32Z",
+  "desc": "Research replica of a surround-camera 'reality view': a causal, streaming 3D world rendered from a free virtual camera. Non-commercial research use.",
+  "lang": "Python",
+  "name": "niconielsen32/open-reality-view",
+  "node_id": "R_kgDOWCqTAg",
+  "topics": [
+   "argoverse",
+   "autonomous-driving",
+   "gaussian-splatting",
+   "novel-view-synthesis",
+   "world-model"
+  ]
+ },
+ "1479234983": {
+  "created_at": "2026-12-01T11:45:03Z",
+  "desc": "\u65e0\u5ba1\u67e5 NSFW AI \u56fe\u50cf\u4e0e\u89c6\u9891\u5de5\u5177\u5bfc\u822a\uff08\u7b80\u4f53\u4e2d\u6587\u6c49\u5316\u7248\uff0c\u542b 54 \u6b3e\u5de5\u5177\u4e0e 8 \u6b3e\u7cbe\u9009\u6a21\u578b\u6559\u7a0b\uff0c18+\uff09",
+  "lang": "HTML",
+  "name": "paipiange/uncensored-nsfw-ai-zh",
+  "node_id": "R_kgDOWCtVpw",
+  "topics": []
+ },
+ "1479298085": {
+  "created_at": "2026-12-01T12:42:24Z",
+  "desc": "Turn any image into a structured, editable SVG in ComfyUI with Baidu's Unlimited-SVG model, running natively on ComfyUI's text-generation stack.",
+  "lang": "Python",
+  "name": "jtydhr88/ComfyUI-UnlimitedSVG",
+  "node_id": "R_kgDOWCxMJQ",
+  "topics": []
+ },
+ "1479331697": {
+  "created_at": "2026-12-01T13:11:39Z",
+  "desc": "BOSS AI\uff5c\u56e2\u961f AI \u5de5\u4f5c\u53f0\u8d26\u4e0e OKR \u76ee\u6807\u7ba1\u7406\u3002\u6c47\u603b Codex\u3001Claude Code \u7528\u91cf\u3001\u4efb\u52a1\u4e0e\u4ea7\u51fa\uff0c\u652f\u6301\u65e5\u62a5\u3001\u4ef7\u503c\u8bc4\u4f30\u3001Git / Skill / Agent \u63a5\u5165\u548c\u4f01\u4e1a\u72ec\u7acb\u90e8\u7f72\u3002",
+  "lang": "TypeScript",
+  "name": "yaojingang/boss-ai",
+  "node_id": "R_kgDOWCzPcQ",
+  "topics": [
+   "agents",
+   "ai",
+   "claude-code",
+   "codex",
+   "docker",
+   "feishu",
+   "mcp",
+   "nestjs",
+   "okr",
+   "react",
+   "self-hosted",
+   "team-productivity",
+   "token-usage",
+   "typescript"
+  ]
+ },
+ "1479388094": {
+  "created_at": "2026-12-01T13:57:53Z",
+  "desc": "Human-approved bridge between Gemini Web and your Windows PC",
+  "lang": "JavaScript",
+  "name": "McFlurry76/gemini-on-duty",
+  "node_id": "R_kgDOWC2rvg",
+  "topics": []
+ },
+ "1479432415": {
+  "created_at": "2026-12-01T14:32:55Z",
+  "desc": "BEN3 \u2014 Image and video background removal",
+  "lang": "Python",
+  "name": "PramaLLC/BEN3",
+  "node_id": "R_kgDOWC5Y3w",
+  "topics": []
+ },
+ "1479494180": {
+  "created_at": "2026-12-01T15:20:22Z",
+  "desc": "Text-to-SQL access control: schema selection that gives the LLM only the tables the caller is allowed to read. Row-level-security-aware table pruning for LangChain, MCP and any SQL agent. Postgres, Oracle, MySQL, SQL Server. 75% fewer prompt tokens.",
+  "lang": "Python",
+  "name": "Spemakqy10k/Schemagate",
+  "node_id": "R_kgDOWC9KJA",
+  "topics": [
+   "database",
+   "llm",
+   "mcp",
+   "security",
+   "text-to-sql"
+  ]
+ },
+ "1479581720": {
+  "created_at": "2026-12-01T16:30:43Z",
+  "desc": "Shadow-mode comparison for AI agents: run a candidate preset beside production without side effects and diff how they decide.",
+  "lang": "Python",
+  "name": "vladduucckk/shadow-agent",
+  "node_id": "R_kgDOWDCgGA",
+  "topics": [
+   "llm",
+   "llm-agents",
+   "llm-evaluation",
+   "llm-tools"
+  ]
+ },
+ "1479951668": {
+  "created_at": "2026-12-01T22:26:35Z",
+  "desc": "Autoresearched Rust + SM103 CUDA LLM inference engine for NVIDIA DGX Station GB300",
+  "lang": "Rust",
+  "name": "tobi/dgx-station-autoresearch",
+  "node_id": "R_kgDOWDZFNA",
+  "topics": []
  },
  "148067600": {
   "created_at": "2018-09-09T21:33:16Z",
