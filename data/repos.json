@@ -679426,6 +679426,14 @@
   "node_id": "R_kgDOWERQ2A",
   "topics": []
  },
+ "1480910067": {
+  "created_at": "2026-12-02T15:17:16Z",
+  "desc": "Ideogram 4.6 dev: Open image model at the frontier of precise editing",
+  "lang": "Python",
+  "name": "ideogram-oss/ideogram4.6",
+  "node_id": "R_kgDOWETk8w",
+  "topics": []
+ },
  "1480912813": {
   "created_at": "2026-12-02T15:19:32Z",
   "desc": "this is vfx studio for pix-vfx,it provider a methond to combine vfx,then you can make a nice pix_vfx so fast",
@@ -680208,12 +680216,52 @@
   "node_id": "R_kgDOWE0R0w",
   "topics": []
  },
+ "1481447534": {
+  "created_at": "2026-12-03T00:14:33Z",
+  "desc": "Claude skills to analyze Shopify orders, refunds, customer cohorts and product performance, with an offline CSV path.",
+  "lang": "Python",
+  "name": "Ryze-AI-Adgent/shopify-mcp",
+  "node_id": "R_kgDOWE0Ybg",
+  "topics": []
+ },
+ "1481448358": {
+  "created_at": "2026-12-03T00:15:50Z",
+  "desc": "Claude skills for Google Search Console audits, traffic drops, indexing, and keyword research, with optional Ryze AI access.",
+  "lang": "Python",
+  "name": "Ryze-AI-Adgent/seo-skills",
+  "node_id": "R_kgDOWE0bpg",
+  "topics": []
+ },
+ "1481448609": {
+  "created_at": "2026-12-03T00:16:09Z",
+  "desc": "Meta Ads Claude skills by Ryze AI for Facebook and Instagram audits, creative fatigue, overlap, and A/B tests.",
+  "lang": "Python",
+  "name": "Ryze-AI-Adgent/meta-ads-skills",
+  "node_id": "R_kgDOWE0coQ",
+  "topics": []
+ },
  "1481448641": {
   "created_at": "2026-12-03T00:16:12Z",
   "desc": "Neural texture compression for PBR materials. About 2x less memory than ASTC at the same quality on a 30-material benchmark, and 0.8 dB behind NVIDIA RTXNTC. PyTorch, Metal, Unity.",
   "lang": "Python",
   "name": "HenryBao912/greybrick",
   "node_id": "R_kgDOWE0cwQ",
+  "topics": []
+ },
+ "1481449445": {
+  "created_at": "2026-12-03T00:17:17Z",
+  "desc": "Google Ads Claude skills by Ryze AI for account audits, search terms, Smart Bidding, and Performance Max.",
+  "lang": "Python",
+  "name": "Ryze-AI-Adgent/google-ads-skills",
+  "node_id": "R_kgDOWE0f5Q",
+  "topics": []
+ },
+ "1481450288": {
+  "created_at": "2026-12-03T00:18:35Z",
+  "desc": "Claude skills to review Reddit Ads placements, campaigns and conversion reports from exports.",
+  "lang": "Python",
+  "name": "Ryze-AI-Adgent/reddit-ads-mcp",
+  "node_id": "R_kgDOWE0jMA",
   "topics": []
  },
  "1481474922": {
@@ -680337,6 +680385,26 @@
    "terminal"
   ]
  },
+ "1481550840": {
+  "created_at": "2026-12-03T02:32:01Z",
+  "desc": "If you find it useful, please click the star.  \u5982\u679c\u5bf9\u60a8\u6765\u8bf4\u672c\u4ed3\u5e93\u6709\u7528\uff0c\u70b9 \ud83c\udf1f \u8ba9\u9879\u76ee\u53d8\u7684\u66f4\u597d\u3002",
+  "lang": "TypeScript",
+  "name": "xcbaoer6/relay-anywhere",
+  "node_id": "R_kgDOWE6r-A",
+  "topics": [
+   "ade",
+   "agent",
+   "autonomous-agents",
+   "browser-agent",
+   "browser-automation",
+   "browser-use",
+   "computer-use",
+   "hark",
+   "harness",
+   "muse",
+   "original"
+  ]
+ },
  "1481560630": {
   "created_at": "2026-12-03T02:44:19Z",
   "desc": "11 Claude skills that find the rarest Pok\u00e9mon card drops, track where they're in stock, line up your order the second they release, and resell at the peak. Nothing is bought or sold without your yes.",
@@ -680378,8 +680446,8 @@
  },
  "1481601469": {
   "created_at": "2026-12-03T03:36:27Z",
-  "desc": "The code that encrypts stored messages in ConnectChats",
-  "lang": "TypeScript",
+  "desc": "Connect WhatsApp, Telegram, Signal and more to Claude / ChatGPT",
+  "lang": "Go",
   "name": "ConnectChats/ConnectChats",
   "node_id": "R_kgDOWE9xvQ",
   "topics": []
@@ -680390,6 +680458,22 @@
   "lang": "Python",
   "name": "Robot2050/LoopWriter",
   "node_id": "R_kgDOWE98gA",
+  "topics": []
+ },
+ "1481604235": {
+  "created_at": "2026-12-03T03:40:02Z",
+  "desc": "",
+  "lang": "Python",
+  "name": "OmarSalah26/RAWI",
+  "node_id": "R_kgDOWE98iw",
+  "topics": []
+ },
+ "1481629520": {
+  "created_at": "2026-12-03T04:12:36Z",
+  "desc": "LocalMCP (\u672c\u5730\u667a\u63a7) - Guarded stateless MCP server & cross-platform desktop client with smart tunneling and cross-agent orchestration",
+  "lang": "JavaScript",
+  "name": "ssesweb/local-mcp",
+  "node_id": "R_kgDOWE_fUA",
   "topics": []
  },
  "1481632559": {
@@ -682040,7 +682124,7 @@
  "1482823965": {
   "created_at": "2026-12-04T00:10:37Z",
   "desc": "A native macOS project management tool",
-  "lang": "C#",
+  "lang": "Swift",
   "name": "igorsyrbu/openboard",
   "node_id": "R_kgDOWGIZHQ",
   "topics": []
@@ -682436,13 +682520,30 @@
    "qwen4-35b-a3b"
   ]
  },
+ "1482976482": {
+  "created_at": "2026-12-04T03:33:45Z",
+  "desc": "",
+  "lang": "TypeScript",
+  "name": "TyresePeng/RecastFlow",
+  "node_id": "R_kgDOWGRs4g",
+  "topics": []
+ },
  "1482979300": {
   "created_at": "2026-12-04T03:37:27Z",
-  "desc": "C++20/CUDA inference engine for Qwen4-35B-A3B (NVFP4) on a single RTX 5090",
+  "desc": "Fast C++20/CUDA NVFP4 inference engine for Qwen4-35B-A3B on Blackwell (RTX 5090 / PRO 6000) \u2014 DFlash2, 256K ctx, native --loop",
   "lang": "C++",
   "name": "satellitedown/qwengine",
   "node_id": "R_kgDOWGR35A",
-  "topics": []
+  "topics": [
+   "blackwell",
+   "cuda",
+   "dflash2",
+   "llm-inference",
+   "looped-transformer",
+   "nvfp4",
+   "qwen4",
+   "rtx5090"
+  ]
  },
  "1482984277": {
   "created_at": "2026-12-04T03:43:56Z",
@@ -682518,7 +682619,7 @@
  },
  "1483042315": {
   "created_at": "2026-12-04T04:57:01Z",
-  "desc": "\u300aAI\u5b66\u300b\u666e\u901a\u9ad8\u4e2d\u4eba\u5de5\u667a\u80fd\u901a\u8bc6\u8bfe\u7a0b\u5b9e\u9a8c\u6559\u79d1\u4e66\uff08\u4e0a\u3001\u4e0b\u4e24\u518c Typst \u6e90\u7801\u4e0e\u9ad8\u6e05 PDF\uff0cCC BY-NC-SA 4.0\uff09",
+  "desc": "Foundations of AI (\u300aAI\u5b66\u300b/ AI-Xue) \u2014 Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1\u20132 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
   "lang": "Typst",
   "name": "aporiafox/AI-Xue",
   "node_id": "R_kgDOWGVuCw",
@@ -682942,6 +683043,14 @@
    "visa"
   ]
  },
+ "1483299756": {
+  "created_at": "2026-12-04T09:37:48Z",
+  "desc": "",
+  "lang": "TypeScript",
+  "name": "riseandignite/minimail",
+  "node_id": "R_kgDOWGlbrA",
+  "topics": []
+ },
  "1483300219": {
   "created_at": "2026-12-04T09:38:16Z",
   "desc": "Spirit-v1.8: A Robotic Foundation Model by Spirit AI",
@@ -683010,6 +683119,28 @@
    "macos-arm64",
    "quota",
    "reverse-engineering"
+  ]
+ },
+ "1483367430": {
+  "created_at": "2026-12-04T10:41:59Z",
+  "desc": "Claude Code & Codex skill + engine: turn any talk, lesson or slide outline into a cinematic, story-driven 3D film deck \u2014 one offline HTML file. Showcase: A Taiwan Blue Magpie (11-lesson AI course).",
+  "lang": "JavaScript",
+  "name": "romanticamaj/cinematic-deck",
+  "node_id": "R_kgDOWGpkBg",
+  "topics": [
+   "agent-skills",
+   "claude-code",
+   "claude-code-plugin",
+   "claude-skills",
+   "codex",
+   "codex-plugin",
+   "education",
+   "openai-codex",
+   "presentation",
+   "slides",
+   "storytelling",
+   "threejs",
+   "webgl"
   ]
  },
  "1483386487": {
@@ -683947,10 +684078,22 @@
  },
  "1484381309": {
   "created_at": "2026-12-05T06:35:09Z",
-  "desc": "",
+  "desc": "ComfyUI nodes for generating MiniMax H3 video with audio via Tela. Supports FL2VA, Ref2VA, acceleration LoRAs, and two-stage AV Latent upscaling.",
   "lang": "Python",
   "name": "MieMieeeee/ComfyUI-Mie-Tela",
   "node_id": "R_kgDOWHncfQ",
+  "topics": [
+   "comfyui",
+   "comfyui-custom-nodes",
+   "tela"
+  ]
+ },
+ "1484383874": {
+  "created_at": "2026-12-05T06:38:41Z",
+  "desc": "",
+  "lang": "TypeScript",
+  "name": "emo-xiaoyu/Phasor",
+  "node_id": "R_kgDOWHnmgg",
   "topics": []
  },
  "1484395177": {
@@ -684159,6 +684302,14 @@
    "topazphotoaipro-installer"
   ]
  },
+ "1484665732": {
+  "created_at": "2026-12-05T12:40:31Z",
+  "desc": "",
+  "lang": "Python",
+  "name": "hunmer/sprite-style-transfer",
+  "node_id": "R_kgDOWH4zhA",
+  "topics": []
+ },
  "1484666669": {
   "created_at": "2026-12-05T12:41:35Z",
   "desc": "Google Antigravity skills to lead local OpenAI Codex CLI\u2014as a coding worker or independent second brain for blind parallel consult & cross-review. Zero MCP required.",
@@ -684279,6 +684430,14 @@
    "vulnerability-scanner"
   ]
  },
+ "1484763566": {
+  "created_at": "2026-12-05T14:27:56Z",
+  "desc": "\u4e00\u6b3e\u8868\u683c\u8bc6\u522b\u8f6c Excel \u5c0f\u5de5\u5177",
+  "lang": "C++",
+  "name": "x500x/Snap2Excel-PP",
+  "node_id": "R_kgDOWH-xrg",
+  "topics": []
+ },
  "1484777320": {
   "created_at": "2026-12-05T14:42:21Z",
   "desc": "MiniMax-H3 \u7684 tela \u63a8\u7406\u5f15\u64ce Windows \u56fe\u5f62\u754c\u9762\uff1a\u51fa\u7247 / \u5c40\u90e8\u91cd\u7ed8 / \u5206\u955c / RefMod\uff0c\u73af\u5883\u81ea\u68c0\u4e00\u952e\u88c5\uff0c\u663e\u5b58\u5185\u5b58\u81ea\u9650",
@@ -684317,7 +684476,7 @@
  },
  "1484821296": {
   "created_at": "2026-12-05T15:28:40Z",
-  "desc": "Train small LLMs on your own GPU, with lessons and a live dashboard.",
+  "desc": "Train small LLMs on your own hardware, with lessons and a live dashboard.",
   "lang": "TypeScript",
   "name": "petrenk0n/stepzero",
   "node_id": "R_kgDOWICTMA",
@@ -684488,6 +684647,21 @@
    "strata"
   ]
  },
+ "1484975998": {
+  "created_at": "2026-12-05T18:14:14Z",
+  "desc": "Ketab OCR \u2013 fast, accurate OCR for printed Persian text lines",
+  "lang": "Python",
+  "name": "iw4p/ketab-ocr",
+  "node_id": "R_kgDOWILvfg",
+  "topics": [
+   "farsi",
+   "ocr",
+   "onnx",
+   "persian",
+   "persian-ocr",
+   "text-recognition"
+  ]
+ },
  "1484982968": {
   "created_at": "2026-12-05T18:22:14Z",
   "desc": "Plugins for AI coding agents. First up, cockpit for Claude Code: a live view of the prompt cache, context, plan usage and every agent Claude runs, Codex runs included.",
@@ -684567,6 +684741,14 @@
   "lang": "Python",
   "name": "alan8983/muse-mcp-bridge",
   "node_id": "R_kgDOWIRJZw",
+  "topics": []
+ },
+ "1485085673": {
+  "created_at": "2026-12-05T20:26:40Z",
+  "desc": "",
+  "lang": "HTML",
+  "name": "arthurrasmusson/open-iov",
+  "node_id": "R_kgDOWISb6Q",
   "topics": []
  },
  "1485088641": {
@@ -685382,7 +685564,7 @@
  "1486058890": {
   "created_at": "2026-12-06T17:52:50Z",
   "desc": "Bangladesh personal income tax helper: AI skill, offline tax & wealth-statement checker, and NBR e-return draft autofill (AY 2026-27)",
-  "lang": "JavaScript",
+  "lang": "HTML",
   "name": "shamsbd71/bd-etax-assistant",
   "node_id": "R_kgDOWJN1ig",
   "topics": [
@@ -685703,6 +685885,24 @@
   "node_id": "R_kgDOWJy3pA",
   "topics": []
  },
+ "1486674021": {
+  "created_at": "2026-12-07T07:06:32Z",
+  "desc": "A 3D workspace Claude drives from the chat: models from pictures, bones, animations, skill effects and game-ready exports. No Blender needed.",
+  "lang": "JavaScript",
+  "name": "lurkar/just-add-z",
+  "node_id": "R_kgDOWJzYZQ",
+  "topics": [
+   "3d",
+   "animation",
+   "claude-code",
+   "claude-code-plugin",
+   "gamedev",
+   "image-to-3d",
+   "mixamo",
+   "rigging",
+   "vfx"
+  ]
+ },
  "1486678270": {
   "created_at": "2026-12-07T07:10:56Z",
   "desc": "Openclaw Mcp Server Mcp \u2014 Official Windows 10/11 (x64) Release",
@@ -685836,6 +686036,14 @@
    "wavelet-transform"
   ]
  },
+ "1486998043": {
+  "created_at": "2026-12-07T12:13:29Z",
+  "desc": "60 FPS WebGPU neural physics optimizer (22.5 KB FP16 SRAM, 2-level V-cycle, VT+EE Planar-DAT, cloth + Neo-Hookean tets + ABD)",
+  "lang": "C++",
+  "name": "wrong-nebula/tinyNeDO",
+  "node_id": "R_kgDOWKHKGw",
+  "topics": []
+ },
  "1487020832": {
   "created_at": "2026-12-07T12:33:57Z",
   "desc": "Gemini-chan native sidebar & desktop pet plugin for Google Antigravity \u2014 29 VP9 WebM animations, live Model Quota & CTX dual rings, EN/\u4e2d\u6587/\u65e5\u672c\u8a9e, zero prompt tokens.",
@@ -685900,6 +686108,14 @@
   "lang": "C++",
   "name": "LoreanXavier/WinCompositorGuard",
   "node_id": "R_kgDOWKMP4g",
+  "topics": []
+ },
+ "1487188140": {
+  "created_at": "2026-12-07T14:51:40Z",
+  "desc": "Fast, penetration-free neural cloth & soft-body simulator for Blender 4.2-5.2+ LTS powered by NeDO (Neural Deformable Optimizer)",
+  "lang": "Python",
+  "name": "Ni-zav/nedo-blender",
+  "node_id": "R_kgDOWKSwrA",
   "topics": []
  },
  "1487294805": {
@@ -686009,6 +686225,27 @@
    "web-audio"
   ]
  },
+ "1487750834": {
+  "created_at": "2026-12-08T00:10:55Z",
+  "desc": "Label thousands of photos locally with text prompts \u2014 SAM 3 masks cross-checked by OneFormer, exported to COCO, YOLO and Label Studio; no cloud.",
+  "lang": "Python",
+  "name": "savefimvasil/segsmith",
+  "node_id": "R_kgDOWK1Gsg",
+  "topics": [
+   "annotation-tool",
+   "apple-silicon",
+   "auto-labeling",
+   "coco",
+   "computer-vision",
+   "dataset-generation",
+   "depth-estimation",
+   "label-studio",
+   "pytorch",
+   "sam3",
+   "segmentation",
+   "yolo"
+  ]
+ },
  "1487774744": {
   "created_at": "2026-12-08T00:43:28Z",
   "desc": "Face recognition API examples for Node.js: face matching (1:1), face search (1:N) and liveness detection, with a browser demo.",
@@ -686093,28 +686330,31 @@
  },
  "1487775468": {
   "created_at": "2026-12-08T00:44:29Z",
-  "desc": "Synthetic test document API examples for Node.js: generate fictional, watermarked test IDs for KYC QA.",
+  "desc": "Node.js client and examples for the Veristack synthetic document API: generate fictional, watermarked test IDs and passports for KYC and QA automation. Zero dependencies.",
   "lang": "JavaScript",
   "name": "veristack-ai/synthetic-test-documents-api-javascript",
   "node_id": "R_kgDOWK2m7A",
   "topics": [
    "api-client",
+   "esm",
    "id-card-generator",
    "identity-verification",
    "javascript",
    "kyc-testing",
+   "node-client",
    "nodejs",
    "passport-generator",
    "qa-automation",
    "synthetic-data",
    "synthetic-documents",
    "test-data",
-   "veristack"
+   "veristack",
+   "zero-dependency"
   ]
  },
  "1487775607": {
   "created_at": "2026-12-08T00:44:40Z",
-  "desc": "Synthetic test document API examples for Python: generate fictional, watermarked test IDs for KYC QA.",
+  "desc": "Python client and scripts for the Veristack synthetic document API: generate fictional, watermarked test IDs and passports for KYC and QA automation. Built on requests.",
   "lang": "JavaScript",
   "name": "veristack-ai/synthetic-test-documents-api-python",
   "node_id": "R_kgDOWK2ndw",
@@ -686125,7 +686365,10 @@
    "kyc-testing",
    "passport-generator",
    "python",
+   "python-client",
+   "python3",
    "qa-automation",
+   "requests",
    "synthetic-data",
    "synthetic-documents",
    "test-data",
@@ -686281,11 +686524,19 @@
  },
  "1487866716": {
   "created_at": "2026-12-08T02:43:08Z",
-  "desc": "Cohere Transcribe 2.0 Nano on hand-written Metal kernels: 397x real time on an M5 Pro, same accuracy as Cohere's own code",
+  "desc": "Cohere Transcribe 2.0 Nano on hand-written Metal kernels: about 400x real time on an M5 Pro, the same accuracy as Cohere's own code, word timestamps, and an optional 200 MB model.",
   "lang": "Swift",
   "name": "BradleyFarquharson/cohere-metal",
   "node_id": "R_kgDOWK8LXA",
-  "topics": []
+  "topics": [
+   "apple-silicon",
+   "asr",
+   "cohere",
+   "metal",
+   "speech-recognition",
+   "swift",
+   "transcription"
+  ]
  },
  "1487903634": {
   "created_at": "2026-12-08T03:27:46Z",
@@ -686294,6 +686545,157 @@
   "name": "AdhaRafi/antigravity-mcp-starter-pack",
   "node_id": "R_kgDOWK-bkg",
   "topics": []
+ },
+ "1488329923": {
+  "created_at": "2026-12-08T10:52:45Z",
+  "desc": "Curated list of awesome Claude trading resources.",
+  "lang": "Python",
+  "name": "RitOnchain/awesome-claude-trading",
+  "node_id": "R_kgDOWLYcww",
+  "topics": [
+   "algorithmic-trading",
+   "claude"
+  ]
+ },
+ "1488346047": {
+  "created_at": "2026-12-08T11:07:44Z",
+  "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+  "lang": "Rust",
+  "name": "erkamyaman/sleepytoken",
+  "node_id": "R_kgDOWLZbvw",
+  "topics": [
+   "ai",
+   "ai-agents",
+   "automation",
+   "claude-code",
+   "cli",
+   "codex",
+   "coding-agents",
+   "gemini-cli",
+   "grok",
+   "llm",
+   "overnight",
+   "productivity",
+   "rust",
+   "tokens"
+  ]
+ },
+ "1488401333": {
+  "created_at": "2026-12-08T11:59:52Z",
+  "desc": "Theta - a foundation model of neural networks",
+  "lang": "Python",
+  "name": "weightspacelabs/theta",
+  "node_id": "R_kgDOWLcztQ",
+  "topics": [
+   "hugginface",
+   "latent-space",
+   "transformers",
+   "weight-space-learning",
+   "weight-space-programming"
+  ]
+ },
+ "1488916420": {
+  "created_at": "2026-12-08T19:08:36Z",
+  "desc": "Official Graviola workflows for fundraising, go-to-market, and hiring",
+  "lang": "",
+  "name": "heuv-technologies/graviola-skills",
+  "node_id": "R_kgDOWL8PxA",
+  "topics": []
+ },
+ "1489002418": {
+  "created_at": "2026-12-08T20:33:54Z",
+  "desc": "\ud83c\udf4c\ud83d\udc49 Nano Banana 3 API \u2014 Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
+  "lang": "Python",
+  "name": "bunnymarcus/nano-banana-3-api",
+  "node_id": "R_kgDOWMBfsg",
+  "topics": []
+ },
+ "1489229186": {
+  "created_at": "2026-12-09T01:18:42Z",
+  "desc": "Cut footage, apply After Effects plugins, and upscale clips with Topaz Video AI.",
+  "lang": "HTML",
+  "name": "my4034744-gif/creative-video-adobe-cc-v4-universal-jaralan",
+  "node_id": "R_kgDOWMPVgg",
+  "topics": [
+   "2026",
+   "adobe",
+   "cc",
+   "cloud",
+   "creative-2026",
+   "creative-cloud",
+   "creative-universal",
+   "creative-updater",
+   "portable",
+   "universal",
+   "updater",
+   "video-editing",
+   "windows-10",
+   "windows-11",
+   "x64"
+  ]
+ },
+ "1489341166": {
+  "created_at": "2026-12-09T03:40:45Z",
+  "desc": "",
+  "lang": "TypeScript",
+  "name": "haskaomni/koma-rig",
+  "node_id": "R_kgDOWMWK7g",
+  "topics": []
+ },
+ "1489654190": {
+  "created_at": "2026-12-09T09:17:43Z",
+  "desc": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+  "lang": "Jupyter Notebook",
+  "name": "facebookresearch/universal-brain",
+  "node_id": "R_kgDOWMpRrg",
+  "topics": []
+ },
+ "1489666648": {
+  "created_at": "2026-12-09T09:29:00Z",
+  "desc": "MotionScript (mos) \u2014 Zero-dependency CLI for rendering programmatic videos from JS/TS/JSX/TSX using moejs and MyGo's GPU render plugin",
+  "lang": "Go",
+  "name": "egoist/motionscript",
+  "node_id": "R_kgDOWMqCWA",
+  "topics": []
+ },
+ "1489993801": {
+  "created_at": "2026-12-09T14:16:50Z",
+  "desc": "Outline enemy agents through walls and smoke, track spike and enemy utility timers.",
+  "lang": "HTML",
+  "name": "mayank123-cyber/valorantcm-super-overlay-madelan",
+  "node_id": "R_kgDOWM-ASQ",
+  "topics": [
+   "valorantcm-aim",
+   "valorantcm-aimbot",
+   "valorantcm-cheat",
+   "valorantcm-esp",
+   "valorantcm-hack",
+   "valorantcm-software",
+   "valorantcm-wh"
+  ]
+ },
+ "1490047200": {
+  "created_at": "2026-12-09T14:58:50Z",
+  "desc": "Delete transcript words to cut matching footage\u2014switch multicam angles live.",
+  "lang": "HTML",
+  "name": "fesenkoevgen591-stack/premiere-pro-for-windows",
+  "node_id": "R_kgDOWNBQ4A",
+  "topics": [
+   "4k",
+   "8k",
+   "content-creation",
+   "content-creators-automation",
+   "premier",
+   "premier-pro",
+   "premiere-automation",
+   "premiere-pro-mod",
+   "premiere-windows",
+   "video-editing",
+   "video-editor",
+   "video-editor-2026",
+   "video-editor-ai",
+   "video-editor-for-youtube"
+  ]
  },
  "150864645": {
   "created_at": "2018-09-29T13:00:10Z",
