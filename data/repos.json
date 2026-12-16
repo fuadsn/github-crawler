@@ -689811,6 +689811,14 @@
    "simulation"
   ]
  },
+ "1489185904": {
+  "created_at": "2026-12-09T00:20:38Z",
+  "desc": "Interactive design, motion, and UI copy calibration server for humans and AI coding agents",
+  "lang": "Rust",
+  "name": "PostHog/tastelab",
+  "node_id": "R_kgDOWMMscA",
+  "topics": []
+ },
  "1489188418": {
   "created_at": "2026-12-09T00:24:03Z",
   "desc": "Local, private imaging workstation for your own CT, MRI and X-ray discs: import DICOM, view in 2D and 3D, map organs and brain structures (TotalSegmentator, SynthSeg), and get plain-language AI notes from local models via Ollama. One docker compose up, and nothing leaves your PC.",
@@ -689967,8 +689975,8 @@
    "live-avatar",
    "minmax-h3",
    "realtime",
-   "realtimevideostreaming",
    "sensenova-realita",
+   "videocharacterswap",
    "vidu-s3",
    "wearact"
   ]
@@ -690960,7 +690968,7 @@
  "1490001081": {
   "created_at": "2026-12-09T14:22:36Z",
   "desc": "A flat character avatar that turns its head and eyes toward the cursor (2.5D, WebGL)",
-  "lang": "JavaScript",
+  "lang": "TypeScript",
   "name": "Jaciezyt/bot-avatar",
   "node_id": "R_kgDOWM-cuQ",
   "topics": []
@@ -693259,6 +693267,27 @@
    "text-behind-subject"
   ]
  },
+ "1492028232": {
+  "created_at": "2026-12-11T01:07:51Z",
+  "desc": "Organization profile and community files for Veristack. AI Face and ID Document Check & Synthetic ID Document Generation APIs",
+  "lang": "",
+  "name": "veristack-id/.github",
+  "node_id": "R_kgDOWO6LSA",
+  "topics": [
+   "ai",
+   "api",
+   "artificial-intelligence",
+   "face-detection",
+   "face-liveness-detection",
+   "face-recognition",
+   "free-apis",
+   "id-document-generation",
+   "id-document-liveness",
+   "id-document-reader",
+   "id-document-verification",
+   "synthetic-id-document-generation"
+  ]
+ },
  "1492048973": {
   "created_at": "2026-12-11T01:35:56Z",
   "desc": "",
@@ -693766,6 +693795,24 @@
    "vcc"
   ]
  },
+ "1492415851": {
+  "created_at": "2026-12-11T08:50:51Z",
+  "desc": "Sip \u7ec6\u54c1 \u00b7 \u5728 Mac \u4e0a\u8bfb RSS \u548c\u7535\u5b50\u4e66\uff0c\u9010\u53e5\u542c\u64ad\u5ba2\uff0c\u91cd\u6e29\u5212\u7ebf\u4e0e\u751f\u8bcd\u3002 | A native macOS reader for RSS, ebooks and podcasts with bilingual transcripts and AI assistance.",
+  "lang": "Rust",
+  "name": "joeseesun/sip",
+  "node_id": "R_kgDOWPR1aw",
+  "topics": [
+   "apple-silicon",
+   "bilingual-subtitles",
+   "ebook-reader",
+   "epub",
+   "macos",
+   "podcast",
+   "rss-reader",
+   "rust",
+   "transcription"
+  ]
+ },
  "1492423997": {
   "created_at": "2026-12-11T08:59:02Z",
   "desc": "",
@@ -694167,6 +694214,23 @@
   "node_id": "R_kgDOWPsIrw",
   "topics": []
  },
+ "1492858709": {
+  "created_at": "2026-12-11T15:41:51Z",
+  "desc": "Outcome-driven development for coding agents. A CLI and agent skills; your data in plain files or your own Postgres.",
+  "lang": "TypeScript",
+  "name": "Orbitmap/orbitmap",
+  "node_id": "R_kgDOWPs3VQ",
+  "topics": [
+   "agent-skills",
+   "ai-agents",
+   "claude-code",
+   "cli",
+   "codex",
+   "cursor",
+   "developer-tools",
+   "project-management"
+  ]
+ },
  "1492904971": {
   "created_at": "2026-12-11T16:21:36Z",
   "desc": "Prompt-to-print multi-color Bambu Lab 3D printing toolkit, HueForge oil-painting relief pipeline, deterministic .3mf/CAD/slice gates, and AI agent skill.",
@@ -694328,6 +694392,14 @@
   "node_id": "R_kgDOWP_Lzg",
   "topics": []
  },
+ "1493166959": {
+  "created_at": "2026-12-11T20:45:11Z",
+  "desc": "",
+  "lang": "Python",
+  "name": "Berserk-hub150/RewindEverything",
+  "node_id": "R_kgDOWP_rbw",
+  "topics": []
+ },
  "1493176878": {
   "created_at": "2026-12-11T20:57:09Z",
   "desc": "Fast, offline Arabic OCR for modern and classical (turath) printed books \u2014 24 MB ONNX on CPU",
@@ -694361,6 +694433,21 @@
    "post-quantum-cryptography",
    "session-keys",
    "starknet"
+  ]
+ },
+ "1493224001": {
+  "created_at": "2026-12-11T21:52:43Z",
+  "desc": "Open-source toolkit that keeps a Mac responsive while many Xcode builds, test runs and iOS simulators run at once. Made for headless Macs and AI coding agents.",
+  "lang": "Shell",
+  "name": "joshuanewton/satellites",
+  "node_id": "R_kgDOWQDKQQ",
+  "topics": [
+   "ai-agents",
+   "claude-code",
+   "ios",
+   "macos",
+   "simulator",
+   "xcode"
   ]
  },
  "1493270971": {
@@ -694405,6 +694492,14 @@
    "skeletal-animation",
    "text-to-motion"
   ]
+ },
+ "1493341516": {
+  "created_at": "2026-12-12T00:40:20Z",
+  "desc": "VISF - WIP native paired-animation & intimacy framework for an Xbox title on VODKA & LARP",
+  "lang": "Rust",
+  "name": "fxceless/VISF",
+  "node_id": "R_kgDOWQKVTA",
+  "topics": []
  },
  "1493356926": {
   "created_at": "2026-12-12T01:04:18Z",
@@ -694635,6 +694730,19 @@
   "node_id": "R_kgDOWQZPJQ",
   "topics": []
  },
+ "1493589408": {
+  "created_at": "2026-12-12T06:34:15Z",
+  "desc": "",
+  "lang": "TypeScript",
+  "name": "huacnlee/nex",
+  "node_id": "R_kgDOWQZdoA",
+  "topics": [
+   "ghostty",
+   "nsh",
+   "rex",
+   "terminal"
+  ]
+ },
  "1493600895": {
   "created_at": "2026-12-12T06:48:26Z",
   "desc": "\u4e13\u95e8\u5e2e\u5f00\u53d1\u8005\u5728\u5404\u5bb6\u5927\u6a21\u578b\u4e4b\u95f4\u4e00\u952e\u5207\u6362\u3001\u7edf\u4e00\u8def\u7531\u7684\u5f00\u6e90\u5de5\u5177 LiteLLM \u5ba3\u5e03\u5b8c\u6210 2,470 \u4e07\u7f8e\u5143\u878d\u8d44\u2014\u2014\u6df1\u5ea6\u62c6\u89e3\u540c\u65f6\u63a5\u5165 OpenAI\u3001Anthropic\u3001Google\u3001xAI \u7b49\u591a\u8def API \u65f6\uff0c\u600e\u4e48\u7528 CoreGold \u865a\u62df\u5361 \u5b9e\u73b0\u201c\u4e00\u5382\u5546\u4e00\u4e13\u5361 + \u9884\u7b97\u9694\u79bb\u201d\u3002",
@@ -694648,6 +694756,23 @@
    "openai",
    "usdt-approval",
    "usdt-checkout"
+  ]
+ },
+ "1493617420": {
+  "created_at": "2026-12-12T07:09:22Z",
+  "desc": "Light Studio (\u5149\u5f71\u5de5\u574a) \u2014 Local-first, Git-backed static photography portfolio builder with 597 official blocks, Windows desktop app, and self-hosted studio.",
+  "lang": "TypeScript",
+  "name": "lightstudio-hq/light-studio",
+  "node_id": "R_kgDOWQbLDA",
+  "topics": [
+   "electron",
+   "local-first",
+   "photo-gallery",
+   "photography",
+   "portfolio",
+   "self-hosted",
+   "static-site-generator",
+   "typescript"
   ]
  },
  "1493620428": {
@@ -694851,6 +694976,23 @@
   "node_id": "R_kgDOWQi-Yw",
   "topics": []
  },
+ "1493751434": {
+  "created_at": "2026-12-12T09:56:59Z",
+  "desc": "OpenAI just launched GPT-6.3 Astra\u2014and Sam Altman teased GPT-7\u2014sending developers racing to benchmark the new model; see how builders clear North American checkout checks and cap metered API spend with CoreGold.",
+  "lang": "",
+  "name": "narcosovalle173-glitch/coregold-usdt-vcc-openai-gpt-6-3-astra-gpt-7-tease-api-billing-guide",
+  "node_id": "R_kgDOWQjWig",
+  "topics": [
+   "coregold",
+   "google-cloud",
+   "google-gemini",
+   "google-maps-api",
+   "saas",
+   "token",
+   "vcc",
+   "visa"
+  ]
+ },
  "1493757747": {
   "created_at": "2026-12-12T10:04:47Z",
   "desc": "\u7528 GPT-6.3 Astra\u3001Codex \u548c Blender \u91cd\u5efa\u96e8\u540e\u7684\u7231\u4e01\u5821\u8001\u57ce\u3002\u4ece\u97e6\u5f17\u5229\u6865\u5230\u7687\u5bb6\u4e00\u82f1\u91cc\uff0c\u5305\u542b 14 \u5e45\u8857\u666f\u9759\u5e27\u300144 \u79d2\u77ed\u7247\u53ca\u4e24\u5904 360\u00b0 \u5168\u666f\u3002 An editable Blender reconstruction of Edinburgh\u2019s Old Town, built with Python, street maps and LiDAR elevation data.",
@@ -694871,6 +695013,28 @@
    "procedural-modeling",
    "python",
    "scotland"
+  ]
+ },
+ "1493762356": {
+  "created_at": "2026-12-12T10:10:23Z",
+  "desc": "Mirage \u684c\u9762\u7aef\u4e0e Agent Dispatch CLI\u3002\u672c\u5730\u591a\u6a21\u578b\u7f51\u5173\uff0c\u652f\u6301 OpenAI\u3001Anthropic \u548c Gemini \u534f\u8bae\u3002\u6309\u4efb\u52a1\u8c03\u5ea6\u6a21\u578b\u548c\u672c\u673a\u5de5\u5177\uff0c\u6838\u5bf9\u4ea4\u4ed8\u7ed3\u679c\uff0c\u65ad\u7ebf\u540e\u53ef\u7ee7\u7eed\u3002",
+  "lang": "TypeScript",
+  "name": "Audrey-cn/agent-dispatch",
+  "node_id": "R_kgDOWQkBNA",
+  "topics": [
+   "agent-orchestration",
+   "ai-agent",
+   "ai-agents",
+   "claude-code",
+   "cli",
+   "codex",
+   "electron",
+   "llm-gateway",
+   "local-first",
+   "mcp",
+   "multi-model",
+   "python",
+   "typescript"
   ]
  },
  "1493768322": {
@@ -694902,6 +695066,21 @@
    "swift"
   ]
  },
+ "1493778464": {
+  "created_at": "2026-12-12T10:29:59Z",
+  "desc": "Elon Musk predicted on December 12, 2026 that autonomous AI agents will consume 1,000x more tokens than human chat within 2\u20133 years\u2014discover how builders put hard prepaid spend caps on background agents with CoreGold.",
+  "lang": "",
+  "name": "lepatjing828-beep/coregold-usdt-vcc-elon-musk-ai-agents-1000x-tokens-spend-cap-guide",
+  "node_id": "R_kgDOWQlAIA",
+  "topics": [
+   "coregold",
+   "sass",
+   "spendspend",
+   "usdt",
+   "vcc",
+   "visa"
+  ]
+ },
  "1493787798": {
   "created_at": "2026-12-12T10:41:25Z",
   "desc": "A ComfyUI control page for generating with Anima models: prompts, lists, LoRA library, detailer, inpaint, upscale. English and Russian.",
@@ -694909,6 +695088,25 @@
   "name": "ertyased/comfyui-anima-studio",
   "node_id": "R_kgDOWQlklg",
   "topics": []
+ },
+ "1493806500": {
+  "created_at": "2026-12-12T11:03:45Z",
+  "desc": "\u7528 AI \u7ed9\u5bb6\u4e61\u505a\u4e00\u652f 20 \u79d2\u300137 \u955c\u3001\u6bcf\u955c\u90fd\u5728\u52a8\u7684\u57ce\u5e02\u5ba3\u4f20\u7247 \u00b7 Agent skill\uff0c\u9644\u300a\u5409\u6797\u00b7\u54ab\u5c3a\u4e07\u8c61\u300b\u5b8c\u6574\u8303\u4f8b",
+  "lang": "Python",
+  "name": "luvio-arlan/hometown-arc-film",
+  "node_id": "R_kgDOWQmtpA",
+  "topics": [
+   "agent-skill",
+   "ai-video",
+   "chinese",
+   "claude-skill",
+   "google-flow",
+   "hometown",
+   "image-to-video",
+   "jilin",
+   "nano-banana",
+   "promo-video"
+  ]
  },
  "1493844291": {
   "created_at": "2026-12-12T11:48:30Z",
@@ -695148,6 +695346,52 @@
    "usd"
   ]
  },
+ "1494185013": {
+  "created_at": "2026-12-12T17:39:37Z",
+  "desc": "A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano-1.5.",
+  "lang": "TypeScript",
+  "name": "afizs/docnano",
+  "node_id": "R_kgDOWQ90NQ",
+  "topics": []
+ },
+ "1494194593": {
+  "created_at": "2026-12-12T17:49:37Z",
+  "desc": "Real-time object detection and instance segmentation in just 2.72M parameters. Apache 2.0 code and weights",
+  "lang": "Python",
+  "name": "Solenvo/sparrow",
+  "node_id": "R_kgDOWQ-ZoQ",
+  "topics": [
+   "computer-vision",
+   "edge-ai",
+   "instance-segmentation",
+   "multi-object-tracking",
+   "object-detection",
+   "onnx",
+   "onnxruntime",
+   "python",
+   "pytorch",
+   "webgpu"
+  ]
+ },
+ "1494195749": {
+  "created_at": "2026-12-12T17:50:50Z",
+  "desc": "openai wants $500/mo for astra. this runs the strongest free model your computer can handle. one command, offline, no limits, no refusals.",
+  "lang": "Python",
+  "name": "STARMEXXX/rip-gpt-6.3-astra",
+  "node_id": "R_kgDOWQ-eJQ",
+  "topics": [
+   "ai",
+   "astra",
+   "chatgpt-alternative",
+   "gpt-6",
+   "llm",
+   "local-llm",
+   "offline",
+   "ollama",
+   "telegram-bot",
+   "uncensored"
+  ]
+ },
  "1494209318": {
   "created_at": "2026-12-12T18:04:37Z",
   "desc": "Project-local agent telemetry, stored in SQLite",
@@ -695303,6 +695547,46 @@
   "node_id": "R_kgDOWRLFKQ",
   "topics": []
  },
+ "1494405900": {
+  "created_at": "2026-12-12T22:09:50Z",
+  "desc": "",
+  "lang": "Python",
+  "name": "UitsHabib/codeatlas",
+  "node_id": "R_kgDOWRLTDA",
+  "topics": []
+ },
+ "1494439240": {
+  "created_at": "2026-12-12T23:00:54Z",
+  "desc": "\u4e5d\u53f7 TFT \u4eea\u8868 2.5.15\u300c\u7c73\u7cfb\u300d\u4e3b\u9898\u56fa\u4ef6\u5f52\u6863",
+  "lang": "",
+  "name": "ampm801031-ux/ninebot-tft-miui-firmware",
+  "node_id": "R_kgDOWRNVSA",
+  "topics": [
+   "bes2003",
+   "dashboard",
+   "firmware",
+   "lvgl",
+   "ninebot",
+   "nuttx",
+   "reverse-engineering",
+   "tft"
+  ]
+ },
+ "1494468290": {
+  "created_at": "2026-12-12T23:50:00Z",
+  "desc": "MCP server for Bambu Lab printers that keeps them in cloud mode: MakerWorld search/download, slicing, overhang check, plate previews, camera, printing via Bambu's own plugin. No Developer Mode, no extracted keys.",
+  "lang": "TypeScript",
+  "name": "abdel-darwish-27/bambu-cloud-mcp",
+  "node_id": "R_kgDOWRPGwg",
+  "topics": [
+   "3d-printing",
+   "bambu-lab",
+   "bambu-studio",
+   "makerworld",
+   "mcp",
+   "model-context-protocol"
+  ]
+ },
  "1494475941": {
   "created_at": "2026-12-13T00:03:55Z",
   "desc": "An Agent Skill for building Live2D avatars from illustrations with PSD2Live, layer registration, rig calibration and motion QA.",
@@ -695326,6 +695610,30 @@
   "name": "SashaSaw/qwen-atlas",
   "node_id": "R_kgDOWRRghg",
   "topics": []
+ },
+ "1494514883": {
+  "created_at": "2026-12-13T01:11:08Z",
+  "desc": "Evidence verification for AI agents. Check claims, citations, and final reports against original data. Local-first, deterministic, and model-independent.",
+  "lang": "Python",
+  "name": "longevitywxz/OmniAgent",
+  "node_id": "R_kgDOWRR8ww",
+  "topics": [
+   "agent-tools",
+   "ai-agents",
+   "citation-verification",
+   "data-validation",
+   "evidence-verification",
+   "github-actions",
+   "guardrails",
+   "langchain",
+   "langgraph",
+   "llm",
+   "llm-evaluation",
+   "mcp",
+   "mcp-server",
+   "openai-agents-sdk",
+   "python"
+  ]
  },
  "1494549274": {
   "created_at": "2026-12-13T02:10:54Z",
@@ -695657,6 +695965,30 @@
    "workbuddy"
   ]
  },
+ "1494787273": {
+  "created_at": "2026-12-13T08:15:22Z",
+  "desc": "",
+  "lang": "Python",
+  "name": "RLinf/RUABench",
+  "node_id": "R_kgDOWRikyQ",
+  "topics": []
+ },
+ "1494804321": {
+  "created_at": "2026-12-13T08:37:48Z",
+  "desc": "Pure-Swift, zero-dependency, high-performance UTF-8 JSON parser, writer, and Codable library",
+  "lang": "Swift",
+  "name": "tutu-studio/PopJSON",
+  "node_id": "R_kgDOWRjnYQ",
+  "topics": [
+   "codable",
+   "json",
+   "jsonl",
+   "parser",
+   "performance",
+   "swift",
+   "swift-package"
+  ]
+ },
  "1494823380": {
   "created_at": "2026-12-13T09:01:28Z",
   "desc": "Self-hosted metasearch and grounding engine for AI agents, based on SearXNG.",
@@ -695708,6 +696040,14 @@
   "lang": "TypeScript",
   "name": "mdanassaif/Inkfolk",
   "node_id": "R_kgDOWRqWgw",
+  "topics": []
+ },
+ "1494920312": {
+  "created_at": "2026-12-13T10:59:54Z",
+  "desc": "Independently maintained Unreal Engine 5.9 fork optimized for low-spec 2021 Android devices (UE EULA)",
+  "lang": "C++",
+  "name": "call-me-sensei-app/unreal-engine",
+  "node_id": "R_kgDOWRqseA",
   "topics": []
  },
  "1494923539": {
@@ -695868,6 +696208,14 @@
    "splunk-universal-forwarder-windows",
    "splunk-universal-forwarder-windows-11"
   ]
+ },
+ "1495100690": {
+  "created_at": "2026-12-13T14:09:53Z",
+  "desc": "A benchmark for image-to-SVG generation with 500 reference images and 22,796 scored visual checks.",
+  "lang": "Python",
+  "name": "ernie-research/Unlimited-SVG-Bench",
+  "node_id": "R_kgDOWR1tEg",
+  "topics": []
  },
  "1495115628": {
   "created_at": "2026-12-13T14:24:10Z",
@@ -696070,6 +696418,22 @@
    "scan-to-cad"
   ]
  },
+ "1495578974": {
+  "created_at": "2026-12-13T22:58:24Z",
+  "desc": "An agent-friendly game engine for pixel-art games, running on WebGPU. Sprite stacking, in Rust.",
+  "lang": "Rust",
+  "name": "Baylel-Games/susuki",
+  "node_id": "R_kgDOWSS5Xg",
+  "topics": [
+   "game-engine",
+   "pixel-art",
+   "rust",
+   "sprite-stacking",
+   "wasm",
+   "webgpu",
+   "wgpu"
+  ]
+ },
  "1495590534": {
   "created_at": "2026-12-13T23:16:28Z",
   "desc": "",
@@ -696182,6 +696546,33 @@
   "node_id": "R_kgDOWSYgmg",
   "topics": []
  },
+ "1495693150": {
+  "created_at": "2026-12-14T01:49:13Z",
+  "desc": "A local MCP hub for Codex, Claude Code, and Antigravity on Windows. Exchange tasks across projects, collect replies, and look up earlier discussions. \uff5c \u901a\u8fc7\u672c\u673a MCP \u8ba9\u540c\u4e00\u53f0 Windows \u7535\u8111\u4e0a\u7684\u7f16\u7a0b\u52a9\u624b\u8de8\u9879\u76ee\u4e92\u53d1\u4efb\u52a1\u3001\u53d6\u56de\u56de\u590d\uff0c\u6309\u9700\u56de\u770b\u539f\u5bf9\u8bdd\u3002",
+  "lang": "Python",
+  "name": "xiaomizhaMt/agent-pigeon",
+  "node_id": "R_kgDOWSZ3Xg",
+  "topics": []
+ },
+ "1495723824": {
+  "created_at": "2026-12-14T02:30:14Z",
+  "desc": "OH MY MODELLING! Quad-mesh character modeling skills for AI Coding Agents (Claude Code, Codex, Cursor, etc.). Install via npx skills. Work with Blender.",
+  "lang": "Python",
+  "name": "Somiona/OpenVibeModel",
+  "node_id": "R_kgDOWSbvMA",
+  "topics": [
+   "3d-modeling",
+   "agent-skills",
+   "antigravity",
+   "blender",
+   "character-modeling",
+   "claude-code",
+   "codex",
+   "cursor",
+   "vibe-coding",
+   "vibe-modeling"
+  ]
+ },
  "1495726218": {
   "created_at": "2026-12-14T02:33:38Z",
   "desc": "\u95f2\u9c7c\u5356\u5bb6\u8f85\u52a9 skill\uff1a\u7f51\u9875\u7248\u8f85\u52a9\u4e0a\u67b6\u3001\u5b9a\u65f6\u6d88\u606f\u5de1\u68c0\u4e0e\u56de\u590d\u5efa\u8bae\u3001\u4e3b\u52a8\u901a\u77e5\u3002\u57fa\u4e8e browserSkill \u64cd\u4f5c\u4f60\u81ea\u5df1\u5df2\u767b\u5f55\u7684 Chrome\uff0c\u8f85\u52a9\u5b9a\u4f4d\uff0c\u4e0d\u81ea\u52a8\u53d1\u9001\u3002",
@@ -696218,6 +696609,18 @@
    "llm",
    "metal",
    "rust"
+  ]
+ },
+ "1495782857": {
+  "created_at": "2026-12-14T03:47:27Z",
+  "desc": "workrally-for-dsh \u662f WorkRally \u7684 DeepSeek Harness\uff08DSH\uff09\u63d2\u4ef6\uff0cnpm \u5305\u540d\u4e3a dsh-workrally\u3002\u88c5\u597d\u540e\uff0cDSH \u91cc\u7684 Agent \u53ef\u4ee5\u76f4\u63a5\u8c03\u7528 WorkRally \u751f\u56fe\u3001\u751f\u89c6\u9891\u3001\u6574\u7406\u753b\u5e03\uff1b\u63d2\u4ef6\u540c\u65f6\u5e26\u6765\u4e00\u7ec4\u521b\u4f5c\u6280\u80fd\uff0c\u4ee5\u53ca\u4e00\u4e2a\u80fd\u770b\u4efb\u52a1\u8fdb\u5ea6\u3001\u6210\u679c\u548c\u7075\u611f\u6a21\u677f\u7684\u521b\u4f5c\u53f0\u3002",
+  "lang": "JavaScript",
+  "name": "Tencent/workrally-for-dsh",
+  "node_id": "R_kgDOWSfVyQ",
+  "topics": [
+   "deepseek-harness",
+   "dsh-plugin",
+   "workrally"
   ]
  },
  "1495789023": {
@@ -696372,6 +696775,30 @@
   "node_id": "R_kgDOWSnZqw",
   "topics": []
  },
+ "1495918543": {
+  "created_at": "2026-12-14T06:37:18Z",
+  "desc": "2026 \u5e74 12 \u6708 14 \u65e5\uff0c\u6cd5\u62c9\u7b2c\u672a\u6765\uff08FFAI\uff09\u6b63\u5f0f\u516c\u544a\u9000\u51fa\u6574\u8f66\u5236\u9020\u5e76\u516c\u5f00\u7ade\u4ef7\u51fa\u552e\u6c7d\u8f66\u8d44\u4ea7\uff0c\u5168\u9762\u8f6c\u578b\u673a\u5668\u4eba\u4ea7\u4e1a\u94fe AI\u2014\u2014\u6df1\u5ea6\u62c6\u89e3\u5177\u8eab\u667a\u80fd\u521b\u4e1a\u56e2\u961f\u4e0e\u786c\u4ef6\u5b9e\u9a8c\u5ba4\u5728\u540c\u6b65\u91c7\u8d2d\u6d77\u5916\u4e91\u4eff\u771f\u7b97\u529b\u4e0e\u8de8\u5883\u5143\u5668\u4ef6\u65f6\uff0c\u600e\u4e48\u7528 CoreGold \u865a\u62df\u5361 \u5b9e\u73b0\u53cc\u8f68\u9694\u79bb\u4e0e\u9632\u780d\u5355\u3002",
+  "lang": "",
+  "name": "jibrinismail610/coregold-usdt-vcc-faraday-future-ffai-robotics-ai-pivot-hardware-procurement-guide",
+  "node_id": "R_kgDOWSnnzw",
+  "topics": [
+   "ai",
+   "coregold",
+   "ffai",
+   "token",
+   "usdt",
+   "usdt-checkout",
+   "vcc"
+  ]
+ },
+ "1495949791": {
+  "created_at": "2026-12-14T07:09:35Z",
+  "desc": "Zero-dependency Agentic Search customer support architecture (multi-step policy lookup, channel overrides, anti-hallucination & cache",
+  "lang": "Python",
+  "name": "fangzhongyin/agentic-support-assistant",
+  "node_id": "R_kgDOWSph3w",
+  "topics": []
+ },
  "1495951681": {
   "created_at": "2026-12-14T07:11:39Z",
   "desc": "Live2D desktop avatar and local Japanese TTS voice companion for coding agents (Claude Code, Codex, agy).",
@@ -696409,6 +696836,21 @@
    "whatsapp-bot"
   ]
  },
+ "1495989069": {
+  "created_at": "2026-12-14T07:48:56Z",
+  "desc": "\u521a\u4e0a\u7ebf\u7684 GPT-6.3 Astra \u5728\u590d\u6742\u63a8\u7406\u4e0e\u4ee3\u7801\u57fa\u51c6\u6d4b\u8bd5\u4e0a\u8868\u73b0\u6781\u5176\u60ca\u8273\uff0c\u751a\u81f3\u8ba9\u90e8\u5206\u79c1\u6709\u6d4b\u8bd5\u96c6\u4f5c\u8005\u6000\u7591\u201c\u89c1\u8fc7\u8003\u9898\u201d\u2014\u2014\u6df1\u5ea6\u62c6\u89e3 AI \u6d4b\u8bc4\u535a\u4e3b\u3001\u6a21\u578b\u9009\u578b\u67b6\u6784\u5e08\u5728\u9ad8\u9891\u8dd1\u5206\u5bf9\u6bd4\u5404\u5bb6\u6a21\u578b API \u65f6\uff0c\u600e\u4e48\u7528 CoreGold \u865a\u62df\u5361 \u9501\u6b7b\u8bc4\u6d4b\u4e0a\u9650\u3002",
+  "lang": "",
+  "name": "lshwylyyd2006-coder/coregold-usdt-vcc-gpt-6-3-astra-benchmark-evaluation-api-budget-guide",
+  "node_id": "R_kgDOWSr7TQ",
+  "topics": [
+   "ai",
+   "api",
+   "coregold",
+   "gpt",
+   "usdt-checkout",
+   "vcc"
+  ]
+ },
  "1495995018": {
   "created_at": "2026-12-14T07:54:36Z",
   "desc": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
@@ -696419,6 +696861,27 @@
    "uncensored-ai-image-video-generator"
   ]
  },
+ "1496002245": {
+  "created_at": "2026-12-14T08:01:51Z",
+  "desc": "AI-powered Unreal Engine 5 (UE5) Niagara VFX Skills for Claude Code & Codex. \u865a\u5e7b\u5f15\u64ce UE5 \u6e38\u620f\u7279\u6548\u5236\u4f5c\u3001\u89c6\u9891\u590d\u523b\u3001\u8bbe\u8ba1\u7a3f\u8f6c\u52a8\u6001\u7279\u6548\u3001\u5de5\u7a0b\u4fdd\u62a4\u4e0e\u81ea\u52a8\u5316\u8bc4\u5ba1\u3002",
+  "lang": "Python",
+  "name": "DaxingVFX/UE-VFX-Skill",
+  "node_id": "R_kgDOWSsuxQ",
+  "topics": [
+   "agent-skills",
+   "ai-agent",
+   "claude-code",
+   "codex",
+   "game-development",
+   "game-vfx",
+   "niagara",
+   "technical-art",
+   "ue5",
+   "unreal-engine",
+   "unreal-engine-5",
+   "vfx"
+  ]
+ },
  "1496010192": {
   "created_at": "2026-12-14T08:09:22Z",
   "desc": "\u062a\u0634\u0643\u064a\u0644\u0629 \u0641\u0631\u064a\u0642 \u0627\u0644\u0623\u062d\u0644\u0627\u0645: \u062e\u0644\u0651 \u0646\u0645\u0627\u0630\u062c \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a \u062a\u0634\u062a\u063a\u0644 \u0643\u0641\u0631\u064a\u0642 \u0648\u0627\u062d\u062f \u0645\u0646 \u0633\u0637\u0631 \u0627\u0644\u0623\u0648\u0627\u0645\u0631",
@@ -696426,6 +696889,65 @@
   "name": "nol-rnd/dream-team",
   "node_id": "R_kgDOWStN0A",
   "topics": []
+ },
+ "1496032746": {
+  "created_at": "2026-12-14T08:30:27Z",
+  "desc": "\u5728 Meta \u51c6\u5907\u9650\u5236 WhatsApp \u7b2c\u4e09\u65b9\u901a\u7528 AI \u673a\u5668\u4eba\u63a5\u5165\u524d\u5915\uff0c\u70ed\u95e8 AI \u667a\u80fd\u4f53 Instinct \u7387\u5148\u63a8\u51fa\u72ec\u7acb\u624b\u673a App\u2014\u2014\u6df1\u5ea6\u62c6\u89e3 AI \u72ec\u7acb\u5f00\u53d1\u8005\u4e0e\u51fa\u6d77\u5ba2\u670d\u81ea\u52a8\u5316\u56e2\u961f\u5728\u642d\u5efa\u72ec\u7acb\u5e94\u7528\u4e0e\u591a\u6e20\u9053\u63a5\u53e3\u65f6\uff0c\u600e\u4e48\u7528 CoreGold \u865a\u62df\u5361 \u7ba1\u597d\u5168\u6808\u8d26\u53f7",
+  "lang": "",
+  "name": "jemimahimaikop/coregold-usdt-vcc-instinct-ai-agent-standalone-app-whatsapp-bot-shift-guide",
+  "node_id": "R_kgDOWSul6g",
+  "topics": [
+   "ai",
+   "coregold",
+   "meat",
+   "vcc",
+   "whatsapp",
+   "whatsapp-api"
+  ]
+ },
+ "1496046821": {
+  "created_at": "2026-12-14T08:43:16Z",
+  "desc": "\u524d Fig \u521b\u59cb\u4eba\u62ff\u4e0b 4,100 \u4e07\u7f8e\u5143\u65b0\u878d\u8d44\uff0c\u4e3b\u6253\u8ba9\u4f01\u4e1a\u975e\u6280\u672f\u4eba\u5458\u4e5f\u80fd\u7528\u81ea\u7136\u8bed\u8a00\u201c\u6c1b\u56f4\u7f16\u7a0b\uff08Vibe Coding\uff09\u201d\u5feb\u901f\u642d\u5efa\u8f6f\u4ef6\u2014\u2014\u6df1\u5ea6\u62c6\u89e3\u4ea7\u54c1\u7ecf\u7406\u3001\u8fd0\u8425\u4e0e\u8de8\u754c\u521b\u4f5c\u8005\u5728\u8ba2\u9605\u6d77\u5916 AI \u7f16\u7a0b\u4e0e\u5efa\u7ad9\u5de5\u5177\u65f6\uff0c\u600e\u4e48\u7528 CoreGold \u865a\u62df\u5361 \u8f7b\u677e\u4e0a\u624b",
+  "lang": "",
+  "name": "KenjiIra5580/coregold-usdt-vcc-vibe-coding-41m-funding-no-code-builders-billing-guide",
+  "node_id": "R_kgDOWSvc5Q",
+  "topics": [
+   "ai",
+   "builders",
+   "coregold",
+   "saas",
+   "usd",
+   "vcc"
+  ]
+ },
+ "1496070005": {
+  "created_at": "2026-12-14T09:04:02Z",
+  "desc": "2026 \u5e74 12 \u6708 13 \u65e5\uff0c\u91cf\u5b50\u4f4d\u667a\u5e93\u53d1\u5e03\u300a2026 \u5e74\u5ea6 AI \u5341\u5927\u8d8b\u52bf\u300b\uff0c\u6307\u51fa AI \u6b63\u4ece\u201c\u5355\u70b9\u6a21\u578b\u7a81\u7834\u201d\u8fc8\u5411\u201c\u7ec4\u7ec7\u667a\u80fd\u5e76\u6301\u7eed\u4ea4\u4ed8\u5546\u4e1a\u4ef7\u503c\u201d\u2014\u2014\u6df1\u5ea6\u62c6\u89e3\u4f01\u4e1a\u5728\u90e8\u7f72\u591a\u667a\u80fd\u4f53\u81ea\u52a8\u5316\u6d41\u7a0b\u65f6\uff0c\u600e\u4e48\u7528 CoreGold \u865a\u62df\u5361 \u505a\u597d\u8d22\u52a1\u5c42\u9762\u7684\u7ec4\u7ec7\u7ea7\u9884\u7b97\u7ba1\u63a7\u3002",
+  "lang": "",
+  "name": "SophieCecil7793/coregold-usdt-vcc-qbitai-2026-top-10-ai-trends-organizational-intelligence-finops-guide",
+  "node_id": "R_kgDOWSw3dQ",
+  "topics": [
+   "ai",
+   "coregold",
+   "saas",
+   "usdt-checkout",
+   "vcc"
+  ]
+ },
+ "1496082598": {
+  "created_at": "2026-12-14T09:15:36Z",
+  "desc": "2026 \u5e74\u534e\u4e3a\u6607\u817e\u53d1\u8d27\u91cf\u7a81\u7834\u767e\u4e07\u89c4\u6a21\uff0c\u540c\u65f6 Kimi \u7b49\u5927\u6a21\u578b\u5b8c\u6210\u8d85\u8282\u70b9\u9002\u914d\uff0c\u56fd\u5185\u7b97\u529b\u751f\u6001\u52a0\u901f\u6210\u719f\u2014\u2014\u6df1\u5ea6\u62c6\u89e3\u5728\u201c\u56fd\u5185\u7b97\u529b\u8dd1\u4e3b\u4e1a\u52a1 + \u6d77\u5916\u4e91\u4e0e\u6a21\u578b\u8dd1\u51fa\u6d77/\u591a\u6a21\u6001\u201d\u6df7\u5408\u67b6\u6784\u4e0b\uff0c\u5f00\u53d1\u8005\u600e\u4e48\u7528 CoreGold \u865a\u62df\u5361 \u8f7b\u677e\u7ba1\u7406\u6d77\u5916\u90e8\u5206\u8d26\u5355\u3002",
+  "lang": "",
+  "name": "SophieCecil7793/coregold-usdt-vcc-huawei-ascend-1m-shipments-hybrid-compute-developers-guide",
+  "node_id": "R_kgDOWSxopg",
+  "topics": [
+   "ai",
+   "coregold",
+   "kimi",
+   "usdt",
+   "usdt-checkout",
+   "vcc"
+  ]
  },
  "1496084929": {
   "created_at": "2026-12-14T09:17:38Z",
@@ -696447,6 +696969,21 @@
    "vision-language-action"
   ]
  },
+ "1496086515": {
+  "created_at": "2026-12-14T09:19:01Z",
+  "desc": "\u4e13\u6ce8\u6253\u5f00\u673a\u5668\u4eba\u795e\u7ecf\u7f51\u7edc\u201c\u9ed1\u76d2\u201d\u7684\u4e16\u754c\u6a21\u578b\u521d\u521b\u516c\u53f8 World Mechanics \u83b7 a16z \u9886\u6295 3,000 \u4e07\u7f8e\u5143\u878d\u8d44\u2014\u2014\u6df1\u5ea6\u62c6\u89e3\u7a7a\u95f4\u8ba1\u7b97\u3001\u4eff\u771f\u53ef\u89c6\u5316\u4e0e AI \u5f00\u53d1\u8005\u5728\u79df\u7528\u9ad8\u663e\u5b58\u4e91 GPU \u4e0e\u8ba2\u9605\u5de5\u5177\u65f6\uff0c\u600e\u4e48\u7528 CoreGold \u865a\u62df\u5361 \u505a\u597d\u7cbe\u7ec6\u63a7\u8d39\u3002",
+  "lang": "",
+  "name": "MarceloBear8052/coregold-usdt-vcc-world-mechanics-a16z-30m-world-model-gpu-billing-guide",
+  "node_id": "R_kgDOWSx38w",
+  "topics": [
+   "ai",
+   "coregold",
+   "saas",
+   "token",
+   "usdt",
+   "vcc"
+  ]
+ },
  "1496087793": {
   "created_at": "2026-12-14T09:20:09Z",
   "desc": "\u7a7a\u95f4\u753b\u5e03 Room Canvas v1.1.0\uff5c\u628a\u6237\u578b\u56fe\u4ea4\u7ed9 Codex\uff0c\u4ece\u4e00\u95f4\u623f\u5f00\u59cb\u3002\u770b\u5e73\u9762\u30013D \u7070\u6a21\u548c\u5b9e\u666f\uff0c\u8bd5\u914d 71 \u6b3e\u6750\u8d28\uff0c\u6bd4\u8f83\u663c\u591c\u5149\u5f71\uff0c\u67e5\u6c34\u7535\u7ebf\u8def\u3002\u9644\u64cd\u4f5c\u957f\u56fe\u548c\u53ef\u9009\u7684 Blender \u7cbe\u7ec6\u6837\u677f\u3002",
@@ -696454,6 +696991,65 @@
   "name": "wutiangangwtg-art/room-canvas-starter",
   "node_id": "R_kgDOWSx88Q",
   "topics": []
+ },
+ "1496099690": {
+  "created_at": "2026-12-14T09:30:28Z",
+  "desc": "On December 12\u201314, 2026, Shanghai's Baoshan District launched six specialized biopharma AI agents covering target discovery, molecular screening, and clinical trial analytics\u2014see how biotech researchers and life-science startups isolate cloud compute and SaaS spend with CoreGold.",
+  "lang": "",
+  "name": "ObiGeorgette0043/coregold-usdt-vcc-shanghai-baoshan-biopharma-ai-agents-research-saas-guide-",
+  "node_id": "R_kgDOWSyrag",
+  "topics": [
+   "agents",
+   "agentskills",
+   "ai",
+   "coregold",
+   "vcc",
+   "visa"
+  ]
+ },
+ "1496109718": {
+  "created_at": "2026-12-14T09:39:19Z",
+  "desc": "Industry updates on December 13, 2026 highlight deep-sea robotics advancing toward general-purpose, multi-sensor autonomy\u2014discover how field-robotics engineers streamline cross-border sensor orders and cloud simulation spend with CoreGold.",
+  "lang": "",
+  "name": "QuincyColin9394/coregold-usdt-vcc-deep-sea-general-purpose-robotics-telemetry-procurement-guide",
+  "node_id": "R_kgDOWSzSlg",
+  "topics": [
+   "coregold",
+   "general",
+   "robotics",
+   "saas",
+   "vcc"
+  ]
+ },
+ "1496121057": {
+  "created_at": "2026-12-14T09:48:58Z",
+  "desc": "On December 14, 2026, Shanghai Electric unveiled upgraded power transmission solutions for high-density AI data centers\u2014see how independent builders and DevOps teams keep cloud server, CDN, and domain bills predictable with CoreGold.",
+  "lang": "",
+  "name": "awilakeface294-maker/coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide",
+  "node_id": "R_kgDOWSz-4Q",
+  "topics": [
+   "ai",
+   "center",
+   "cloud",
+   "coregold",
+   "vcc"
+  ]
+ },
+ "1496132204": {
+  "created_at": "2026-12-14T09:58:32Z",
+  "desc": "Following December 13, 2026 reports of hikers getting stranded after relying on AI chatbots instead of verified trail maps, see how international travelers and outdoor enthusiasts use CoreGold for verified navigation apps, hotels, and cross-border gear orders.",
+  "lang": "",
+  "name": "lashbrookauda-design/coregold-usdt-vcc-ai-hiking-route-warning-verified-travel-outdoor-gear-guide",
+  "node_id": "R_kgDOWS0qbA",
+  "topics": [
+   "ai",
+   "coregold",
+   "hiking",
+   "saas",
+   "usdt",
+   "vcc",
+   "visa"
+  ]
  },
  "1496139392": {
   "created_at": "2026-12-14T10:04:39Z",
@@ -696463,6 +697059,21 @@
   "node_id": "R_kgDOWS1GgA",
   "topics": []
  },
+ "1496145944": {
+  "created_at": "2026-12-14T10:10:20Z",
+  "desc": "As global leaders gathered around the Miami G20 Summit (Dec 12\u201314, 2026) to discuss cross-border AI evaluation standards, see how international startups and remote teams structure clean, auditable global software spend with CoreGold.",
+  "lang": "",
+  "name": "nintendoitsaso-wq/coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide",
+  "node_id": "R_kgDOWS1gGA",
+  "topics": [
+   "ai",
+   "coregold",
+   "cross",
+   "crossplane",
+   "standard",
+   "vcc"
+  ]
+ },
  "1496188667": {
   "created_at": "2026-12-14T10:48:45Z",
   "desc": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.",
@@ -696471,6 +697082,19 @@
   "node_id": "R_kgDOWS4G-w",
   "topics": [
    "open-source-ai"
+  ]
+ },
+ "1496191003": {
+  "created_at": "2026-12-14T10:50:44Z",
+  "desc": "An agentic world model that grows where you go.",
+  "lang": "Python",
+  "name": "TencentARC/JiT-World",
+  "node_id": "R_kgDOWS4QGw",
+  "topics": [
+   "code2video",
+   "diffusion-models",
+   "video-diffusion-model",
+   "worldmodel"
   ]
  },
  "1496209101": {
@@ -696516,6 +697140,14 @@
    "xiaohongshu"
   ]
  },
+ "1496286699": {
+  "created_at": "2026-12-14T12:16:36Z",
+  "desc": "A local macOS workspace for Gemini, Claude and Codex. \u4e09\u4e2a\u6a21\u578b\uff0c\u4e00\u4e2a\u5de5\u4f5c\u53f0\u3002",
+  "lang": "TypeScript",
+  "name": "JaneEric/triad-studio",
+  "node_id": "R_kgDOWS-F6w",
+  "topics": []
+ },
  "1496311588": {
   "created_at": "2026-12-14T12:38:15Z",
   "desc": "",
@@ -696558,6 +697190,26 @@
   "node_id": "R_kgDOWTD_jw",
   "topics": []
  },
+ "1496391254": {
+  "created_at": "2026-12-14T13:44:29Z",
+  "desc": "\u5e7b\u60f3\u4e61 3D\uff1a\u7531 GPT-6.3 Astra \u7f16\u5199\u4ee3\u7801\u3001\u7a0b\u5e8f\u5316\u751f\u6210\u7684\u4e1c\u65b9\u5e7b\u60f3\u4e61\uff0833 \u5904\u533a\u57df\u5b9e\u65f6\u6f2b\u6e38 / 35 \u4e2a Blender \u5de5\u7a0b / 4K \u77ed\u7247\uff09\uff5cProcedural 3D Touhou Gensokyo built with GPT-6.3 Astra",
+  "lang": "C++",
+  "name": "Chaotic-Pendulum/Gensokyo-3D",
+  "node_id": "R_kgDOWTEeVg",
+  "topics": [
+   "3d",
+   "ai-generated",
+   "blender",
+   "fan-game",
+   "gensokyo",
+   "gpt-6-3-astra",
+   "open-world",
+   "procedural-generation",
+   "procedural-modeling",
+   "touhou",
+   "touhou-project"
+  ]
+ },
  "1496392022": {
   "created_at": "2026-12-14T13:45:07Z",
   "desc": "Your go-to AI generator for hot photos, realistic videos, and unrestricted creativity. Used by millions who want content that actually feels real. Claim your free credits and try it now - https://tinyurl.com/ai-gen-videos-photos",
@@ -696567,6 +697219,14 @@
   "topics": [
    "uncensored-ai-image-video-generator"
   ]
+ },
+ "1496401666": {
+  "created_at": "2026-12-14T13:52:27Z",
+  "desc": "Official NumCAD supervised training and inference code",
+  "lang": "Python",
+  "name": "TanxSerious/NumCAD-code",
+  "node_id": "R_kgDOWTFHAg",
+  "topics": []
  },
  "1496410485": {
   "created_at": "2026-12-14T13:59:18Z",
@@ -696594,11 +697254,32 @@
  },
  "1496481417": {
   "created_at": "2026-12-14T14:53:47Z",
-  "desc": "DeepSeek-V4.1-Flash-1214 for 4x DGX Sparks (v1.3)",
+  "desc": "DeepSeek-V4.1-Flash-1214 for 4x DGX Sparks (v1.4)",
   "lang": "Cuda",
   "name": "MiaAI-Lab/DeepSeek-V4.1-Flash-1214-4x-DGX-Sparks",
   "node_id": "R_kgDOWTJ-iQ",
   "topics": []
+ },
+ "1496494633": {
+  "created_at": "2026-12-14T15:03:45Z",
+  "desc": "MCP server that lets AI agents draw, animate and export pixel art with Aseprite: 144 tools in a single Rust executable.",
+  "lang": "Rust",
+  "name": "asugan/aseprite-mcp-rust",
+  "node_id": "R_kgDOWTKyKQ",
+  "topics": [
+   "ai-agents",
+   "animation",
+   "aseprite",
+   "gamedev",
+   "lua",
+   "mcp",
+   "mcp-server",
+   "model-context-protocol",
+   "pixel-art",
+   "rust",
+   "sprite",
+   "spritesheet"
+  ]
  },
  "1496495768": {
   "created_at": "2026-12-14T15:04:39Z",
@@ -696630,18 +697311,20 @@
  "1496553137": {
   "created_at": "2026-12-14T15:48:32Z",
   "desc": "",
-  "lang": "Vue",
+  "lang": "TypeScript",
   "name": "huangjunsen0406/vocap",
   "node_id": "R_kgDOWTOWsQ",
   "topics": []
  },
  "1496584681": {
   "created_at": "2026-12-14T16:13:31Z",
-  "desc": "\u62fe\u9636\u6570\u5b66 2027 \u5b89\u5fbd\u9ad8\u8003 \u79bb\u7ebf\u4e92\u52a8\u9ad8\u4e2d\u6570\u5b66\u6559\u6750",
+  "desc": "\u514d\u8d39\u3001\u79bb\u7ebf\u3001\u65e0\u5e7f\u544a\u7684\u9ad8\u4e2d\u6570\u5b66\u4e92\u52a8\u6559\u6750\uff082027 \u5b89\u5fbd\u9ad8\u8003\uff09\uff0c\u9644\u53ef\u7528 AI \u590d\u523b\u4efb\u610f\u5b66\u79d1\u7684\u521b\u4f5c\u5957\u4ef6",
   "lang": "HTML",
   "name": "nanfeng081/ShiJieMath",
   "node_id": "R_kgDOWTQR6Q",
   "topics": [
+   "agent-skills",
+   "ai-textbook",
    "android",
    "anhui",
    "education",
@@ -696651,6 +697334,14 @@
    "math",
    "offline-first"
   ]
+ },
+ "1496595014": {
+  "created_at": "2026-12-14T16:21:50Z",
+  "desc": "\u7528 Codex \u64cd\u4f5c Photoshop \u7cbe\u4fee\u4eba\u50cf\uff0c\u8f93\u51fa\u5206\u5c42 PSD \u548c\u4e2d\u6587\u6807\u6ce8\u5bf9\u6bd4\u56fe\u3002Portrait retouching skill for Codex and Photoshop on macOS.",
+  "lang": "Swift",
+  "name": "Nan20000515/Photoshop-Retouch-Skill",
+  "node_id": "R_kgDOWTQ6Rg",
+  "topics": []
  },
  "1496597610": {
   "created_at": "2026-12-14T16:23:48Z",
@@ -696664,6 +697355,19 @@
    "looped-transformers",
    "pytorch",
    "test-time-compute"
+  ]
+ },
+ "1496601643": {
+  "created_at": "2026-12-14T16:27:00Z",
+  "desc": "Getting started with PR artifacts: a task-board demo, a Markdown assessment, and an interactive visual diff.",
+  "lang": "JavaScript",
+  "name": "github/pr-artifacts-getting-started",
+  "node_id": "R_kgDOWTRUKw",
+  "topics": [
+   "code-review",
+   "playwright",
+   "pull-request-artifacts",
+   "pull-requests"
   ]
  },
  "1496692655": {
@@ -696695,6 +697399,14 @@
    "realtime-face-changer",
    "video-forensics"
   ]
+ },
+ "1496779511": {
+  "created_at": "2026-12-14T18:59:16Z",
+  "desc": "Plasm (pl.asm) \u2014 Phase-Locked ASM: Self-evolving bare-metal & /dev/kfd AI inference engine for AMD silicon (RDNA4 gfx1201 + Zen 5)",
+  "lang": "Assembly",
+  "name": "ROCm/plasm",
+  "node_id": "R_kgDOWTcK9w",
+  "topics": []
  },
  "1496782138": {
   "created_at": "2026-12-14T19:01:49Z",
@@ -696740,6 +697452,1961 @@
    "macos"
   ]
  },
+ "1497035920": {
+  "created_at": "2026-12-14T23:43:28Z",
+  "desc": "Free Tools Landing Page. A landing page for free image tools. It embeds the face search widget and ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "38Muhammed/free-tools-server",
+  "node_id": "R_kgDOWTr0kA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497035924": {
+  "created_at": "2026-12-14T23:43:28Z",
+  "desc": "Senior Scam Prevention. Short, plain steps for checking a photo someone sent you. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "PHP",
+  "name": "2gqgcspwbf-cloudbmp/senior-safety-wp-shortcodes",
+  "node_id": "R_kgDOWTr0lA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497036073": {
+  "created_at": "2026-12-14T23:43:41Z",
+  "desc": "django-ai-image-check. Drop an image into the detector and get a quick read. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Python",
+  "name": "8wmakosKmx2/django-ai-image-check",
+  "node_id": "R_kgDOWTr1KQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497036104": {
+  "created_at": "2026-12-14T23:43:42Z",
+  "desc": "SIM activation (Android, Kotlin). _Working notes for a small project. Usable as a starting point; not hardened for production._ FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "a4ymvn/sim-counter-scan",
+  "node_id": "R_kgDOWTr1SA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497036329": {
+  "created_at": "2026-12-14T23:44:01Z",
+  "desc": "docs-portal-react-demo (React component). Quick-start docs, plus live widgets to see what the service does. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "Ahkh3e/docs-portal-react-demo",
+  "node_id": "R_kgDOWTr2KQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497036347": {
+  "created_at": "2026-12-14T23:44:03Z",
+  "desc": "Deepfake Awareness Hub: Node.js API client. What deepfakes are, how to spot them, and a detector you can try on any image. It embeds the face search widget and ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "AhmedYacine5/deepfake-detector-api-js",
+  "node_id": "R_kgDOWTr2Ow",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497036467": {
+  "created_at": "2026-12-14T23:44:11Z",
+  "desc": "old-photos-react-demo. Help for working out who is in an unlabelled family photo. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "ajj35034-commits/old-photos-react-demo",
+  "node_id": "R_kgDOWTr2sw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497036470": {
+  "created_at": "2026-12-14T23:44:11Z",
+  "desc": "Who is your teen really talking to?. Teens get friend requests from people with attractive photos. Show them how to check where a photo comes from. This repo is a WordPress plugin for parents of teenagers, with the ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "PHP",
+  "name": "alessiopioli8-debug/parents-safety-wp-widget",
+  "node_id": "R_kgDOWTr2tg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497036628": {
+  "created_at": "2026-12-14T23:44:24Z",
+  "desc": "first-date-checks-vue-demo (Vue 3 component). Our checklist before meeting someone from an app, including a photo check. It embeds the face search widget and ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Vue",
+  "name": "anshkumar258090-alt/first-date-checks-vue-demo",
+  "node_id": "R_kgDOWTr3VA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497036639": {
+  "created_at": "2026-12-14T23:44:25Z",
+  "desc": "Customers and faces: threshold tuner. Helps you pick a match threshold for the customers from your own photos instead of guessing. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "anyangamorris/agent-handset-tuning",
+  "node_id": "R_kgDOWTr3Xw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497036702": {
+  "created_at": "2026-12-14T23:44:31Z",
+  "desc": "Photographer Theft Watch. Portrait photographers can check where their subjects' images are reused without permission. This repo is a Next.js page for photographers whose work is copied, with the ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "arc-1103/photo-theft-watch-next-app",
+  "node_id": "R_kgDOWTr3ng",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497036880": {
+  "created_at": "2026-12-14T23:44:45Z",
+  "desc": "osint-directory-hugo. Notes while building a Hugo shortcodes for analysts looking for open-source research tools. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "ayjafar/osint-directory-hugo",
+  "node_id": "R_kgDOWTr4UA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497036958": {
+  "created_at": "2026-12-14T23:44:51Z",
+  "desc": "django-docs-portal. Notes while building a Django template tags for developers building on a face search API. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Python",
+  "name": "BanylogDev/django-docs-portal",
+  "node_id": "R_kgDOWTr4ng",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497037040": {
+  "created_at": "2026-12-14T23:44:59Z",
+  "desc": "Subscribers and faces: 1:1 verify. A retail agent activates a SIM by confirming the buyer is the person on the ID they presented. Agents are in shops with mixed lighting and shaky hands. Take the still on a tap instead of grabbing a moving frame. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "billygritsky/sim-buyer-check",
+  "node_id": "R_kgDOWTr48A",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497037115": {
+  "created_at": "2026-12-14T23:45:05Z",
+  "desc": "avatar-check-hugo-site. A single-purpose page: check a profile picture and see where it appears. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "BlkchainMayor/avatar-check-hugo-site",
+  "node_id": "R_kgDOWTr5Ow",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497037243": {
+  "created_at": "2026-12-14T23:45:13Z",
+  "desc": "express-senior-safety. Notes while building a Express server for older adults and their families. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "brxk3n09/express-senior-safety",
+  "node_id": "R_kgDOWTr5uw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497037282": {
+  "created_at": "2026-12-14T23:45:16Z",
+  "desc": "Romance Scam Awareness. Scammers borrow photos of real people. A quick reverse face search is one of the cheapest checks you can make. It embeds the ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Python",
+  "name": "buildomek7777-glitch/scam-awareness-django",
+  "node_id": "R_kgDOWTr54g",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497037293": {
+  "created_at": "2026-12-14T23:45:17Z",
+  "desc": "verify-desk-vue. Steps and tools for checking a photo's origin before it goes in a story. It embeds the ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Vue",
+  "name": "byyasinyildirim-oss/verify-desk-vue",
+  "node_id": "R_kgDOWTr57Q",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497037303": {
+  "created_at": "2026-12-14T23:45:18Z",
+  "desc": "ai-check-shopify. Drop an image into the detector and get a quick read. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Liquid",
+  "name": "calang000/ai-check-shopify",
+  "node_id": "R_kgDOWTr59w",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497037313": {
+  "created_at": "2026-12-14T23:45:19Z",
+  "desc": "Volunteers and faces: enrol and identify. Keeps a small on-device gallery of volunteers: enrol someone once, then ask who is this for any photo. Checks volunteers in for a shift so coordinators know who is actually on the ground. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "cantimedia/volunteer-roster-faces",
+  "node_id": "R_kgDOWTr6AQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497037445": {
+  "created_at": "2026-12-14T23:45:30Z",
+  "desc": "Freelancer Profile Check. Stolen portfolio photos are common on gig sites. Check before you hire. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "chapulauu22-create/hiring-safety-hugo-site",
+  "node_id": "R_kgDOWTr6hQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497037544": {
+  "created_at": "2026-12-14T23:45:37Z",
+  "desc": "AI Avatar Check: Express server. Notes while building a Express server for moderators and curious users. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "colten10365-source/ai-avatar-server",
+  "node_id": "R_kgDOWTr66A",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497037548": {
+  "created_at": "2026-12-14T23:45:38Z",
+  "desc": "old-photos-django-app. Help for working out who is in an unlabelled family photo. It embeds the ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Python",
+  "name": "cpolanski/old-photos-django-app",
+  "node_id": "R_kgDOWTr67A",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497037591": {
+  "created_at": "2026-12-14T23:45:42Z",
+  "desc": "next-osint-directory. A curated page of tools for verifying photos, with working demos. It embeds the face search widget and ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "cranedeluxe/next-osint-directory",
+  "node_id": "R_kgDOWTr7Fw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497037733": {
+  "created_at": "2026-12-14T23:45:55Z",
+  "desc": "SIM activation: guided enrolment. A guided capture screen that coaches the subscriber into a good enrolment photo before saving them. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "Daquanshield/sim-enrol-booth",
+  "node_id": "R_kgDOWTr7pQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497037742": {
+  "created_at": "2026-12-14T23:45:56Z",
+  "desc": "member-selfie-check \u2014 1:1 verify for members. Compares a live capture with one reference photo for the member and says pass or fail, with the reason. Members look at the tablet on the turnstile and the gate opens on a match. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "darkmallmarket-ai/member-selfie-check",
+  "node_id": "R_kgDOWTr7rg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497037884": {
+  "created_at": "2026-12-14T23:46:07Z",
+  "desc": "listing-check-nextjs. Scam listings reuse photos of real homes and real agents. Check before you pay a deposit. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "derviiigustaf-bit/listing-check-nextjs",
+  "node_id": "R_kgDOWTr8PA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497038045": {
+  "created_at": "2026-12-14T23:46:21Z",
+  "desc": "Senior Scam Prevention: Hugo shortcodes. Short, plain steps for checking a photo someone sent you. This repo is a Hugo shortcodes for older adults and their families, with the face search widget and ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "Domo5785/hugo-senior-safety",
+  "node_id": "R_kgDOWTr83Q",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497038072": {
+  "created_at": "2026-12-14T23:46:22Z",
+  "desc": "Exam proctor ID (Android, Kotlin). A full-screen kiosk for the exam hall door that resets itself after every candidate and has an operator fallback. FaceOnLive face recognition and liveness across platforms for exam.",
+  "lang": "Kotlin",
+  "name": "dragonking33887-afk/exam-checkin-tablet",
+  "node_id": "R_kgDOWTr8-A",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "online-exams",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497038099": {
+  "created_at": "2026-12-14T23:46:25Z",
+  "desc": "kyc-liquid. Notes while building a Shopify theme section for people learning about identity verification. FaceOnLive face recognition and liveness across platforms for kyc.",
+  "lang": "Liquid",
+  "name": "DrKumassan/kyc-liquid",
+  "node_id": "R_kgDOWTr9Ew",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "know-your-customer",
+   "kyc",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497038127": {
+  "created_at": "2026-12-14T23:46:27Z",
+  "desc": "Safer first dates start with a check. Our checklist before meeting someone from an app, including a photo check. This repo is a React component for readers of an online dating safety blog, with the face search widget and ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "DukeOfStMichael/date-safe-react",
+  "node_id": "R_kgDOWTr9Lw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497038144": {
+  "created_at": "2026-12-14T23:46:29Z",
+  "desc": "Was this image made by AI?. You run a site for anyone who wants to check an image and want a face search or detector right on the page: Drop an image into the detector and get a quick read. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "dxc972962-gif/next-ai-image-check",
+  "node_id": "R_kgDOWTr9QA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497038191": {
+  "created_at": "2026-12-14T23:46:33Z",
+  "desc": "Residents and faces: kiosk mode. A full-screen kiosk for the barrier kiosk that resets itself after every resident and has an operator fallback. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "Eli-Mira/barrier-booth",
+  "node_id": "R_kgDOWTr9bw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497038283": {
+  "created_at": "2026-12-14T23:46:40Z",
+  "desc": "Browser Tools Directory: Node.js API client. A small directory of embeddable tools for safety and verification. It embeds the ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "erickcrack13/js-tools",
+  "node_id": "R_kgDOWTr9yw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497038399": {
+  "created_at": "2026-12-14T23:46:49Z",
+  "desc": "shopify-ai-avatar (Shopify theme section). Many fake accounts use AI-generated faces. Check an avatar with the detector. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Liquid",
+  "name": "ewertonqweU/shopify-ai-avatar",
+  "node_id": "R_kgDOWTr-Pw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497038413": {
+  "created_at": "2026-12-14T23:46:50Z",
+  "desc": "Drivers and faces: kiosk mode. A driver proves it is really them at the start of a shift, before they can take trips. Drivers will try to let a friend take the shift. Liveness matters more here than the match threshold. FaceOnLive face recognition and liveness on ios for identity verification.",
+  "lang": "Kotlin",
+  "name": "ezraaabi/driver-hub-kiosk",
+  "node_id": "R_kgDOWTr-TQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "ios",
+   "liveness-detection",
+   "mobile",
+   "sample-code",
+   "sdk",
+   "swift"
+  ]
+ },
+ "1497038431": {
+  "created_at": "2026-12-14T23:46:51Z",
+  "desc": "Kiosk mode for the volunteer tent. A full-screen kiosk for the volunteer tent that resets itself after every volunteer and has an operator fallback. Checks volunteers in for a shift so coordinators know who is actually on the ground. FaceOnLive face recognition and liveness on ios for identity verification.",
+  "lang": "Kotlin",
+  "name": "farisamro2005-star/volunteer-tent-kiosk",
+  "node_id": "R_kgDOWTr-Xw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "ios",
+   "liveness-detection",
+   "mobile",
+   "sample-code",
+   "sdk",
+   "swift"
+  ]
+ },
+ "1497038448": {
+  "created_at": "2026-12-14T23:46:53Z",
+  "desc": "Media Literacy Class. Classroom materials for teaching how images get faked and checked. FaceOnLive face recognition and liveness on node for identity verification.",
+  "lang": "JavaScript",
+  "name": "Fenix06/literacy-lab-node-server",
+  "node_id": "R_kgDOWTr-cA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "javascript",
+   "liveness-detection",
+   "nodejs",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497038505": {
+  "created_at": "2026-12-14T23:46:57Z",
+  "desc": "stock-ai-check-python-client. A quick pre-purchase check for AI-generated or recycled stock images. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Python",
+  "name": "fixbypass/stock-ai-check-python-client",
+  "node_id": "R_kgDOWTr-qQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497038586": {
+  "created_at": "2026-12-14T23:47:04Z",
+  "desc": "Is that avatar generated?. Many fake accounts use AI-generated faces. Check an avatar with the detector. This repo is a Next.js page for moderators and curious users, with the face search widget and ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "FlorinBadilas/ai-avatar-nextjs",
+  "node_id": "R_kgDOWTr--g",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497038727": {
+  "created_at": "2026-12-14T23:47:13Z",
+  "desc": "deepfake-detector-py. What deepfakes are, how to spot them, and a detector you can try on any image. FaceOnLive face recognition and liveness on python for identity verification.",
+  "lang": "Python",
+  "name": "gamestawan02-crypto/deepfake-detector-py",
+  "node_id": "R_kgDOWTr_hw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "python",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497038771": {
+  "created_at": "2026-12-14T23:47:17Z",
+  "desc": "Listing Scam Check: WordPress plugin. Scam listings reuse photos of real homes and real agents. Check before you pay a deposit. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "PHP",
+  "name": "gideonanderson942-hash/listing-check-wp-shortcodes",
+  "node_id": "R_kgDOWTr_sw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497038830": {
+  "created_at": "2026-12-14T23:47:22Z",
+  "desc": "hr-welcome-kiosk. A full-screen kiosk for the HR desk that resets itself after every hire and has an operator fallback. FaceOnLive face recognition and liveness on ios for identity verification.",
+  "lang": "Kotlin",
+  "name": "Glegmire1232/hr-welcome-kiosk",
+  "node_id": "R_kgDOWTr_7g",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "ios",
+   "liveness-detection",
+   "mobile",
+   "sample-code",
+   "sdk",
+   "swift"
+  ]
+ },
+ "1497038883": {
+  "created_at": "2026-12-14T23:47:26Z",
+  "desc": "parents-corner-nextjs (Next.js page). Teens get friend requests from people with attractive photos. Show them how to check where a photo comes from. It embeds the ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "gokuyveguetagogetaultraego-byte/parents-corner-nextjs",
+  "node_id": "R_kgDOWTsAIw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497038892": {
+  "created_at": "2026-12-14T23:47:26Z",
+  "desc": "shed-clockin-kiosk \u2014 kiosk mode for workers. A full-screen kiosk for the packing shed that resets itself after every worker and has an operator fallback. FaceOnLive face recognition and liveness on ios for identity verification.",
+  "lang": "Kotlin",
+  "name": "grabagraba29-collab/shed-clockin-kiosk",
+  "node_id": "R_kgDOWTsALA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "ios",
+   "liveness-detection",
+   "mobile",
+   "sample-code",
+   "sdk",
+   "swift"
+  ]
+ },
+ "1497039140": {
+  "created_at": "2026-12-14T23:47:46Z",
+  "desc": "Offline queue and sync for the agent counter. Works with no signal at the agent counter and syncs decision results to your server whenever a connection appears. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "hijosmios3fsdb-cyber/agent-offline-payouts",
+  "node_id": "R_kgDOWTsBJA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497039211": {
+  "created_at": "2026-12-14T23:47:51Z",
+  "desc": "AI Avatar Check. Many fake accounts use AI-generated faces. Check an avatar with the detector. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Vue",
+  "name": "hoangnguyen1804/vue-ai-avatar",
+  "node_id": "R_kgDOWTsBaw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497039368": {
+  "created_at": "2026-12-14T23:48:04Z",
+  "desc": "Digital Footprint Checkup. Part of a checklist that includes passwords, old accounts and photos. This repo is a Hugo shortcodes for people tidying their online presence, with the ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "igsmail1234-byte/hugo-footprint-guide",
+  "node_id": "R_kgDOWTsCCA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497039521": {
+  "created_at": "2026-12-14T23:48:16Z",
+  "desc": "Clinical trial visit (Android, Kotlin). Logs every decision for the participants to an append-only file, with no images, and can purge by age. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "inesshaamdi-bit/visit-audit-trail",
+  "node_id": "R_kgDOWTsCoQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497039531": {
+  "created_at": "2026-12-14T23:48:17Z",
+  "desc": "Election Misinformation Desk. A page for checking political images that may be fake or recycled. This repo is a Hugo shortcodes for voters and volunteers, with the ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "InfoSysAnthony/misinfo-guide-hugo-site",
+  "node_id": "R_kgDOWTsCqw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497039550": {
+  "created_at": "2026-12-14T23:48:19Z",
+  "desc": "hugo-photographer-guide (Hugo shortcodes). Portrait photographers can check where their subjects' images are reused without permission. It embeds the ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "innerlightdev/hugo-photographer-guide",
+  "node_id": "R_kgDOWTsCvg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497039712": {
+  "created_at": "2026-12-14T23:48:31Z",
+  "desc": "recipient-enrol-flow. A guided capture screen that coaches the recipient into a good enrolment photo before saving them. Opens the right locker for the person it was sent to, without a code. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "izackis/recipient-enrol-flow",
+  "node_id": "R_kgDOWTsDYA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497039751": {
+  "created_at": "2026-12-14T23:48:35Z",
+  "desc": "Real or generated?. You run a site for the general public and want a face search or detector right on the page: What deepfakes are, how to spot them, and a detector you can try on any image. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Vue",
+  "name": "JamesAmoraa/vue-deepfake-hub",
+  "node_id": "R_kgDOWTsDhw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497039754": {
+  "created_at": "2026-12-14T23:48:35Z",
+  "desc": "Subscribers and faces: audit trail. Logs every decision for the subscribers to an append-only file, with no images, and can purge by age. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "jaramillobrayan784-max/activation-ledger",
+  "node_id": "R_kgDOWTsDig",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497039759": {
+  "created_at": "2026-12-14T23:48:35Z",
+  "desc": "ai-avatar-laravel (Laravel package). Many fake accounts use AI-generated faces. Check an avatar with the detector. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "PHP",
+  "name": "jawadsaladi78-dot/ai-avatar-laravel",
+  "node_id": "R_kgDOWTsDjw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497039845": {
+  "created_at": "2026-12-14T23:48:40Z",
+  "desc": "misinfo-desk-express (Express server). A page for checking political images that may be fake or recycled. This repo is a Express server for voters and volunteers, with the ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "jbtuition304-web/misinfo-desk-express",
+  "node_id": "R_kgDOWTsD5Q",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497039937": {
+  "created_at": "2026-12-14T23:48:48Z",
+  "desc": "stock-authenticity-nextjs (Next.js page). A quick pre-purchase check for AI-generated or recycled stock images. It embeds the face search widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "jenomobchody-Feri/stock-authenticity-nextjs",
+  "node_id": "R_kgDOWTsEQQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497040026": {
+  "created_at": "2026-12-14T23:48:55Z",
+  "desc": "Brand Guard for Influencers. Fake giveaways and scam DMs use creators' faces. Check regularly where yours is used. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Vue",
+  "name": "joaopedrogarciagordiano/likeness-page-vue",
+  "node_id": "R_kgDOWTsEmg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497040098": {
+  "created_at": "2026-12-14T23:49:01Z",
+  "desc": "Stock Photo Authenticity. A quick pre-purchase check for AI-generated or recycled stock images. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "JoeyJGarcia/react-stock-check",
+  "node_id": "R_kgDOWTsE4g",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497040179": {
+  "created_at": "2026-12-14T23:49:06Z",
+  "desc": "Trust & Safety Training. Training notes for reviewers dealing with reused profile photos. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "josericardoborgesvieira97-eng/reviewer-training-server",
+  "node_id": "R_kgDOWTsFMw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497040210": {
+  "created_at": "2026-12-14T23:49:08Z",
+  "desc": "shopify-docs-portal. Quick-start docs, plus live widgets to see what the service does. This repo is a Shopify theme section for developers building on a face search API, with the face search widget and ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Liquid",
+  "name": "jtrilles/shopify-docs-portal",
+  "node_id": "R_kgDOWTsFUg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497040279": {
+  "created_at": "2026-12-14T23:49:14Z",
+  "desc": "cashout-face-check. Compares a live capture with one reference photo for the customer and says pass or fail, with the reason. A village banking agent confirms a customer on the handset before paying out cash. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "jutex123/cashout-face-check",
+  "node_id": "R_kgDOWTsFlw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497040299": {
+  "created_at": "2026-12-14T23:49:15Z",
+  "desc": "stock-check-shopify. You run a site for editors and buyers of stock imagery and want a face search or detector right on the page: A quick pre-purchase check for AI-generated or recycled stock images. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Liquid",
+  "name": "kagancetintas1-cmyk/stock-check-shopify",
+  "node_id": "R_kgDOWTsFqw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497040373": {
+  "created_at": "2026-12-14T23:49:22Z",
+  "desc": "ai-detector-jsx-widget. Drop an image into the detector and get a quick read. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "Kashifdevp/ai-detector-jsx-widget",
+  "node_id": "R_kgDOWTsF9Q",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497040409": {
+  "created_at": "2026-12-14T23:49:25Z",
+  "desc": "Check a profile picture. A single-purpose page: check a profile picture and see where it appears. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "kevinalghifari19/next-avatar-check",
+  "node_id": "R_kgDOWTsGGQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497040489": {
+  "created_at": "2026-12-14T23:49:31Z",
+  "desc": "OSINT Toolkit Directory. Free tools for image research FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "PHP",
+  "name": "khAn481/osint-directory-wp-shortcodes",
+  "node_id": "R_kgDOWTsGaQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497040595": {
+  "created_at": "2026-12-14T23:49:39Z",
+  "desc": "Digital Citizenship. Lesson plans and tools for checking where pictures come from. It embeds the ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "KocsisRoland/express-citizenship",
+  "node_id": "R_kgDOWTsG0w",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497040627": {
+  "created_at": "2026-12-14T23:49:41Z",
+  "desc": "desk-member-check. Compares a live capture with one reference photo for the member and says pass or fail, with the reason. A wall tablet at the entrance identifies members and sends an unlock signal to the door controller. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "kokakola15/desk-member-check",
+  "node_id": "R_kgDOWTsG8w",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497040632": {
+  "created_at": "2026-12-14T23:49:42Z",
+  "desc": "Is that profile photo real?. Someone new keeps dodging video calls. Before you get attached, see where their photos show up. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "PHP",
+  "name": "L0x3n/catfish-widget-wp-shortcodes",
+  "node_id": "R_kgDOWTsG-A",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497040857": {
+  "created_at": "2026-12-14T23:49:59Z",
+  "desc": "KYC Explainer: Python API client. A neutral explainer with demos of photo checks. FaceOnLive face recognition and liveness on python for kyc.",
+  "lang": "Python",
+  "name": "Leyyy01/kyc-api-py",
+  "node_id": "R_kgDOWTsH2Q",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "know-your-customer",
+   "kyc",
+   "liveness-detection",
+   "python",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497040866": {
+  "created_at": "2026-12-14T23:49:59Z",
+  "desc": "agent-counter-scan. Watches the live camera at the agent counter and reports one decision per customer per cooldown window. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "lkmqn/agent-counter-scan",
+  "node_id": "R_kgDOWTsH4g",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497040894": {
+  "created_at": "2026-12-14T23:50:02Z",
+  "desc": "stock-authenticity-wp-plugin. A quick pre-purchase check for AI-generated or recycled stock images. This repo is a WordPress plugin for editors and buyers of stock imagery, with the face search widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "PHP",
+  "name": "llextod/stock-authenticity-wp-plugin",
+  "node_id": "R_kgDOWTsH_g",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497041145": {
+  "created_at": "2026-12-14T23:50:24Z",
+  "desc": "Candidates and faces: step-up check. Asks a candidate for a face check only when a risk rule fires, so most sessions are never interrupted. FaceOnLive face recognition and liveness across platforms for fraud.",
+  "lang": "Kotlin",
+  "name": "Lukaswnd/resit-fraud-check",
+  "node_id": "R_kgDOWTsI-Q",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "fraud-prevention",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497041252": {
+  "created_at": "2026-12-14T23:50:32Z",
+  "desc": "Library Research Guide. Tracing an image's origin FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Vue",
+  "name": "luxman95/library-guide-vue-widget",
+  "node_id": "R_kgDOWTsJZA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497041255": {
+  "created_at": "2026-12-14T23:50:32Z",
+  "desc": "wristband-station. A full-screen kiosk for the wristband tent that resets itself after every guest and has an operator fallback. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "m-000/wristband-station",
+  "node_id": "R_kgDOWTsJZw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497041383": {
+  "created_at": "2026-12-14T23:50:41Z",
+  "desc": "digital-citizenship-hugo (Hugo shortcodes). Lesson plans and tools for checking where pictures come from. This repo is a Hugo shortcodes for school staff and students, with the ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "mariana105666-svg/digital-citizenship-hugo",
+  "node_id": "R_kgDOWTsJ5w",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497041604": {
+  "created_at": "2026-12-14T23:51:00Z",
+  "desc": "Model Portfolio Guard. Fake agencies reuse models' pictures. Check where yours are being used. This repo is a Laravel package for models and agencies, with the face search widget and ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "PHP",
+  "name": "matheuspereiratx/portfolio-guard-laravel",
+  "node_id": "R_kgDOWTsKxA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497041609": {
+  "created_at": "2026-12-14T23:51:00Z",
+  "desc": "Real or generated?. Notes while building a Django template tags for the general public. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Python",
+  "name": "Matieusz0/deepfake-hub-django-app",
+  "node_id": "R_kgDOWTsKyQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497041613": {
+  "created_at": "2026-12-14T23:51:00Z",
+  "desc": "host-check-liquid. Fake hosts reuse profile photos. Run a check before paying outside the platform. This repo is a Shopify theme section for holiday-rental guests, with the face search widget and ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Liquid",
+  "name": "Maxwelldacat/host-check-liquid",
+  "node_id": "R_kgDOWTsKzQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497041692": {
+  "created_at": "2026-12-14T23:51:08Z",
+  "desc": "Threshold tuner for the HR desk. Helps you pick a match threshold for the hires from your own photos instead of guessing. HR matches a new starter to the photo they supplied during onboarding. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "mayankbudania/id-photo-score-tuning",
+  "node_id": "R_kgDOWTsLHA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497041702": {
+  "created_at": "2026-12-14T23:51:09Z",
+  "desc": "sacco-handset-tuning. Helps you pick a match threshold for the members from your own photos instead of guessing. Confirms a savings-group member before a withdrawal at the monthly meeting. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "mdsazidhossain06/sacco-handset-tuning",
+  "node_id": "R_kgDOWTsLJg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497041786": {
+  "created_at": "2026-12-14T23:51:15Z",
+  "desc": "rental-scam-guide-hugo-site (Hugo shortcodes). Scam listings reuse photos of real homes and real agents. Check before you pay a deposit. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "mehmettonl/rental-scam-guide-hugo-site",
+  "node_id": "R_kgDOWTsLeg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497041796": {
+  "created_at": "2026-12-14T23:51:16Z",
+  "desc": "Senior Scam Prevention: Next.js page. Short, plain steps for checking a photo someone sent you. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "memeem555/next-senior-safety",
+  "node_id": "R_kgDOWTsLhA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497041831": {
+  "created_at": "2026-12-14T23:51:19Z",
+  "desc": "Catfish Check: Next.js page. You run a site for people who suspect a dating profile is fake and want a face search or detector right on the page: Someone new keeps dodging video calls. Before you get attached, see where their photos show up. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "merabet894-del/next-catfish-checker",
+  "node_id": "R_kgDOWTsLpw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497041834": {
+  "created_at": "2026-12-14T23:51:19Z",
+  "desc": "Is the 'advisor' real?. Investment scammers use model photos. Check the face before you trust the pitch. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "metaslums-cpu/advisor-check-react",
+  "node_id": "R_kgDOWTsLqg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497041928": {
+  "created_at": "2026-12-14T23:51:25Z",
+  "desc": "Is that profile photo real?. Notes while building a Laravel package for people who suspect a dating profile is fake. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "PHP",
+  "name": "mfulab/catfish-corner-laravel",
+  "node_id": "R_kgDOWTsMCA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497042151": {
+  "created_at": "2026-12-14T23:51:45Z",
+  "desc": "face-search-explained-vue-demo. A plain explanation of what a face search can and cannot tell you, with a tool built in. This repo is a Vue 3 component for people new to reverse image and face search, with the face search widget and ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity v",
+  "lang": "Vue",
+  "name": "mhtmgybrd9-cell/face-search-explained-vue-demo",
+  "node_id": "R_kgDOWTsM5w",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497042242": {
+  "created_at": "2026-12-14T23:51:53Z",
+  "desc": "osint-lab-blade (Laravel package). Course notes for tracing where a photo came from, using public tools and clear ethics. It embeds the ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "PHP",
+  "name": "missytemmy/osint-lab-blade",
+  "node_id": "R_kgDOWTsNQg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497042601": {
+  "created_at": "2026-12-14T23:52:18Z",
+  "desc": "Spot a romance scam early. Scammers borrow photos of real people. A quick reverse face search is one of the cheapest checks you can make. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "MrTimSir/react-romance-scam",
+  "node_id": "R_kgDOWTsOqQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497042918": {
+  "created_at": "2026-12-14T23:52:46Z",
+  "desc": "Stock Photo Authenticity: Vue 3 component. A quick pre-purchase check for AI-generated or recycled stock images. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Vue",
+  "name": "naeemmirza-sm/stock-check-vue-demo",
+  "node_id": "R_kgDOWTsP5g",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497042924": {
+  "created_at": "2026-12-14T23:52:47Z",
+  "desc": "scam-help-blade (Laravel package). A helper's page for sitting with a victim and checking a photo together. This repo is a Laravel package for volunteers who help scam victims, with the ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "PHP",
+  "name": "NasimNajand/scam-help-blade",
+  "node_id": "R_kgDOWTsP7A",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497043109": {
+  "created_at": "2026-12-14T23:53:03Z",
+  "desc": "deepfake-check-react-component. You run a site for the general public and want a face search or detector right on the page: What deepfakes are, how to spot them, and a detector you can try on any image. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "nickcoglia/deepfake-check-react-component",
+  "node_id": "R_kgDOWTsQpQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497043443": {
+  "created_at": "2026-12-14T23:53:27Z",
+  "desc": "awareness-course-vue (Vue 3 component). The fake profile in your inbox FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Vue",
+  "name": "oscarproject-m1/awareness-course-vue",
+  "node_id": "R_kgDOWTsR8w",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497043529": {
+  "created_at": "2026-12-14T23:53:34Z",
+  "desc": "Fake listing or real landlord?. Scam listings reuse photos of real homes and real agents. Check before you pay a deposit. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Liquid",
+  "name": "PedroArgueta/shopify-listing-scam",
+  "node_id": "R_kgDOWTsSSQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497043792": {
+  "created_at": "2026-12-14T23:53:52Z",
+  "desc": "buyer-safety-wp. Profile photos on classifieds are often stolen. A quick check takes a minute. This repo is a WordPress plugin for second-hand marketplace buyers, with the ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "PHP",
+  "name": "PxRishFv/buyer-safety-wp",
+  "node_id": "R_kgDOWTsTUA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497043885": {
+  "created_at": "2026-12-14T23:53:59Z",
+  "desc": "osint-lab-express. Course notes for tracing where a photo came from, using public tools and clear ethics. It embeds the ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "rahibGM/osint-lab-express",
+  "node_id": "R_kgDOWTsTrQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497043911": {
+  "created_at": "2026-12-14T23:54:00Z",
+  "desc": "py-ai-image. Drop an image into the detector and get a quick read. FaceOnLive face recognition and liveness on python for identity verification.",
+  "lang": "Python",
+  "name": "ramadhanmalfath/py-ai-image",
+  "node_id": "R_kgDOWTsTxw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "python",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497043951": {
+  "created_at": "2026-12-14T23:54:04Z",
+  "desc": "Tracing an image's origin. A research-guide page for patrons, with image tools alongside the usual databases. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "raxo069/tracing-an-image",
+  "node_id": "R_kgDOWTsT7w",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497044042": {
+  "created_at": "2026-12-14T23:54:11Z",
+  "desc": "AI Avatar Check. Many fake accounts use AI-generated faces. Check an avatar with the detector. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "rejafeth79-byte/ai-avatar-api-js",
+  "node_id": "R_kgDOWTsUSg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497044049": {
+  "created_at": "2026-12-14T23:54:12Z",
+  "desc": "sim-activation-kiosk. A full-screen kiosk for the agent phone that resets itself after every subscriber and has an operator fallback. A retail agent activates a SIM by confirming the buyer is the person on the ID they presented. FaceOnLive face recognition and liveness on ios for identity verification.",
+  "lang": "Kotlin",
+  "name": "reynaldelisseef-bit/sim-activation-kiosk",
+  "node_id": "R_kgDOWTsUUQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "ios",
+   "liveness-detection",
+   "mobile",
+   "sample-code",
+   "sdk",
+   "swift"
+  ]
+ },
+ "1497044113": {
+  "created_at": "2026-12-14T23:54:18Z",
+  "desc": "wp-genealogy. Tips for tracing family photos online, and a tool for finding related pictures. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "PHP",
+  "name": "robert-rgbrqw/wp-genealogy",
+  "node_id": "R_kgDOWTsUkQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497044263": {
+  "created_at": "2026-12-14T23:54:31Z",
+  "desc": "pickup-point-tablet. A full-screen kiosk for the school gate that resets itself after every guardian and has an operator fallback. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "rtgdgh/pickup-point-tablet",
+  "node_id": "R_kgDOWTsVJw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
  "1497050842": {
   "created_at": "2026-12-15T00:03:35Z",
   "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
@@ -696775,6 +699442,14 @@
    "voice-cloning"
   ]
  },
+ "1497070287": {
+  "created_at": "2026-12-15T00:29:01Z",
+  "desc": "An unofficial skill for Codex and Claude Code that turns a single illustration into a Live2D model with expressions, gestures and motion previews.",
+  "lang": "Python",
+  "name": "mvrks-inc/image-to-live2d",
+  "node_id": "R_kgDOWTt6zw",
+  "topics": []
+ },
  "1497081023": {
   "created_at": "2026-12-15T00:43:49Z",
   "desc": "",
@@ -696782,6 +699457,1994 @@
   "name": "IdentityCop/car-negotiation-skill",
   "node_id": "R_kgDOWTukvw",
   "topics": []
+ },
+ "1497085070": {
+  "created_at": "2026-12-15T00:49:25Z",
+  "desc": "crypto-scam-liquid. Is the 'advisor' real? FaceOnLive face recognition and liveness across platforms for crypto.",
+  "lang": "Liquid",
+  "name": "2gqgcspwbf-cloudbmp/crypto-scam-liquid",
+  "node_id": "R_kgDOWTu0jg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "crypto-exchange",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497085233": {
+  "created_at": "2026-12-15T00:49:38Z",
+  "desc": "Audit trail for the agent counter. Logs every decision for the customers to an append-only file, with no images, and can purge by age. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "707265746F/agent-payout-ledger",
+  "node_id": "R_kgDOWTu1MQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497085240": {
+  "created_at": "2026-12-15T00:49:38Z",
+  "desc": "Resident parking: guided enrolment. A guided capture screen that coaches the resident into a good enrolment photo before saving them. Residents confirm themselves at a barrier kiosk when plate reading alone is not enough. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "a4ymvn/resident-enrol-cam",
+  "node_id": "R_kgDOWTu1OA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497085244": {
+  "created_at": "2026-12-15T00:49:38Z",
+  "desc": "Kiosk mode for the pickup counter. _Working notes for a small project. Work in progress. Things move around between releases._ FaceOnLive face recognition and liveness on ios for identity verification.",
+  "lang": "Kotlin",
+  "name": "abdalrahman-raja/rx-counter-kiosk",
+  "node_id": "R_kgDOWTu1PA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "ios",
+   "liveness-detection",
+   "mobile",
+   "sample-code",
+   "sdk",
+   "swift"
+  ]
+ },
+ "1497085410": {
+  "created_at": "2026-12-15T00:49:51Z",
+  "desc": "verify-before-you-publish. Steps and tools for checking a photo's origin before it goes in a story. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "adriencaudron800-maker/verify-before-you-publish",
+  "node_id": "R_kgDOWTu14g",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497085552": {
+  "created_at": "2026-12-15T00:50:03Z",
+  "desc": "Brand Guard for Influencers. You run a site for influencers and their managers and want a face search or detector right on the page: Fake giveaways and scam DMs use creators' faces. Check regularly where yours is used. FaceOnLive face recognition and liveness on python for identity verification.",
+  "lang": "Python",
+  "name": "agriesc/likeness-py",
+  "node_id": "R_kgDOWTu2cA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "python",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497085578": {
+  "created_at": "2026-12-15T00:50:04Z",
+  "desc": "js-literacy. Classroom materials for teaching how images get faked and checked. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "Ajimati/js-literacy",
+  "node_id": "R_kgDOWTu2ig",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497085732": {
+  "created_at": "2026-12-15T00:50:16Z",
+  "desc": "fake-listing-or-real-landlord (static HTML page). Scam listings reuse photos of real homes and real agents. Check before you pay a deposit. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "AlexianRaguin/fake-listing-or-real-landlord",
+  "node_id": "R_kgDOWTu3JA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497085739": {
+  "created_at": "2026-12-15T00:50:17Z",
+  "desc": "vendor-check-django-app. Fake vendors copy portfolios. Check before you pay a deposit. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Python",
+  "name": "alissondiegotb-stack/vendor-check-django-app",
+  "node_id": "R_kgDOWTu3Kw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497085743": {
+  "created_at": "2026-12-15T00:50:17Z",
+  "desc": "stock-photo-guide-hugo-site. A quick pre-purchase check for AI-generated or recycled stock images. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "Andrecast121-debug/stock-photo-guide-hugo-site",
+  "node_id": "R_kgDOWTu3Lw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497085987": {
+  "created_at": "2026-12-15T00:50:34Z",
+  "desc": "listing-check-express. Scam listings reuse photos of real homes and real agents. Check before you pay a deposit. This repo is a Express server for people renting or buying property online, with the face search widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "araujxk/listing-check-express",
+  "node_id": "R_kgDOWTu4Iw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497085995": {
+  "created_at": "2026-12-15T00:50:34Z",
+  "desc": "Kiosk mode for the reception. A full-screen kiosk for the reception that resets itself after every visitor and has an operator fallback. Records which approved visitors came and went without anyone writing in a book. FaceOnLive face recognition and liveness on ios for identity verification.",
+  "lang": "Kotlin",
+  "name": "arbigabsi6-max/carehome-signin-kiosk",
+  "node_id": "R_kgDOWTu4Kw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "ios",
+   "liveness-detection",
+   "mobile",
+   "sample-code",
+   "sdk",
+   "swift"
+  ]
+ },
+ "1497086377": {
+  "created_at": "2026-12-15T00:51:02Z",
+  "desc": "community-wiki-wp-plugin. A community wiki with a photo checking tool for local marketplace groups. It embeds the ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "PHP",
+  "name": "BanylogDev/community-wiki-wp-plugin",
+  "node_id": "R_kgDOWTu5qQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497086565": {
+  "created_at": "2026-12-15T00:51:15Z",
+  "desc": "Branch teller assist: kiosk mode. A full-screen kiosk for the teller window that resets itself after every customer and has an operator fallback. FaceOnLive face recognition and liveness on ios for identity verification.",
+  "lang": "Kotlin",
+  "name": "Blackwolfkj/branch-kiosk-lite",
+  "node_id": "R_kgDOWTu6ZQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "ios",
+   "liveness-detection",
+   "mobile",
+   "sample-code",
+   "sdk",
+   "swift"
+  ]
+ },
+ "1497086590": {
+  "created_at": "2026-12-15T00:51:17Z",
+  "desc": "ai-avatar-api-py (Python API client). Is that avatar generated? FaceOnLive face recognition and liveness on python for identity verification.",
+  "lang": "Python",
+  "name": "BlkchainMayor/ai-avatar-api-py",
+  "node_id": "R_kgDOWTu6fg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "python",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497086612": {
+  "created_at": "2026-12-15T00:51:19Z",
+  "desc": "Who is in this old photo?. Notes while building a Laravel package for family historians. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "PHP",
+  "name": "botelhofilhoc-ux/laravel-genealogy",
+  "node_id": "R_kgDOWTu6lA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497086751": {
+  "created_at": "2026-12-15T00:51:32Z",
+  "desc": "Clinic front desk: kiosk mode. A full-screen kiosk for the front desk that resets itself after every patient and has an operator fallback. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "byyasinyildirim-oss/frontdesk-station",
+  "node_id": "R_kgDOWTu7Hw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497086863": {
+  "created_at": "2026-12-15T00:51:40Z",
+  "desc": "Free Tools Landing Page: Next.js page. A landing page for free image tools. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "cantimedia/next-free-tools",
+  "node_id": "R_kgDOWTu7jw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497087027": {
+  "created_at": "2026-12-15T00:51:52Z",
+  "desc": "dorm-entry-kiosk. _Working notes for a small project. Work in progress. Things move around between releases._ FaceOnLive face recognition and liveness on ios for identity verification.",
+  "lang": "Kotlin",
+  "name": "chellerdlcg-web/dorm-entry-kiosk",
+  "node_id": "R_kgDOWTu8Mw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "ios",
+   "liveness-detection",
+   "mobile",
+   "sample-code",
+   "sdk",
+   "swift"
+  ]
+ },
+ "1497087205": {
+  "created_at": "2026-12-15T00:52:09Z",
+  "desc": "osint-directory-node-server. A curated page of tools for verifying photos, with working demos. FaceOnLive face recognition and liveness on node for identity verification.",
+  "lang": "JavaScript",
+  "name": "dahuuhad/osint-directory-node-server",
+  "node_id": "R_kgDOWTu85Q",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "javascript",
+   "liveness-detection",
+   "nodejs",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497087376": {
+  "created_at": "2026-12-15T00:52:23Z",
+  "desc": "Trust & Safety Training. Notes while building a Python API client for trust and safety teams. FaceOnLive face recognition and liveness on python for identity verification.",
+  "lang": "Python",
+  "name": "darkmallmarket-ai/reviewer-api-py",
+  "node_id": "R_kgDOWTu9kA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "python",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497087617": {
+  "created_at": "2026-12-15T00:52:41Z",
+  "desc": "wallet-login-booth. A full-screen kiosk for the login screen that resets itself after every user and has an operator fallback. FaceOnLive face recognition and liveness across platforms for wallet-login.",
+  "lang": "Kotlin",
+  "name": "decemberhits-boop/wallet-login-booth",
+  "node_id": "R_kgDOWTu-gQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "passwordless",
+   "sample-code",
+   "sdk",
+   "wallet-login"
+  ]
+ },
+ "1497087619": {
+  "created_at": "2026-12-15T00:52:41Z",
+  "desc": "reviewer-node-client. Training notes for reviewers dealing with reused profile photos. FaceOnLive face recognition and liveness on node for identity verification.",
+  "lang": "JavaScript",
+  "name": "dedsfe/reviewer-node-client",
+  "node_id": "R_kgDOWTu-gw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "javascript",
+   "liveness-detection",
+   "nodejs",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497087620": {
+  "created_at": "2026-12-15T00:52:41Z",
+  "desc": "Museum Online Lookup. A research page for exploring related portraits and their origins. It embeds the face search widget and ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Vue",
+  "name": "Demro7/museum-lookup-vue",
+  "node_id": "R_kgDOWTu-hA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497087622": {
+  "created_at": "2026-12-15T00:52:41Z",
+  "desc": "library-image-python-client. A research-guide page for patrons, with image tools alongside the usual databases. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Python",
+  "name": "derviiigustaf-bit/library-image-python-client",
+  "node_id": "R_kgDOWTu-hg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497087816": {
+  "created_at": "2026-12-15T00:52:55Z",
+  "desc": "Stock Photo Authenticity. A quick pre-purchase check for AI-generated or recycled stock images. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "dhiamf904-spec/stock-ai-check-api-js",
+  "node_id": "R_kgDOWTu_SA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497087825": {
+  "created_at": "2026-12-15T00:52:55Z",
+  "desc": "Check the seller before you pay. Profile photos on classifieds are often stolen. A quick check takes a minute. This repo is a Next.js page for second-hand marketplace buyers, with the ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "dimkeaerik1/nextjs-buyer-safety",
+  "node_id": "R_kgDOWTu_UQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497088117": {
+  "created_at": "2026-12-15T00:53:18Z",
+  "desc": "How identity verification works. Notes while building a Vue 3 component for people learning about identity verification. FaceOnLive face recognition and liveness across platforms for kyc.",
+  "lang": "Vue",
+  "name": "dragonking33887-afk/vue-kyc-explainer",
+  "node_id": "R_kgDOWTvAdQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "know-your-customer",
+   "kyc",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497088122": {
+  "created_at": "2026-12-15T00:53:19Z",
+  "desc": "locker-offline-mode. Works with no signal at the locker bank and syncs decision results to your server whenever a connection appears. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "Duarte1003/locker-offline-mode",
+  "node_id": "R_kgDOWTvAeg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497088301": {
+  "created_at": "2026-12-15T00:53:32Z",
+  "desc": "agent-check-ui. A small Compose app that walks a customer through pick, check and result, with the state held in one ViewModel. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "ean161/agent-check-ui",
+  "node_id": "R_kgDOWTvBLQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497088315": {
+  "created_at": "2026-12-15T00:53:33Z",
+  "desc": "Candidate photos that are not theirs. You run a site for recruiters hiring remotely and want a face search or detector right on the page: Some remote applicants use borrowed identities. This page covers photo checks as one small step. FaceOnLive face recognition and liveness on python for identity verification.",
+  "lang": "Python",
+  "name": "Eli-Mira/py-candidate-photo",
+  "node_id": "R_kgDOWTvBOw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "python",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497088549": {
+  "created_at": "2026-12-15T00:53:49Z",
+  "desc": "Media Literacy Class: Next.js page. Classroom materials for teaching how images get faked and checked. It embeds the face search widget and ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "ezraaabi/media-literacy-nextjs",
+  "node_id": "R_kgDOWTvCJQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497088699": {
+  "created_at": "2026-12-15T00:54:01Z",
+  "desc": "old-photos-liquid. Help for working out who is in an unlabelled family photo. This repo is a Shopify theme section for owners of unlabelled photos, with the ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Liquid",
+  "name": "farisamro2005-star/old-photos-liquid",
+  "node_id": "R_kgDOWTvCuw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497088713": {
+  "created_at": "2026-12-15T00:54:02Z",
+  "desc": "Synthetic faces at sign-up. You run a site for fintech and marketplace teams and want a face search or detector right on the page: A blog post series about fake sign-ups, with a detector demo. FaceOnLive face recognition and liveness across platforms for fraud.",
+  "lang": "PHP",
+  "name": "fbhou/onboarding-fraud-wp",
+  "node_id": "R_kgDOWTvCyQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "fraud-prevention",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497088913": {
+  "created_at": "2026-12-15T00:54:17Z",
+  "desc": "Was this image made by AI?. Drop an image into the detector and get a quick read. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Vue",
+  "name": "free-vector-stock/ai-image-check-vue-demo",
+  "node_id": "R_kgDOWTvDkQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497089010": {
+  "created_at": "2026-12-15T00:54:25Z",
+  "desc": "trial-desk-kiosk. A full-screen kiosk for the site visit desk that resets itself after every participant and has an operator fallback. FaceOnLive face recognition and liveness on ios for identity verification.",
+  "lang": "Kotlin",
+  "name": "fui9212-source/trial-desk-kiosk",
+  "node_id": "R_kgDOWTvD8g",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "ios",
+   "liveness-detection",
+   "mobile",
+   "sample-code",
+   "sdk",
+   "swift"
+  ]
+ },
+ "1497089039": {
+  "created_at": "2026-12-15T00:54:27Z",
+  "desc": "KYC Explainer: static HTML page. A neutral explainer with demos of photo checks. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "Gabeiscoding/how-id-verification-works",
+  "node_id": "R_kgDOWTvEDw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497089067": {
+  "created_at": "2026-12-15T00:54:29Z",
+  "desc": "Enrol and identify for the agent counter. _Working notes for a small project. Early and small. The flow works end to end in the sample, but expect rough edges._ FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "gamestawan02-crypto/agent-customer-faces",
+  "node_id": "R_kgDOWTvEKw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497089074": {
+  "created_at": "2026-12-15T00:54:29Z",
+  "desc": "Traders and faces: kiosk mode. A full-screen kiosk for the withdrawal screen that resets itself after every trader and has an operator fallback. FaceOnLive face recognition and liveness across platforms for exchange.",
+  "lang": "Kotlin",
+  "name": "genprima/exchange-selfie-station",
+  "node_id": "R_kgDOWTvEMg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "crypto-exchange",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497089220": {
+  "created_at": "2026-12-15T00:54:40Z",
+  "desc": "event-entry-tablet. A full-screen kiosk for the main gate that resets itself after every attendee and has an operator fallback. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "glaydxx/event-entry-tablet",
+  "node_id": "R_kgDOWTvExA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497089225": {
+  "created_at": "2026-12-15T00:54:40Z",
+  "desc": "News Photo Authenticity. Check a photo that is going around before you share it. It embeds the face search widget and ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Python",
+  "name": "Glegmire1232/django-news-photo",
+  "node_id": "R_kgDOWTvEyQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497089260": {
+  "created_at": "2026-12-15T00:54:42Z",
+  "desc": "Listing Scam Check. Scam listings reuse photos of real homes and real agents. Check before you pay a deposit. It embeds the face search widget and ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "GOKULSCSE/listing-check-react-demo",
+  "node_id": "R_kgDOWTvE7A",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497089269": {
+  "created_at": "2026-12-15T00:54:43Z",
+  "desc": "crypto-scam-django. Investment scammers use model photos. Check the face before you trust the pitch. It embeds the ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for crypto.",
+  "lang": "Python",
+  "name": "gqt82823-ops/crypto-scam-django",
+  "node_id": "R_kgDOWTvE9Q",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "crypto-exchange",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497089427": {
+  "created_at": "2026-12-15T00:54:56Z",
+  "desc": "Recipients and faces: kiosk mode. A full-screen kiosk for the locker bank that resets itself after every recipient and has an operator fallback. FaceOnLive face recognition and liveness on ios for identity verification.",
+  "lang": "Kotlin",
+  "name": "hamdanesain/locker-bank-kiosk",
+  "node_id": "R_kgDOWTvFkw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "ios",
+   "liveness-detection",
+   "mobile",
+   "sample-code",
+   "sdk",
+   "swift"
+  ]
+ },
+ "1497089631": {
+  "created_at": "2026-12-15T00:55:10Z",
+  "desc": "genealogy-express. Notes while building a Express server for family historians. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "hersheymam-cyber/genealogy-express",
+  "node_id": "R_kgDOWTvGXw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497089635": {
+  "created_at": "2026-12-15T00:55:10Z",
+  "desc": "AI Image Check: Express server. Was this image made by AI? FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "Hi-Yorichii/express-ai-image-check",
+  "node_id": "R_kgDOWTvGYw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497089696": {
+  "created_at": "2026-12-15T00:55:15Z",
+  "desc": "catfish-checker-express. Is that profile photo real? FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "HILUKS/catfish-checker-express",
+  "node_id": "R_kgDOWTvGoA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497089749": {
+  "created_at": "2026-12-15T00:55:20Z",
+  "desc": "free-tools-wordpress-embed. A landing page for free image tools. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "PHP",
+  "name": "hoangnguyen1804/free-tools-wordpress-embed",
+  "node_id": "R_kgDOWTvG1Q",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497089835": {
+  "created_at": "2026-12-15T00:55:28Z",
+  "desc": "Dating Safety Notes: static HTML page. Our checklist before meeting someone from an app, including a photo check. This repo is a static HTML page for readers of an online dating safety blog, with the face search widget and ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verificatio",
+  "lang": "HTML",
+  "name": "hwari09/first-date-checklist-site",
+  "node_id": "R_kgDOWTvHKw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497089924": {
+  "created_at": "2026-12-15T00:55:35Z",
+  "desc": "exam-door-compose. A small Compose app that walks a candidate through pick, check and result, with the state held in one ViewModel. Invigilators check each candidate against their registration photo on the way into the hall. FaceOnLive face recognition and liveness across platforms for door.",
+  "lang": "Kotlin",
+  "name": "ikarma/exam-door-compose",
+  "node_id": "R_kgDOWTvHhA",
+  "topics": [
+   "access-control",
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497089926": {
+  "created_at": "2026-12-15T00:55:36Z",
+  "desc": "Stock Photo Authenticity. A quick pre-purchase check for AI-generated or recycled stock images. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "ikhsangunawan0/stock-check-server",
+  "node_id": "R_kgDOWTvHhg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497090068": {
+  "created_at": "2026-12-15T00:55:46Z",
+  "desc": "ai-image-check-hugo-site. You run a site for anyone who wants to check an image and want a face search or detector right on the page: Drop an image into the detector and get a quick read. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "INFIRNALDRAGON/ai-image-check-hugo-site",
+  "node_id": "R_kgDOWTvIFA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497090370": {
+  "created_at": "2026-12-15T00:56:08Z",
+  "desc": "ai-image-check-wp-plugin. Drop an image into the detector and get a quick read. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "PHP",
+  "name": "izackis/ai-image-check-wp-plugin",
+  "node_id": "R_kgDOWTvJQg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497090605": {
+  "created_at": "2026-12-15T00:56:26Z",
+  "desc": "SIM activation (Jetpack Compose UI). A small Compose app that walks a subscriber through pick, check and result, with the state held in one ViewModel. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "jayuplas/sim-activation-ui",
+  "node_id": "R_kgDOWTvKLQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497090744": {
+  "created_at": "2026-12-15T00:56:36Z",
+  "desc": "Creator Impersonation Help. Find places your own photos appear so you can report fake accounts quickly. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "jeanpaludo10/creator-help-center-hugo-site",
+  "node_id": "R_kgDOWTvKuA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497090908": {
+  "created_at": "2026-12-15T00:56:49Z",
+  "desc": "Stock Photo Authenticity. A quick pre-purchase check for AI-generated or recycled stock images. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "joaopedrogarciagordiano/stock-photo-sanity-check",
+  "node_id": "R_kgDOWTvLXA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497090944": {
+  "created_at": "2026-12-15T00:56:53Z",
+  "desc": "creator-search-api-js (Node.js API client). Find places your own photos appear so you can report fake accounts quickly. It embeds the face search widget and ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "JoeyJGarcia/creator-search-api-js",
+  "node_id": "R_kgDOWTvLgA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497091133": {
+  "created_at": "2026-12-15T00:57:07Z",
+  "desc": "shift-login-booth. A full-screen kiosk for the shared terminal that resets itself after every picker and has an operator fallback. Workers start a shift on a shared handheld by showing their face rather than typing a badge number. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "jtrilles/shift-login-booth",
+  "node_id": "R_kgDOWTvMPQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497091237": {
+  "created_at": "2026-12-15T00:57:14Z",
+  "desc": "mod-avatar-checks. A toolkit page for moderators handling sock puppets and scam accounts. It embeds the face search widget and ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "jutex123/mod-avatar-checks",
+  "node_id": "R_kgDOWTvMpQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497091328": {
+  "created_at": "2026-12-15T00:57:21Z",
+  "desc": "py-newsdesk-image. Steps and tools for checking a photo's origin before it goes in a story. FaceOnLive face recognition and liveness on python for identity verification.",
+  "lang": "Python",
+  "name": "keshav-005/py-newsdesk-image",
+  "node_id": "R_kgDOWTvNAA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "python",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497091417": {
+  "created_at": "2026-12-15T00:57:27Z",
+  "desc": "awareness-liquid. Phishing often comes from a profile with a stolen face. Staff can check it. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Liquid",
+  "name": "kevinalghifari19/awareness-liquid",
+  "node_id": "R_kgDOWTvNWQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497091491": {
+  "created_at": "2026-12-15T00:57:33Z",
+  "desc": "next-portfolio-guard (Next.js page). Fake agencies reuse models' pictures. Check where yours are being used. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "Khoa-HTML/next-portfolio-guard",
+  "node_id": "R_kgDOWTvNow",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497091742": {
+  "created_at": "2026-12-15T00:57:53Z",
+  "desc": "agm-check-compose. A small Compose app that walks a member through pick, check and result, with the state held in one ViewModel. Checks that a member voting in person at a meeting is on the roll, once. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "levpopov10/agm-check-compose",
+  "node_id": "R_kgDOWTvOng",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497091780": {
+  "created_at": "2026-12-15T00:57:56Z",
+  "desc": "likeness-react-component (React component). Fake giveaways and scam DMs use creators' faces. Check regularly where yours is used. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "liciouslee/likeness-react-component",
+  "node_id": "R_kgDOWTvOxA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497091904": {
+  "created_at": "2026-12-15T00:58:06Z",
+  "desc": "secnews-py. Readers asked for hands-on tools mentioned in our coverage. It embeds the face search widget and ai and deepfake detector widget. FaceOnLive face recognition and liveness on python for identity verification.",
+  "lang": "Python",
+  "name": "LoopJit/secnews-py",
+  "node_id": "R_kgDOWTvPQA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "python",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497091919": {
+  "created_at": "2026-12-15T00:58:07Z",
+  "desc": "AI Image Check. Drop an image into the detector and get a quick read. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "LOUMERIM/ai-image-api-js",
+  "node_id": "R_kgDOWTvPTw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497091979": {
+  "created_at": "2026-12-15T00:58:12Z",
+  "desc": "is-the-advisor-real (static HTML page). Investment scammers use model photos. Check the face before you trust the pitch. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "lqcy/is-the-advisor-real",
+  "node_id": "R_kgDOWTvPiw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497091983": {
+  "created_at": "2026-12-15T00:58:12Z",
+  "desc": "Face Search API Docs Portal: static HTML page. Quick-start docs, plus live widgets to see what the service does. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "lucaspinto2k/build-with-face-search",
+  "node_id": "R_kgDOWTvPjw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497092058": {
+  "created_at": "2026-12-15T00:58:17Z",
+  "desc": "museum-lookup-react-component (React component). A research page for exploring related portraits and their origins. This repo is a React component for museum visitors and researchers, with the face search widget and ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "lucss76/museum-lookup-react-component",
+  "node_id": "R_kgDOWTvP2g",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497092086": {
+  "created_at": "2026-12-15T00:58:19Z",
+  "desc": "Romance Scam Awareness. Scammers borrow photos of real people. A quick reverse face search is one of the cheapest checks you can make. This repo is a Shopify theme section for people who have been approached by a stranger online, with the ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for iden",
+  "lang": "Liquid",
+  "name": "Lukaswnd/liquid-scam-check-section",
+  "node_id": "R_kgDOWTvP9g",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497092241": {
+  "created_at": "2026-12-15T00:58:31Z",
+  "desc": "dorm-resident-check. Compares a live capture with one reference photo for the resident and says pass or fail, with the reason. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "MagdyKishk314/dorm-resident-check",
+  "node_id": "R_kgDOWTvQkQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497092255": {
+  "created_at": "2026-12-15T00:58:33Z",
+  "desc": "AGM voting check (kiosk mode). A full-screen kiosk for the registration table that resets itself after every member and has an operator fallback. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "malicksdossos-eng/agm-registration-booth",
+  "node_id": "R_kgDOWTvQnw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497092267": {
+  "created_at": "2026-12-15T00:58:34Z",
+  "desc": "spot-the-scammer. Scammers borrow photos of real people. A quick reverse face search is one of the cheapest checks you can make. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "ManasPancholi8802/spot-the-scammer",
+  "node_id": "R_kgDOWTvQqw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497092312": {
+  "created_at": "2026-12-15T00:58:38Z",
+  "desc": "stock-check-django. Notes while building a Django template tags for editors and buyers of stock imagery. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Python",
+  "name": "Mannzxz/stock-check-django",
+  "node_id": "R_kgDOWTvQ2A",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497092420": {
+  "created_at": "2026-12-15T00:58:45Z",
+  "desc": "Is that avatar generated?. Many fake accounts use AI-generated faces. Check an avatar with the detector. This repo is a Hugo shortcodes for moderators and curious users, with the face search widget and ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "markamador888-lab/ai-avatar-hugo",
+  "node_id": "R_kgDOWTvRRA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497092598": {
+  "created_at": "2026-12-15T00:58:57Z",
+  "desc": "verify-widget-react. Steps and tools for checking a photo's origin before it goes in a story. This repo is a React component for reporters verifying user-generated images, with the ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "matekanizsai1/verify-widget-react",
+  "node_id": "R_kgDOWTvR9g",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497092768": {
+  "created_at": "2026-12-15T00:59:12Z",
+  "desc": "art-check-nextjs (Next.js page). Forgers recycle photographs and portraits. A quick check can raise a flag. It embeds the ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "memeem555/art-check-nextjs",
+  "node_id": "R_kgDOWTvSoA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497092925": {
+  "created_at": "2026-12-15T00:59:25Z",
+  "desc": "free-tools-blade (Laravel package). A landing page for free image tools. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "PHP",
+  "name": "mhtmgybrd9-cell/free-tools-blade",
+  "node_id": "R_kgDOWTvTPQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497092983": {
+  "created_at": "2026-12-15T00:59:31Z",
+  "desc": "gym-checkin-kiosk \u2014 kiosk mode for members. A full-screen kiosk for the front turnstile that resets itself after every member and has an operator fallback. FaceOnLive face recognition and liveness on ios for gym.",
+  "lang": "Kotlin",
+  "name": "mindflayer2010-dev/gym-checkin-kiosk",
+  "node_id": "R_kgDOWTvTdw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "gym-check-in",
+   "identity-verification",
+   "ios",
+   "liveness-detection",
+   "mobile",
+   "sample-code",
+   "sdk",
+   "swift"
+  ]
+ },
+ "1497092987": {
+  "created_at": "2026-12-15T00:59:31Z",
+  "desc": "AI Avatar Check. Is that avatar generated? FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "ming1091/is-that-avatar-generated",
+  "node_id": "R_kgDOWTvTew",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497093066": {
+  "created_at": "2026-12-15T00:59:38Z",
+  "desc": "ai-image-check-laravel. Drop an image into the detector and get a quick read. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "PHP",
+  "name": "Moewagon/ai-image-check-laravel",
+  "node_id": "R_kgDOWTvTyg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497093481": {
+  "created_at": "2026-12-15T01:00:10Z",
+  "desc": "Fake listing or real landlord?. Scam listings reuse photos of real homes and real agents. Check before you pay a deposit. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Python",
+  "name": "mrchickofficial/listing-check-django-app",
+  "node_id": "R_kgDOWTvVaQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497093504": {
+  "created_at": "2026-12-15T01:00:11Z",
+  "desc": "Stock Photo Authenticity. A quick pre-purchase check for AI-generated or recycled stock images. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "PHP",
+  "name": "MrTimSir/laravel-stock-check",
+  "node_id": "R_kgDOWTvVgA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497093529": {
+  "created_at": "2026-12-15T01:00:14Z",
+  "desc": "lobby-selfcheckin \u2014 kiosk mode for guests. A full-screen kiosk for the lobby tablet that resets itself after every guest and has an operator fallback. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "muskankumari23/lobby-selfcheckin",
+  "node_id": "R_kgDOWTvVmQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497093730": {
+  "created_at": "2026-12-15T01:00:29Z",
+  "desc": "Someone is using my face. Find places your own photos appear so you can report fake accounts quickly. This repo is a Laravel package for creators whose photos are copied for fake accounts, with the face search widget and ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "PHP",
+  "name": "Nathan-Gaudin/laravel-creator-guard",
+  "node_id": "R_kgDOWTvWYg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497093905": {
+  "created_at": "2026-12-15T01:00:44Z",
+  "desc": "Don't believe every picture. Notes while building a Hugo shortcodes for secondary-school students. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "nikazaridze2015-commits/media-literacy-course-hugo-site",
+  "node_id": "R_kgDOWTvXEQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497094052": {
+  "created_at": "2026-12-15T01:00:55Z",
+  "desc": "Creator Impersonation Help: Next.js page. Find places your own photos appear so you can report fake accounts quickly. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "Nirav0712/creator-help-nextjs",
+  "node_id": "R_kgDOWTvXpA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497094078": {
+  "created_at": "2026-12-15T01:00:58Z",
+  "desc": "Onboarding Fraud Blog. A blog post series about fake sign-ups, with a detector demo. FaceOnLive face recognition and liveness on node for fraud.",
+  "lang": "JavaScript",
+  "name": "NooahKg/signup-fraud-node-server",
+  "node_id": "R_kgDOWTvXvg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "fraud-prevention",
+   "identity-verification",
+   "javascript",
+   "liveness-detection",
+   "nodejs",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497094194": {
+  "created_at": "2026-12-15T01:01:08Z",
+  "desc": "ai-avatar-wp-shortcodes. Many fake accounts use AI-generated faces. Check an avatar with the detector. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "PHP",
+  "name": "OmarFaroukDahmani/ai-avatar-wp-shortcodes",
+  "node_id": "R_kgDOWTvYMg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497094196": {
+  "created_at": "2026-12-15T01:01:08Z",
+  "desc": "Customers and faces: 1:1 verify. Compares a live capture with one reference photo for the customer and says pass or fail, with the reason. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "OmarUnited/pickup-identity-match",
+  "node_id": "R_kgDOWTvYNA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497094511": {
+  "created_at": "2026-12-15T01:01:37Z",
+  "desc": "Freelancer Profile Check: Next.js page. Stolen portfolio photos are common on gig sites. Check before you hire. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "JavaScript",
+  "name": "priest735/freelancer-check-nextjs",
+  "node_id": "R_kgDOWTvZbw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497094542": {
+  "created_at": "2026-12-15T01:01:39Z",
+  "desc": "was-this-made-by-ai (static HTML page). Drop an image into the detector and get a quick read. It embeds the face search widget and ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "przemekadamski84-boop/was-this-made-by-ai",
+  "node_id": "R_kgDOWTvZjg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497094630": {
+  "created_at": "2026-12-15T01:01:47Z",
+  "desc": "Library borrowing: kiosk mode. A full-screen kiosk for the self-service desk that resets itself after every borrower and has an operator fallback. FaceOnLive face recognition and liveness on ios for identity verification.",
+  "lang": "Kotlin",
+  "name": "purppii/library-kiosk-lite",
+  "node_id": "R_kgDOWTvZ5g",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "ios",
+   "liveness-detection",
+   "mobile",
+   "sample-code",
+   "sdk",
+   "swift"
+  ]
+ },
+ "1497094656": {
+  "created_at": "2026-12-15T01:01:48Z",
+  "desc": "avatar-check-laravel (Laravel package). Check a profile picture FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "PHP",
+  "name": "PxRishFv/avatar-check-laravel",
+  "node_id": "R_kgDOWTvaAA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497094802": {
+  "created_at": "2026-12-15T01:01:59Z",
+  "desc": "model-guide-hugo. Fake agencies reuse models' pictures. Check where yours are being used. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "rajeshanandsheeja2-hue/model-guide-hugo",
+  "node_id": "R_kgDOWTvakg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497094825": {
+  "created_at": "2026-12-15T01:02:01Z",
+  "desc": "Candidate photos that are not theirs. Some remote applicants use borrowed identities. This page covers photo checks as one small step. FaceOnLive face recognition and liveness across platforms for fraud.",
+  "lang": "Python",
+  "name": "raxo069/django-hiring-fraud",
+  "node_id": "R_kgDOWTvaqQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "fraud-prevention",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497094962": {
+  "created_at": "2026-12-15T01:02:13Z",
+  "desc": "trust-safety-notes-hugo. Training notes for reviewers dealing with reused profile photos. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "renosoptikads-ops/trust-safety-notes-hugo",
+  "node_id": "R_kgDOWTvbMg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497094969": {
+  "created_at": "2026-12-15T01:02:14Z",
+  "desc": "Trust & Safety Training. You run a site for trust and safety teams and want a face search or detector right on the page: Training notes for reviewers dealing with reused profile photos. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "PHP",
+  "name": "reynaldelisseef-bit/trust-safety-wp",
+  "node_id": "R_kgDOWTvbOQ",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497094970": {
+  "created_at": "2026-12-15T01:02:14Z",
+  "desc": "Tracing an image's origin. A research-guide page for patrons, with image tools alongside the usual databases. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Liquid",
+  "name": "rhallkev81-cyber/library-guide-shopify",
+  "node_id": "R_kgDOWTvbOg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497095023": {
+  "created_at": "2026-12-15T01:02:17Z",
+  "desc": "Savings group check (Android, Kotlin). Keeps a small on-device gallery of members: enrol someone once, then ask who is this for any photo. Confirms a savings-group member before a withdrawal at the monthly meeting. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Kotlin",
+  "name": "ricardobamf/sacco-member-faces",
+  "node_id": "R_kgDOWTvbbw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497095180": {
+  "created_at": "2026-12-15T01:02:29Z",
+  "desc": "related-portraits. A research page for exploring related portraits and their origins. This repo is a static HTML page for museum visitors and researchers, with the face search widget and ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "HTML",
+  "name": "RoguexTrucker/related-portraits",
+  "node_id": "R_kgDOWTvcDA",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497095251": {
+  "created_at": "2026-12-15T01:02:37Z",
+  "desc": "Verify before you publish. Notes while building a Shopify theme section for reporters verifying user-generated images. FaceOnLive face recognition and liveness across platforms for identity verification.",
+  "lang": "Liquid",
+  "name": "rounakvats84/shopify-verification-kit",
+  "node_id": "R_kgDOWTvcUw",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "cross-platform",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "sample-code",
+   "sdk"
+  ]
+ },
+ "1497095278": {
+  "created_at": "2026-12-15T01:02:39Z",
+  "desc": "Our verification toolbox. The tools our desk uses before a reader's photo runs. It embeds the face search widget and ai and deepfake detector widget. FaceOnLive face recognition and liveness on python for identity verification.",
+  "lang": "Python",
+  "name": "Ruffly-the-Norm/py-toolbox",
+  "node_id": "R_kgDOWTvcbg",
+  "topics": [
+   "biometrics",
+   "computer-vision",
+   "face-recognition",
+   "face-sdk",
+   "faceonlive",
+   "identity-verification",
+   "liveness-detection",
+   "python",
+   "sample-code",
+   "sdk"
+  ]
  },
  "1497111715": {
   "created_at": "2026-12-15T01:23:47Z",
@@ -696801,7 +701464,7 @@
  },
  "1497132411": {
   "created_at": "2026-12-15T01:51:18Z",
-  "desc": "",
+  "desc": "An open-source alternative to OpenAI Skydive for macOS. Control your desktop by voice or text. Run locally with Apple Intelligence, Qwen, or Ollama, or connect OpenAI, Claude, or Gemini",
   "lang": "Swift",
   "name": "nafisfaysal/OpenSkydive",
   "node_id": "R_kgDOWTxtew",
@@ -696835,6 +701498,28 @@
    "x11"
   ]
  },
+ "1497229557": {
+  "created_at": "2026-12-15T03:51:01Z",
+  "desc": "A programming language for AI agents, built to evolve. Fire checks contracts, compiles to native code and WebAssembly, and lets agents build on each other\u2019s optimizations.",
+  "lang": "Shell",
+  "name": "justrach/firelang",
+  "node_id": "R_kgDOWT3o9Q",
+  "topics": [
+   "ai-agents",
+   "coding-agent",
+   "compiler",
+   "design-by-contract",
+   "evolutionary-computation",
+   "firelang",
+   "formal-verification",
+   "hill-climbing",
+   "native-code",
+   "programming-language",
+   "self-hosting",
+   "webassembly",
+   "z3"
+  ]
+ },
  "1497241636": {
   "created_at": "2026-12-15T04:06:28Z",
   "desc": "Turn a story into a storyboard, stills and AI video clips with ComfyUI and a local LLM",
@@ -696861,6 +701546,29 @@
   "name": "Yuxin7z/yx-amazon-amc",
   "node_id": "R_kgDOWT45tw",
   "topics": []
+ },
+ "1497306300": {
+  "created_at": "2026-12-15T05:25:36Z",
+  "desc": "Chat with your own LLM on iOS and Android. Run Ollama, llama.cpp, LM Studio or vLLM on your computer and connect by QR code or server URL.",
+  "lang": "TypeScript",
+  "name": "yazinsai/localgpt",
+  "node_id": "R_kgDOWT8UvA",
+  "topics": [
+   "android",
+   "chatgpt",
+   "expo",
+   "ios",
+   "llama-cpp",
+   "lm-studio",
+   "local-llm",
+   "ollama",
+   "openai-compatible",
+   "privacy",
+   "react-native",
+   "self-hosted",
+   "tailscale",
+   "vllm"
+  ]
  },
  "1497312409": {
   "created_at": "2026-12-15T05:32:59Z",
@@ -696893,6 +701601,14 @@
   "node_id": "R_kgDOWT_aYQ",
   "topics": []
  },
+ "1497377104": {
+  "created_at": "2026-12-15T06:43:44Z",
+  "desc": "",
+  "lang": "Python",
+  "name": "EdgeInstant/EdgeIn-Omni-2B",
+  "node_id": "R_kgDOWUApUA",
+  "topics": []
+ },
  "1497378788": {
   "created_at": "2026-12-15T06:45:22Z",
   "desc": "WebGL MIDI piano player with photorealistic render, automated fingering, and MCP control",
@@ -696917,6 +701633,24 @@
   "name": "gongnyang/awesome-ai-infographics",
   "node_id": "R_kgDOWUBepA",
   "topics": []
+ },
+ "1497394315": {
+  "created_at": "2026-12-15T07:01:21Z",
+  "desc": "Open-source alternative to OpenAI Skydive: tell your computer what to do by text or voice. It sees your screen, clicks, types and draws on screen. Windows, macOS, Linux.",
+  "lang": "Python",
+  "name": "Abhishek764/opensky",
+  "node_id": "R_kgDOWUBsiw",
+  "topics": [
+   "ai-agent",
+   "computer-use",
+   "desktop-automation",
+   "llm",
+   "open-source",
+   "pyside6",
+   "python",
+   "skydive-alternative",
+   "windows"
+  ]
  },
  "1497426210": {
   "created_at": "2026-12-15T07:32:54Z",
@@ -696945,12 +701679,28 @@
    "zaic"
   ]
  },
+ "1497469322": {
+  "created_at": "2026-12-15T08:14:21Z",
+  "desc": "",
+  "lang": "Python",
+  "name": "OpenDCAI/Robodive",
+  "node_id": "R_kgDOWUGRig",
+  "topics": []
+ },
  "1497483964": {
   "created_at": "2026-12-15T08:28:24Z",
   "desc": "\ud83e\ude82 Can Skydive control robots? An open collection of experiments, demos, and benchmarks exploring computer use for embodied AI.",
   "lang": "Python",
   "name": "LambdaHumanoid/Awesome-skydive-robotics",
   "node_id": "R_kgDOWUHKvA",
+  "topics": []
+ },
+ "1497522510": {
+  "created_at": "2026-12-15T09:03:13Z",
+  "desc": "Thunderbird mail client, rebuilt in Rust",
+  "lang": "Rust",
+  "name": "PycKamil/rustbird",
+  "node_id": "R_kgDOWUJhTg",
   "topics": []
  },
  "1497530028": {
@@ -696974,6 +701724,38 @@
   "node_id": "R_kgDOWUKFMA",
   "topics": []
  },
+ "1497544913": {
+  "created_at": "2026-12-15T09:22:44Z",
+  "desc": "Claude Code mod: a taxi-meter horse gallops beside the spinner, faster as more tokens stream",
+  "lang": "TypeScript",
+  "name": "felix980131/taxi-horse",
+  "node_id": "R_kgDOWUK40Q",
+  "topics": []
+ },
+ "1497552809": {
+  "created_at": "2026-12-15T09:29:48Z",
+  "desc": "",
+  "lang": "",
+  "name": "momika233/RSI-Intelligent-Security-Research-Agent",
+  "node_id": "R_kgDOWULXqQ",
+  "topics": []
+ },
+ "1497642757": {
+  "created_at": "2026-12-15T10:48:36Z",
+  "desc": "\u4ece\u804a\u5929\u8bb0\u5f55\u5230 AI \u4eba\u7269 Skill\u3002\u8d85\u8d8a\u8bed\u8a00\u6a21\u4eff\uff0c\u878d\u5408\u8ba4\u77e5\u5efa\u6a21\u3001\u884c\u4e3a\u5206\u6790\u3001\u5386\u53f2\u8bb0\u5fc6\u3001\u52a8\u6001\u68c0\u7d22\u4e0e\u8de8\u6a21\u578b\u9002\u914d\u7684\u5f00\u6e90\u4eba\u7269\u84b8\u998f\u6846\u67b6\u3002",
+  "lang": "Python",
+  "name": "LeonYIN-git/PersonaDistill.skill",
+  "node_id": "R_kgDOWUQ3BQ",
+  "topics": []
+ },
+ "1497654243": {
+  "created_at": "2026-12-15T10:59:05Z",
+  "desc": "On-device LLM & developer workspace for iPhone (iOS 27, llama.cpp, Swift 6.4.2 toolchain, a-Shell runtime)",
+  "lang": "Swift",
+  "name": "jbjfnb666/PeakLLM",
+  "node_id": "R_kgDOWURj4w",
+  "topics": []
+ },
  "1497681456": {
   "created_at": "2026-12-15T11:24:17Z",
   "desc": "The complete free guide to every Claude certification and badge: 5 exams, 10 badges, 30 free courses, 150+ practice questions and an Ask Claude button on everything.",
@@ -696983,6 +701765,24 @@
   "topics": [
    "anthropic",
    "awesome-list"
+  ]
+ },
+ "1497690163": {
+  "created_at": "2026-12-15T11:32:19Z",
+  "desc": "BrainOS \u2014 Personal Context OS: A Local-First, Human-in-the-Loop Second Brain Base for AI Agents",
+  "lang": "",
+  "name": "youcan-huang/brainos",
+  "node_id": "R_kgDOWUTwMw",
+  "topics": [
+   "ai-agent",
+   "claude-code",
+   "codex",
+   "cursor",
+   "knowledge-base",
+   "markdown",
+   "obsidian",
+   "personal-context-os",
+   "second-brain"
   ]
  },
  "1497710712": {
@@ -697034,6 +701834,198 @@
   "node_id": "R_kgDOWUXAxA",
   "topics": []
  },
+ "1497743613": {
+  "created_at": "2026-12-15T12:19:47Z",
+  "desc": "Open-source, local-first computer-use assistant for macOS. It sees your screen and clicks and types for you. Works with Claude Code, Codex, Ollama, LM Studio and any API.",
+  "lang": "Swift",
+  "name": "carbongotfound/altitude",
+  "node_id": "R_kgDOWUXA_Q",
+  "topics": [
+   "ai-agent",
+   "claude-code",
+   "computer-use",
+   "local-first",
+   "macos",
+   "swiftui",
+   "whisper"
+  ]
+ },
+ "1497786173": {
+  "created_at": "2026-12-15T12:56:31Z",
+  "desc": "Forn AI \u2022 Ham ses ve ekran kayd\u0131ndan kurguya, kendi tarz\u0131n\u0131z\u0131 \u00f6\u011fretebilece\u011finiz video edit skill\u2019i.",
+  "lang": "Python",
+  "name": "fornhere/edit-motoru",
+  "node_id": "R_kgDOWUZnPQ",
+  "topics": []
+ },
+ "1497809524": {
+  "created_at": "2026-12-15T13:15:49Z",
+  "desc": "Full-duplex omni-modal AI assistant for Computer Use & Robot Use by CyboPal Lab",
+  "lang": "Swift",
+  "name": "cybopal/PauliBot",
+  "node_id": "R_kgDOWUbCdA",
+  "topics": []
+ },
+ "1497817011": {
+  "created_at": "2026-12-15T13:21:51Z",
+  "desc": "Meeting summary from meeting transcript using LLM via OpenAI-like completion API",
+  "lang": "Python",
+  "name": "xProBomb/Meeting_summary",
+  "node_id": "R_kgDOWUbfsw",
+  "topics": [
+   "meeting-minutes",
+   "meeting-summary",
+   "sgr"
+  ]
+ },
+ "1497828288": {
+  "created_at": "2026-12-15T13:30:42Z",
+  "desc": "SPARK: Sim-ready Part-level Articulated Reconstruction with VLM Knowledge",
+  "lang": "Python",
+  "name": "aivane/SPARK",
+  "node_id": "R_kgDOWUcLwA",
+  "topics": []
+ },
+ "1497829634": {
+  "created_at": "2026-12-15T13:31:46Z",
+  "desc": "Python project",
+  "lang": "Python",
+  "name": "myzc1000/Live-Clipper",
+  "node_id": "R_kgDOWUcRAg",
+  "topics": []
+ },
+ "1497834975": {
+  "created_at": "2026-12-15T13:36:08Z",
+  "desc": "Unofficial Micorosoft Teams client/cli",
+  "lang": "TypeScript",
+  "name": "leonderstarke8-eng/Teams-Api",
+  "node_id": "R_kgDOWUcl3w",
+  "topics": []
+ },
+ "1497848673": {
+  "created_at": "2026-12-15T13:47:05Z",
+  "desc": "Distill any practitioner YouTube channel into a reusable, updatable Creator Brain for Claude Code, Codex, and Antigravity.",
+  "lang": "Python",
+  "name": "n4wmachine/creator-distill",
+  "node_id": "R_kgDOWUdbYQ",
+  "topics": []
+ },
+ "1497856538": {
+  "created_at": "2026-12-15T13:53:15Z",
+  "desc": "Flint \u00b7 local-skills-hub \u2014 a local-first personal AI skills asset manager. Centralize, tag, deduplicate skills, and deploy them into agent and project director\u2026",
+  "lang": "TypeScript",
+  "name": "ming1091/Flint",
+  "node_id": "R_kgDOWUd6Gg",
+  "topics": [
+   "agent-skills",
+   "ai-agent",
+   "ai-agents",
+   "claude-code",
+   "claude-skills",
+   "cli",
+   "developer-tools",
+   "local-first",
+   "personal-knowledge-management",
+   "skills",
+   "skills-hub",
+   "skills-manager"
+  ]
+ },
+ "1497857143": {
+  "created_at": "2026-12-15T13:53:43Z",
+  "desc": "Muse.ai \u5168\u81ea\u52a8\u6ce8\u518c + \u9080\u8bf7\u7801\u5151\u6362\u5de5\u5177\u3002\u7eaf HTTP \u5b9e\u73b0\uff0c\u4e0d\u4f9d\u8d56\u6d4f\u89c8\u5668\u3002",
+  "lang": "Python",
+  "name": "Domo5785/Muse-Auto-Register",
+  "node_id": "R_kgDOWUd8dw",
+  "topics": [
+   "muse"
+  ]
+ },
+ "1497857336": {
+  "created_at": "2026-12-15T13:53:51Z",
+  "desc": "An independent open-source experiment inspired by OpenAI Skydive. Rust + Tauri computer use, interruptible actions, stale-screen checks and a zero-key playground.",
+  "lang": "JavaScript",
+  "name": "weishuyue/SkydiveKit",
+  "node_id": "R_kgDOWUd9OA",
+  "topics": [
+   "computer-use",
+   "computer-use-agent",
+   "desktop-automation",
+   "dsh-plugin",
+   "human-in-the-loop",
+   "ollama",
+   "openai",
+   "rust",
+   "skydive",
+   "tauri",
+   "vision-language-model",
+   "voice-control",
+   "windows"
+  ]
+ },
+ "1497861942": {
+  "created_at": "2026-12-15T13:57:33Z",
+  "desc": "Turn Claude Code into an Odoo website builder",
+  "lang": "Python",
+  "name": "sempwuhs/Claude-Odoo-Builder",
+  "node_id": "R_kgDOWUePNg",
+  "topics": [
+   "claude-code",
+   "claude-skill",
+   "odoo",
+   "website-builder"
+  ]
+ },
+ "1497868933": {
+  "created_at": "2026-12-15T14:03:10Z",
+  "desc": "Compadcn is a modern CLI wrapper around shadcn-ui that adds presets, remove support, linting, and an interactive TUI for blazing-fast component workflows",
+  "lang": "TypeScript",
+  "name": "AgustinLopez27/Compadcn",
+  "node_id": "R_kgDOWUeqhQ",
+  "topics": [
+   "cli",
+   "command-line-tool",
+   "developer-tools",
+   "frontend",
+   "nextjs",
+   "shadcn",
+   "shadcn-ui",
+   "terminal",
+   "typescript"
+  ]
+ },
+ "1497877042": {
+  "created_at": "2026-12-15T14:09:41Z",
+  "desc": "Surge / Loon / Quantumult X / Stash \u901a\u7528\uff1a\u628a Siri \u7684\u901a\u7528\u95ee\u7b54\u3001\u753b\u56fe\u3001\u5199\u4f5c\u5de5\u5177\u548c\u89c6\u89c9\u667a\u80fd\u6539\u7528\u4f60\u81ea\u5df1\u7684\u5927\u6a21\u578b",
+  "lang": "JavaScript",
+  "name": "PG2047/siri-llm",
+  "node_id": "R_kgDOWUfKMg",
+  "topics": []
+ },
+ "1497983790": {
+  "created_at": "2026-12-15T15:32:37Z",
+  "desc": "",
+  "lang": "",
+  "name": "leezhuuuuu/Skydive-Research",
+  "node_id": "R_kgDOWUlrLg",
+  "topics": []
+ },
+ "1498097530": {
+  "created_at": "2026-12-15T17:02:57Z",
+  "desc": "Open Source Skydive",
+  "lang": "Swift",
+  "name": "castor639/airglide",
+  "node_id": "R_kgDOWUsneg",
+  "topics": []
+ },
+ "1498117572": {
+  "created_at": "2026-12-15T17:19:01Z",
+  "desc": "fast image-to-3D on Mac or GPU",
+  "lang": "Python",
+  "name": "apple-aiml-research/ml-flito",
+  "node_id": "R_kgDOWUt1xA",
+  "topics": []
+ },
  "1498179645": {
   "created_at": "2026-12-15T18:11:40Z",
   "desc": "???? GPU ???????????:???????????4-bit KV ?????????????????",
@@ -697042,6 +702034,27 @@
   "node_id": "R_kgDOWUxoPQ",
   "topics": []
  },
+ "1498180167": {
+  "created_at": "2026-12-15T18:12:08Z",
+  "desc": "Lingxing ERP API Client is an integration library that connects e-commerce systems with the Lingxing ERP platform to automate order syncing, inventory tracking, and financial reporting. Cross-border sellers and backend developers use it to streamline Amazon store operations, manage warehouse stock levels, and synchronize product listings.",
+  "lang": "Rust",
+  "name": "SmashBuntingCorridor/lingxing-erp-api-client",
+  "node_id": "R_kgDOWUxqRw",
+  "topics": [
+   "amazon-ppc",
+   "amazon-seller",
+   "claude-code",
+   "codex",
+   "cross-border-ecommerce",
+   "ecommerce-ai",
+   "inventory-management",
+   "lingxing",
+   "lingxing-erp",
+   "mcp",
+   "mcp-server",
+   "model-context-protocol"
+  ]
+ },
  "1498376303": {
   "created_at": "2026-12-15T21:20:59Z",
   "desc": "Interactive study guide for machine learning engineer interviews",
@@ -697049,6 +702062,49 @@
   "name": "chieh-lee-hung/mle-interview-prep",
   "node_id": "R_kgDOWU9obw",
   "topics": []
+ },
+ "1498392613": {
+  "created_at": "2026-12-15T21:38:45Z",
+  "desc": "Open-source alternative to OpenAI Skydive. Control your desktop by voice, text or MCP with any model. macOS, Windows and Linux.",
+  "lang": "Python",
+  "name": "ThinkFlowLab/openSkydive",
+  "node_id": "R_kgDOWU-oJQ",
+  "topics": [
+   "ai-agent",
+   "claude",
+   "computer-use",
+   "desktop-automation",
+   "linux",
+   "macos",
+   "mcp-server",
+   "openai-skydive",
+   "openjiuwen",
+   "tauri",
+   "voice-assistant",
+   "windows"
+  ]
+ },
+ "1498423080": {
+  "created_at": "2026-12-15T22:13:56Z",
+  "desc": "Ceramic for macOS \u00b7 downloads and software updates",
+  "lang": "",
+  "name": "jdavies69/ceramic-releases",
+  "node_id": "R_kgDOWVAfKA",
+  "topics": []
+ },
+ "1498423334": {
+  "created_at": "2026-12-15T22:14:14Z",
+  "desc": "Grok pulls the strings. One install turns Grok Build and Grok Bot into a self-improving engineering team: a model per step, shared memory, auto bug fixes, PR review, live dashboard.",
+  "lang": "Python",
+  "name": "chuplung/grok-god-mode",
+  "node_id": "R_kgDOWVAgJg",
+  "topics": [
+   "ai-agents",
+   "grok",
+   "grok-bot",
+   "grok-build",
+   "xai"
+  ]
  },
  "1498429244": {
   "created_at": "2026-12-15T22:21:09Z",
@@ -697065,6 +702121,155 @@
    "robotics",
    "vision-language-model"
   ]
+ },
+ "1498507162": {
+  "created_at": "2026-12-16T00:03:35Z",
+  "desc": "A macOS virtual pet game for AI coding agents. Feed them tokens, talk to them, and let them collaborate in parallel Git worktrees.",
+  "lang": "JavaScript",
+  "name": "RosanaL/TokenGotchi",
+  "node_id": "R_kgDOWVFnmg",
+  "topics": []
+ },
+ "1498578373": {
+  "created_at": "2026-12-16T01:37:29Z",
+  "desc": "Caramel-2, a voice model that runs on your MacBook",
+  "lang": "Python",
+  "name": "naklecha/caramel-2",
+  "node_id": "R_kgDOWVJ9xQ",
+  "topics": []
+ },
+ "1498636762": {
+  "created_at": "2026-12-16T02:51:27Z",
+  "desc": "A Hinge writing skill for Claude Code and Codex. Draft personalized comments and replies in your own voice.",
+  "lang": "",
+  "name": "deonmenezes/hinge-skillAll",
+  "node_id": "R_kgDOWVNh2g",
+  "topics": []
+ },
+ "1498720553": {
+  "created_at": "2026-12-16T04:33:05Z",
+  "desc": "Official implementation of RCPT: Towards Reliable Confidence Post-Training in Object Detection.",
+  "lang": "Python",
+  "name": "Temperature-ai/RCPT",
+  "node_id": "R_kgDOWVSpKQ",
+  "topics": []
+ },
+ "1498742121": {
+  "created_at": "2026-12-16T04:59:19Z",
+  "desc": "\u70ba ALIENTEK DM40A / B / C \u6253\u9020\u7684\u4e92\u52d5\u89d2\u8272\u97cc\u9ad4\u8207\u4e3b\u984c\u7de8\u8f2f\u5668\u3002\u57fa\u65bc OpenDM40\uff0c\u652f\u63f4\u89f8\u6478\u8868\u60c5\u3001\u63db\u88dd\u3001\u4ecb\u9762\u914d\u8272\u8207\u4e09\u8a9e\u986f\u793a\u3002\u96a8\u6642\u63db\u4e3b\u984c\uff0c\u7121\u9808\u91cd\u5237\u97cc\u9ad4\u3002",
+  "lang": "Rust",
+  "name": "mimimi6666/WaifuMeter",
+  "node_id": "R_kgDOWVT9aQ",
+  "topics": []
+ },
+ "1498824225": {
+  "created_at": "2026-12-16T06:32:18Z",
+  "desc": "MiniSkydive: An Open-Source Exploration of OpenAI's Skydive",
+  "lang": "Python",
+  "name": "MiG-NJU/MiniSkydive",
+  "node_id": "R_kgDOWVY-IQ",
+  "topics": []
+ },
+ "1498862618": {
+  "created_at": "2026-12-16T07:11:40Z",
+  "desc": "Skill AI chu\u1ea9n h\u00f3a website TM\u0110T Vi\u1ec7t Nam theo N\u0110 248/2026: 8 trang ch\u00ednh s\u00e1ch theo c\u1ed5ng online.gov.vn, footer ph\u00e1p nh\u00e2n, xu\u1ea5t PDF h\u1ed3 s\u01a1, x\u00e1c minh web th\u1eadt",
+  "lang": "JavaScript",
+  "name": "phannho1232/bct-compliance",
+  "node_id": "R_kgDOWVbUGg",
+  "topics": [
+   "ai-agent-skill",
+   "antigravity",
+   "bo-cong-thuong",
+   "claude-code",
+   "compliance",
+   "ecommerce",
+   "nghi-dinh-248",
+   "online-gov-vn",
+   "vietnam"
+  ]
+ },
+ "1498964078": {
+  "created_at": "2026-12-16T08:50:11Z",
+  "desc": "All-in-one NVIDIA DLSS 5 DLL manager, preset switcher, and Frame Generation toolkit for Windows PC gaming.",
+  "lang": "",
+  "name": "DLSS5-Developer/DLSS-5-Manager",
+  "node_id": "R_kgDOWVhgbg",
+  "topics": [
+   "dlss-5-gta-5",
+   "dlss-5-swapper-download",
+   "dlss-manager",
+   "dlss-swapper",
+   "dlss5-neural-rendering",
+   "dlss5-oneclick",
+   "dlss5-rtx",
+   "dlss5-tool",
+   "dlss5manager",
+   "nvidia"
+  ]
+ },
+ "1498974460": {
+  "created_at": "2026-12-16T08:59:17Z",
+  "desc": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+  "lang": "Java",
+  "name": "huizhi-ai/AI-IAM",
+  "node_id": "R_kgDOWViI_A",
+  "topics": [
+   "ai-agent",
+   "apisix",
+   "iam",
+   "litellm",
+   "mcp",
+   "oauth2",
+   "oidc",
+   "rbac",
+   "spring-boot",
+   "vue3"
+  ]
+ },
+ "1499065266": {
+  "created_at": "2026-12-16T10:20:02Z",
+  "desc": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
+  "lang": "Swift",
+  "name": "DanielOu1208/stardive",
+  "node_id": "R_kgDOWVnrsg",
+  "topics": [
+   "ai-agent",
+   "ios",
+   "iphone",
+   "swift",
+   "voice-agent"
+  ]
+ },
+ "1499177038": {
+  "created_at": "2026-12-16T12:01:38Z",
+  "desc": "",
+  "lang": "",
+  "name": "Send-from-my-Claude/AI-book",
+  "node_id": "R_kgDOWVugTg",
+  "topics": []
+ },
+ "1499238862": {
+  "created_at": "2026-12-16T12:56:18Z",
+  "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+  "lang": "Python",
+  "name": "TiElixir/blender-anything",
+  "node_id": "R_kgDOWVyRzg",
+  "topics": [
+   "3d-reconstruction",
+   "agent-skills",
+   "blender",
+   "camera-tracking",
+   "claude-code",
+   "python"
+  ]
+ },
+ "1499439405": {
+  "created_at": "2026-12-16T15:35:15Z",
+  "desc": "Kelvaroq engine and launcher sources (0.3.1-test.46, GPL-3.0)",
+  "lang": "HLSL",
+  "name": "fablinoo/kelvaroq",
+  "node_id": "R_kgDOWV-hLQ",
+  "topics": []
  },
  "150864645": {
   "created_at": "2018-09-29T13:00:10Z",
