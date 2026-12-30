@@ -777421,7 +777421,7 @@
  "1508010696": {
   "created_at": "2026-12-23T02:29:52Z",
   "desc": "A resumable agent engine for Blood with typed tools, approval gates and SQLite recovery",
-  "lang": "Python",
+  "lang": "TypeScript",
   "name": "danieljvdm/dracula",
   "node_id": "R_kgDOWeJqyA",
   "topics": []
@@ -777756,6 +777756,14 @@
   "node_id": "R_kgDOWeUDBA",
   "topics": []
  },
+ "1508186948": {
+  "created_at": "2026-12-23T05:51:56Z",
+  "desc": "React and shadcn design system for AI agent apps: free primitives, components, starter blocks, charts and illustrations. Full apps and more at cottoncandy.dev.",
+  "lang": "TypeScript",
+  "name": "stochastichimp/cottoncandy",
+  "node_id": "R_kgDOWeUbRA",
+  "topics": []
+ },
  "1508187457": {
   "created_at": "2026-12-23T05:52:28Z",
   "desc": "Local-first personal digital life atlas: search, map, timeline, people, and AI/MCP knowledge base.",
@@ -777825,6 +777833,14 @@
    "windows",
    "wpf"
   ]
+ },
+ "1508212066": {
+  "created_at": "2026-12-23T06:17:59Z",
+  "desc": "A free premium skill for Claude: write one sentence, get a finished vertical reel with real photos, big type, music and your own voice.",
+  "lang": "Python",
+  "name": "ClaudeWorkflows/claude-cinematic-reels",
+  "node_id": "R_kgDOWeV9Yg",
+  "topics": []
  },
  "1508216940": {
   "created_at": "2026-12-23T06:22:57Z",
@@ -778420,7 +778436,7 @@
  },
  "1508460067": {
   "created_at": "2026-12-23T10:00:35Z",
-  "desc": "50 browser games that do not wait for the agent. A real-time benchmark for computer-use agents.",
+  "desc": "65 browser games, 15 of them in 3D, that do not wait for the agent. A real-time benchmark for computer-use agents.",
   "lang": "HTML",
   "name": "waple0820/skydive-game-bench",
   "node_id": "R_kgDOWelGIw",
@@ -778630,6 +778646,14 @@
    "spend",
    "withdraw"
   ]
+ },
+ "1508533379": {
+  "created_at": "2026-12-23T11:05:06Z",
+  "desc": "RICH: Recursive Improvement Capability Harness",
+  "lang": "TypeScript",
+  "name": "oilbeater/pi-rich",
+  "node_id": "R_kgDOWepkgw",
+  "topics": []
  },
  "1508534706": {
   "created_at": "2026-12-23T11:06:14Z",
@@ -779304,6 +779328,25 @@
   "node_id": "R_kgDOWe4gaw",
   "topics": []
  },
+ "1508790799": {
+  "created_at": "2026-12-23T14:39:20Z",
+  "desc": "Native Rust + GPUI desktop client for PostgreSQL, SQL Server, MongoDB, Redis, RabbitMQ, Kubernetes, MinIO, and Jenkins.",
+  "lang": "Rust",
+  "name": "sequester0/kestrel",
+  "node_id": "R_kgDOWe5SDw",
+  "topics": [
+   "database-client",
+   "gpui",
+   "kubernetes",
+   "minio",
+   "mongodb",
+   "mssql",
+   "postgresql",
+   "rabbitmq",
+   "redis",
+   "rust"
+  ]
+ },
  "1508806603": {
   "created_at": "2026-12-23T14:51:24Z",
   "desc": "Blender add-on for cloth tearing, knitted loops and breakable fishnets. Animate grips, simulate individual yarn plies across layers and bake to native mesh caches with NeDO.",
@@ -779529,6 +779572,30 @@
    "video-rendering"
   ]
  },
+ "1509025847": {
+  "created_at": "2026-12-23T17:46:08Z",
+  "desc": "cos-backplate-lab \u00b7 \u4e00\u56fe\u9020\u5883 \u00b7 COS Backplate Lab\uff5c\u8fd9\u6b3e Codex Skill \u4e3a\u771f\u4eba COS \u6444\u5f71\u5236\u4f5c\u53ef\u7f16\u8f91\u7684 Blender \u4e09\u7ef4\u7a7a\u666f\u3002\u4ece\u53c2\u8003\u56fe\u5230 300 PPI \u5206\u5c42\u4ea4\u4ed8\uff0c\u652f\u6301\u5149\u8ffd\u8bbe\u5907\u68c0\u6d4b\u3001\u5206\u533a\u7cbe\u4fee\uff08\u9ed8\u8ba4 4 \u683c\uff0c\u53ef\u81ea\u5b9a\u4e49\uff09\u3001\u79bb\u7ebf\u5ba1\u7247\u9875\u548c\u53ef\u9009 UE5 \u540c\u673a\u4f4d\u590d\u62cd\u3002",
+  "lang": "Python",
+  "name": "1350480356-ops/cosplay-BLender-UE5-Skill",
+  "node_id": "R_kgDOWfHoNw",
+  "topics": [
+   "backplate",
+   "blender",
+   "blender-addon",
+   "codex-skill",
+   "compositing",
+   "cos",
+   "cos-backplate-lab",
+   "cosplay",
+   "cycles",
+   "photography",
+   "scene-modeling",
+   "skill",
+   "ue5",
+   "unreal-engine",
+   "unreal-engine-5"
+  ]
+ },
  "1509031335": {
   "created_at": "2026-12-23T17:50:41Z",
   "desc": "Pure-Blood zero-JIT sandboxed JavaScript runtime, AOT SIMD compiler, and self-contained Wasm target for App Store, consoles, and Cloudflare Workers",
@@ -779577,6 +779644,14 @@
   "node_id": "R_kgDOWfKThw",
   "topics": []
  },
+ "1509076743": {
+  "created_at": "2026-12-23T18:29:43Z",
+  "desc": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+  "lang": "",
+  "name": "Sphere-AI-Lab/PixelWorld",
+  "node_id": "R_kgDOWfKvBw",
+  "topics": []
+ },
  "1509081181": {
   "created_at": "2026-12-23T18:33:44Z",
   "desc": "",
@@ -779599,6 +779674,14 @@
   "lang": "Python",
   "name": "karminski/deepseek-v4.1-flash-1214-issue-pov",
   "node_id": "R_kgDOWfLU7Q",
+  "topics": []
+ },
+ "1509094725": {
+  "created_at": "2026-12-23T18:46:00Z",
+  "desc": "Razor-fast static x86-64 ELF64 & PE32+ decompiler written in Blood \u2014 benchmarks vs fast-decomp, IDA Pro 9.4, and Ghidra 12.2",
+  "lang": "C",
+  "name": "AZGDO/flex",
+  "node_id": "R_kgDOWfL1RQ",
   "topics": []
  },
  "1509103031": {
@@ -780149,6 +780232,30 @@
   "node_id": "R_kgDOWfadIw",
   "topics": []
  },
+ "1509354132": {
+  "created_at": "2026-12-23T23:14:34Z",
+  "desc": "Speech-to-text SDK for iOS, Android, macOS, and Python (Swift, Kotlin, C++): 135 MB 12-language Kirinki-Global & 74 MB Kirinki-110M",
+  "lang": "C++",
+  "name": "Feanor-Labs/kirinki",
+  "node_id": "R_kgDOWfbqlA",
+  "topics": [
+   "android",
+   "apple-silicon",
+   "asr",
+   "coreml",
+   "cpp",
+   "dictation",
+   "edge-ai",
+   "ios",
+   "kotlin",
+   "macos",
+   "multilingual-asr",
+   "neural-engine",
+   "on-device-ai",
+   "speech-to-text",
+   "swift"
+  ]
+ },
  "1509354495": {
   "created_at": "2026-12-23T23:15:02Z",
   "desc": "An original pixel-art platformer, dreamed frame by frame by a 180M-parameter diffusion world model. Includes the game, the training recipe, the evaluation suite and a playable browser demo.",
@@ -780375,7 +780482,7 @@
  },
  "1509538918": {
   "created_at": "2026-12-24T03:10:43Z",
-  "desc": "Realistic 3D heads from a single photo",
+  "desc": "From Snapshots to Realistic 3D Heads",
   "lang": "Python",
   "name": "SnapHead3D/SnapHead",
   "node_id": "R_kgDOWfm8Zg",
@@ -780485,6 +780592,14 @@
   "node_id": "R_kgDOWfpByA",
   "topics": []
  },
+ "1509602071": {
+  "created_at": "2026-12-24T04:27:16Z",
+  "desc": "FXCore custom firmware & AArch64 patch toolchain for Nikon Z5 II C1.20 (ABI v3 loader + Pure-RO SD patches). Features: S-Log3/Log3G10, 16-slot Video/Photo LUTs, 6K/4K N-RAW OpenGate, Mist & Film Grain, RAW Pre-Capture, False Color, custom Shutter Sound. No Nikon firmware/keys.",
+  "lang": "Python",
+  "name": "Wayne-u/z52-fxcore",
+  "node_id": "R_kgDOWfqzFw",
+  "topics": []
+ },
  "1509617937": {
   "created_at": "2026-12-24T04:46:13Z",
   "desc": "\u5927\u6a21\u578b\u63a5\u53e3\u8c03\u8bd5\u4e0e\u534f\u8bae\u68c0\u6d4b\u5e73\u53f0\uff0c\u652f\u6301 JSON / SSE \u5bf9\u8bdd\u3001\u6279\u91cf\u5de1\u68c0\u3001\u6a21\u578b\u5bf9\u6bd4\u548c\u8d39\u7528\u914d\u989d\u7ba1\u7406\u3002Go + Vue 3 + Docker Compose",
@@ -780510,6 +780625,22 @@
    "taskbar",
    "windows",
    "windows-11"
+  ]
+ },
+ "1509625894": {
+  "created_at": "2026-12-24T04:55:24Z",
+  "desc": "A visual canvas for Claude Code, Codex, OpenCode and other AI agents. Watch them work, and circle what should change.",
+  "lang": "JavaScript",
+  "name": "jscr3ator/easelbot",
+  "node_id": "R_kgDOWfsQJg",
+  "topics": [
+   "ai-agents",
+   "canvas",
+   "claude-code",
+   "codex",
+   "desktop-app",
+   "opencode",
+   "self-hosted"
   ]
  },
  "1509661155": {
@@ -781545,6 +781676,20 @@
    "video-production"
   ]
  },
+ "1510168906": {
+  "created_at": "2026-12-24T13:38:43Z",
+  "desc": "Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723)",
+  "lang": "Python",
+  "name": "simeronAI/marlin",
+  "node_id": "R_kgDOWgNZSg",
+  "topics": [
+   "kv-cache",
+   "latent-reasoning",
+   "llm",
+   "looped-transformers",
+   "pytorch"
+  ]
+ },
  "1510180345": {
   "created_at": "2026-12-24T13:48:26Z",
   "desc": "ReSTIR, path guiding, light cache and Ray Reconstruction: path tracing integration for GTAVI",
@@ -781643,6 +781788,14 @@
   "node_id": "R_kgDOWgQfkQ",
   "topics": []
  },
+ "1510221730": {
+  "created_at": "2026-12-24T14:24:23Z",
+  "desc": "What Claude builds in Three.js depends on the GPU it thinks it has. 300 preregistered plans, a follow-up, and side-by-side videos.",
+  "lang": "JavaScript",
+  "name": "thesylenus/compute-belief",
+  "node_id": "R_kgDOWgQnog",
+  "topics": []
+ },
  "1510224890": {
   "created_at": "2026-12-24T14:27:03Z",
   "desc": "Skill cho tr\u1ee3 l\u00fd AI: th\u00f4ng b\u00e1o website TM\u0110T v\u1edbi B\u1ed9 C\u00f4ng Th\u01b0\u01a1ng tr\u00ean online.gov.vn, t\u1eeb chu\u1ea9n b\u1ecb web, 8 file PDF, \u0111i\u1ec1n form \u0111\u1ebfn g\u1eafn logo \u0110\u00e3 th\u00f4ng b\u00e1o.",
@@ -781650,6 +781803,22 @@
   "name": "dreamhighfly9x-commits/thong-bao-website-bct",
   "node_id": "R_kgDOWgQz-g",
   "topics": []
+ },
+ "1510250848": {
+  "created_at": "2026-12-24T14:49:13Z",
+  "desc": "AI \u6280\u80fd\u4e0e\u573a\u666f\u7edf\u4e00\u7ba1\u7406\u5668\uff1a\u5185\u7f6e skills.sh \u53d1\u73b0\u3001\u81ea\u52a8\u66f4\u65b0\u3001\u573a\u666f\u7f16\u6392\u4e0e 57+ AI \u5de5\u5177\u4e00\u952e\u540c\u6b65\uff08Rust CLI + \u672c\u5730 Web UI\uff09 | All-in-one AI skill & scene manager with skills.sh discovery, updates & 1-click sync for 57+ AI tools.",
+  "lang": "Rust",
+  "name": "yjrhgvbn/skillscene",
+  "node_id": "R_kgDOWgSZYA",
+  "topics": [
+   "agent-skills",
+   "ai-agents",
+   "claude-code",
+   "cli",
+   "codex",
+   "cursor",
+   "rust"
+  ]
  },
  "1510256800": {
   "created_at": "2026-12-24T14:53:56Z",
@@ -781684,6 +781853,26 @@
    "chatgpt-pro",
    "gpt-6-2",
    "gpt-6-2-sol"
+  ]
+ },
+ "1510277542": {
+  "created_at": "2026-12-24T15:12:01Z",
+  "desc": "A free glass desktop for Windows 10 and 11: dock, search, control centre, live wallpapers and window animations",
+  "lang": "C#",
+  "name": "blixfncs123-blip/Flipside",
+  "node_id": "R_kgDOWgUBpg",
+  "topics": [
+   "control-center",
+   "csharp",
+   "desktop-customization",
+   "direct2d",
+   "dock",
+   "live-wallpaper",
+   "macos-dock",
+   "taskbar",
+   "windows-10",
+   "windows-11",
+   "windows-customization"
   ]
  },
  "1510281904": {
@@ -781774,6 +781963,14 @@
    "glm-coding-plan",
    "vision-coding"
   ]
+ },
+ "1510297258": {
+  "created_at": "2026-12-24T15:29:18Z",
+  "desc": "Free Claude skill: \"What if you could...?\" animated story videos, drawn in code with HTML canvas + ffmpeg",
+  "lang": "JavaScript",
+  "name": "techfireco/what-if-story-video",
+  "node_id": "R_kgDOWgVOqg",
+  "topics": []
  },
  "1510299157": {
   "created_at": "2026-12-24T15:30:58Z",
@@ -781905,6 +782102,14 @@
    "windows"
   ]
  },
+ "1510362729": {
+  "created_at": "2026-12-24T16:26:00Z",
+  "desc": "Turn a character sheet into a 3D model you can dress up. A Claude Code skill plus Blender scripts. \u628a\u89d2\u8272\u8a2d\u5b9a\u5716\u505a\u6210\u53ef\u4ee5\u63db\u88dd\u7684 3D \u6a21\u578b",
+  "lang": "Python",
+  "name": "king78122/dollkit",
+  "node_id": "R_kgDOWgZOaQ",
+  "topics": []
+ },
  "1510383088": {
   "created_at": "2026-12-24T16:44:29Z",
   "desc": "",
@@ -782035,6 +782240,14 @@
    "threejs",
    "webgl"
   ]
+ },
+ "1510469547": {
+  "created_at": "2026-12-24T18:06:06Z",
+  "desc": "",
+  "lang": "",
+  "name": "boltbird-ai/awesome-ai-for-manufacturing",
+  "node_id": "R_kgDOWgfvqw",
+  "topics": []
  },
  "1510481007": {
   "created_at": "2026-12-24T18:17:41Z",
@@ -782246,6 +782459,14 @@
    "kommunalverwaltung"
   ]
  },
+ "1510680442": {
+  "created_at": "2026-12-24T22:13:59Z",
+  "desc": "Training an LLM from scratch: a pre-training handbook",
+  "lang": "Python",
+  "name": "hmason/pretraining-handbook",
+  "node_id": "R_kgDOWgsneg",
+  "topics": []
+ },
  "1510681397": {
   "created_at": "2026-12-24T22:15:15Z",
   "desc": "REVA \u2014 Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.",
@@ -782357,6 +782578,14 @@
   "lang": "Python",
   "name": "OmesDev/Airspace",
   "node_id": "R_kgDOWgwoDA",
+  "topics": []
+ },
+ "1510764283": {
+  "created_at": "2026-12-25T00:19:20Z",
+  "desc": "Duc-Tam Nguyen\u7684 Math3.0 \u7cfb\u5217\u6559\u6750\u7684\u4e2d\u8bd1\u672c,\u9010\u6b65\u66f4\u65b0",
+  "lang": "",
+  "name": "YeLQ/math3-zh-cn",
+  "node_id": "R_kgDOWgxu-w",
   "topics": []
  },
  "1510776242": {
@@ -782492,6 +782721,14 @@
   "node_id": "R_kgDOWg25WA",
   "topics": []
  },
+ "1510852299": {
+  "created_at": "2026-12-25T02:31:39Z",
+  "desc": "the first full-duplex local version of Skydive, using 100% local inference.",
+  "lang": "",
+  "name": "theJayTea/skynet",
+  "node_id": "R_kgDOWg3Gyw",
+  "topics": []
+ },
  "1510871619": {
   "created_at": "2026-12-25T02:58:40Z",
   "desc": "DSH-Grind\uff1aDeepSeek Harness \u7684\u767d\u677f\u5bfc\u5e08\u3002\u6ca1\u61c2\u7684\u5730\u65b9\u5708\u4f4f\u5c31\u80fd\u95ee\uff0c\u542c\u5b8c\u6362\u4f60\u8bb2\u4e00\u904d\u3002",
@@ -782547,7 +782784,13 @@
   "lang": "TypeScript",
   "name": "suhua15/agent-blog",
   "node_id": "R_kgDOWg5gYA",
-  "topics": []
+  "topics": [
+   "agent",
+   "blog",
+   "llm",
+   "nextjs",
+   "rag"
+  ]
  },
  "1510897091": {
   "created_at": "2026-12-25T03:34:01Z",
@@ -782952,6 +783195,14 @@
    "red-teaming"
   ]
  },
+ "1511170629": {
+  "created_at": "2026-12-25T09:04:57Z",
+  "desc": "A local-first, agent-native AI video canvas with multi-model generation, MCP/ACP agents, and self-contained project assets.",
+  "lang": "TypeScript",
+  "name": "solgridai/solgrid-canvas",
+  "node_id": "R_kgDOWhKiRQ",
+  "topics": []
+ },
  "1511175778": {
   "created_at": "2026-12-25T09:10:26Z",
   "desc": "Production-grade AI agent workflows for Neovim, with built-in SDD, Fresh-Context Audit, and LLM Wiki",
@@ -783091,6 +783342,14 @@
    "webkit"
   ]
  },
+ "1511279396": {
+  "created_at": "2026-12-25T11:06:24Z",
+  "desc": "CPM DIVE \u2014 Native Swift 6 macOS desktop AI assistant with MiniCPM-o 5.5 realtime voice/vision control",
+  "lang": "Swift",
+  "name": "yangzhanyu1994/CPM-DIVE",
+  "node_id": "R_kgDOWhRLJA",
+  "topics": []
+ },
  "1511286272": {
   "created_at": "2026-12-25T11:14:32Z",
   "desc": "iPhone / Apple Watch + Mac = \u4f60\u7684 AI \u5f55\u97f3\u52a9\u624b",
@@ -783113,6 +783372,14 @@
   "lang": "Python",
   "name": "unitreerobotics/unitree_dex5s_vision_teleop",
   "node_id": "R_kgDOWhTBRQ",
+  "topics": []
+ },
+ "1511311542": {
+  "created_at": "2026-12-25T11:43:07Z",
+  "desc": "[Preprint'26] The Generalist Edge: Revisiting Speculative Decoding for Looped Transformers",
+  "lang": "Python",
+  "name": "sunshy-1/LoopedSpec-Bench",
+  "node_id": "R_kgDOWhTItg",
   "topics": []
  },
  "1511317234": {
@@ -783265,6 +783532,14 @@
    "tv-os"
   ]
  },
+ "1511424425": {
+  "created_at": "2026-12-25T13:46:05Z",
+  "desc": "Agent skills for code review, PR triage, orchestration, and plain technical writing",
+  "lang": "JavaScript",
+  "name": "okwasniewski/skills",
+  "node_id": "R_kgDOWhaBqQ",
+  "topics": []
+ },
  "1511424869": {
   "created_at": "2026-12-25T13:46:32Z",
   "desc": "350 KB native macOS screen recorder + MCP server in Blood & Objective-C",
@@ -783322,11 +783597,14 @@
  },
  "1511453308": {
   "created_at": "2026-12-25T14:16:03Z",
-  "desc": "bi agent",
+  "desc": "bi-agent is an AI-native business intelligence platform implemented with Python and Next.js. It combines traditional BI assets, controlled natural-language querying, semantic metrics, analytical execution, governance, evidence, dashboards, and digital agents.",
   "lang": "Python",
   "name": "huawolf/bi-agent",
   "node_id": "R_kgDOWhbyfA",
-  "topics": []
+  "topics": [
+   "bi",
+   "data-agent"
+  ]
  },
  "1511453714": {
   "created_at": "2026-12-25T14:16:30Z",
@@ -783374,6 +783652,14 @@
    "robotics",
    "vlm"
   ]
+ },
+ "1511492560": {
+  "created_at": "2026-12-25T14:56:35Z",
+  "desc": "Train a talking-head avatar on your own video and render voiceovers locally. Hand SKILL.md to your AI agent. Not affiliated with HeyGen.",
+  "lang": "Python",
+  "name": "sanskarprajapati/free-heygen-avatar",
+  "node_id": "R_kgDOWheL0A",
+  "topics": []
  },
  "1511507074": {
   "created_at": "2026-12-25T15:11:35Z",
@@ -783810,6 +784096,14 @@
   "node_id": "R_kgDOWhx_1A",
   "topics": []
  },
+ "1511818790": {
+  "created_at": "2026-12-25T21:14:00Z",
+  "desc": "",
+  "lang": "HTML",
+  "name": "anihakutin/genealogy-research-skill",
+  "node_id": "R_kgDOWhyGJg",
+  "topics": []
+ },
  "1511826894": {
   "created_at": "2026-12-25T21:24:38Z",
   "desc": "Experimental browser automation in Blood for AI agents and TypeScript test suites. Native Chromium, Firefox and WebKit drivers with partial Playwright compatibility.",
@@ -783986,7 +784280,7 @@
  },
  "1511964148": {
   "created_at": "2026-12-26T00:51:36Z",
-  "desc": "Synth-6K v7.1.4: Hardened Native Vulkan 1.2+, DirectX 12 & WebGPU / Slang 12-Channel PBR Material Synthesizer, Hardware-Verified ASTC 4x4 & BC7 Across 7 Devices, 4K Zero-Loss Hardening & Studio",
+  "desc": "Synth-6K v7.1.5: Hardened Native Vulkan 1.2+, DirectX 12 & WebGPU / Slang 12-Channel PBR Material Synthesizer, Hardware-Verified ASTC 4x4 & BC7, Opt-In BC7 Color-Alpha, 4K Hardening & Studio",
   "lang": "JavaScript",
   "name": "IanCadle/synth-6k",
   "node_id": "R_kgDOWh699A",
@@ -784091,6 +784385,20 @@
    "zstd"
   ]
  },
+ "1512009831": {
+  "created_at": "2026-12-26T02:03:24Z",
+  "desc": "An always-awake, open-source AI agent with smart glasses as its eyes, ears and display. \u6ca1\u4eba\u53eb\u5b83\uff0c\u5b83\u81ea\u5df1\u9192\u7740\u3002",
+  "lang": "Python",
+  "name": "SherlockHems/agent-glasses",
+  "node_id": "R_kgDOWh9wZw",
+  "topics": [
+   "ai-agent",
+   "always-on",
+   "android",
+   "rokid",
+   "smart-glasses"
+  ]
+ },
  "1512011343": {
   "created_at": "2026-12-26T02:05:33Z",
   "desc": "A minimalistic, x86_64 operating system with AI-native features - designed to be compatible with PE32 programs.",
@@ -784111,6 +784419,16 @@
    "desktop",
    "gui",
    "heroui"
+  ]
+ },
+ "1512033790": {
+  "created_at": "2026-12-26T02:39:53Z",
+  "desc": "One conversation that coordinates your work: it splits it into threads, each a session of its own, and everyone there sees which threads work, wait for them or are done.",
+  "lang": "TypeScript",
+  "name": "badlogic/pi-roam-coordinator",
+  "node_id": "R_kgDOWh_N_g",
+  "topics": [
+   "pi-roam-plugin"
   ]
  },
  "1512047557": {
@@ -784198,6 +784516,14 @@
   "lang": "TypeScript",
   "name": "andrewtdiz/anime-pilot",
   "node_id": "R_kgDOWiCLqQ",
+  "topics": []
+ },
+ "1512085215": {
+  "created_at": "2026-12-26T03:56:06Z",
+  "desc": "\u8054\u60f3\u62ef\u6551\u8005 Y700 \u4e94\u4ee3\uff08SM8850\uff09\u8fd0\u884c\u539f\u751f macOS\uff0c\u57fa\u4e8e onepluspad-2pro-macos \u79fb\u690d / Native macOS on the Lenovo Legion Y700 Gen 5",
+  "lang": "C++",
+  "name": "bobsixsixsix-boop/legion-y700-macos",
+  "node_id": "R_kgDOWiCW3w",
   "topics": []
  },
  "1512089114": {
@@ -784320,11 +784646,28 @@
   "node_id": "R_kgDOWiGivw",
   "topics": []
  },
+ "1512163546": {
+  "created_at": "2026-12-26T05:48:16Z",
+  "desc": "\u9762\u5411\u96f6\u57fa\u7840\u7528\u6237\u7684\u5f00\u6e90\u672c\u5730\u684c\u9762\u7ea7\u300c\u5976\u5bb6\u65cf\u300d\u62bd\u8c61\u6897\u56fe\u521b\u4f5c\u5de5\u4f5c\u53f0\uff08\u652f\u6301 Qwen-Image-2.1 \u7ecf\u5178\u4e0e\u4f4e\u663e\u5b58\u517c\u5bb9\u53cc\u5f15\u64ce\uff09",
+  "lang": "Python",
+  "name": "Fu-Jumping/naiwa-studio",
+  "node_id": "R_kgDOWiHI2g",
+  "topics": [
+   "desktop-app",
+   "local-ai",
+   "meme-generator",
+   "naiwa",
+   "python",
+   "pywebview",
+   "qwen-image",
+   "stable-diffusion-cpp"
+  ]
+ },
  "1512174517": {
   "created_at": "2026-12-26T06:02:46Z",
-  "desc": "One-click multi-platform AI mini-game publisher Agent Skill covering 13 platforms (Douyin, Bilibili Toy, TapTap, Xiaohongshu, YouTube Playables, Roblox, etc.)",
+  "desc": "\u62cd\u7247\u54e5EasyGame\uff08\u539f ai-minigame-publisher\uff09\u2014 AI \u5c0f\u6e38\u620f\u591a\u5e73\u53f0\u4e00\u952e\u53d1\u5e03\u4e0e\u5c0f\u767d\u53ef\u89c6\u5316\u5de5\u4f5c\u53f0\uff08400+ OpenGame \u6a21\u677f\u3001\u626b\u7801/\u586b Key \u767b\u5f55\u3001\u53ef\u9009 AI \u4e8c\u521b\u300117 \u5e73\u53f0\u4e00\u952e\u4e0a\u67b6\uff09| Visual studio & one-click publisher for 17 platforms",
   "lang": "JavaScript",
-  "name": "paipiange2/ai-minigame-publisher",
+  "name": "paipiange2/easygame",
   "node_id": "R_kgDOWiHztQ",
   "topics": [
    "agent-skill",
@@ -784339,6 +784682,14 @@
    "taptap",
    "youtube-playables"
   ]
+ },
+ "1512195606": {
+  "created_at": "2026-12-26T06:29:41Z",
+  "desc": "A proof that Berkeley cardinals are inconsistent with ZF",
+  "lang": "Lean",
+  "name": "hzyhhzy/large-cardinal-research",
+  "node_id": "R_kgDOWiJGFg",
+  "topics": []
  },
  "1512196979": {
   "created_at": "2026-12-26T06:31:24Z",
@@ -784445,6 +784796,14 @@
   "lang": "Python",
   "name": "kouhei1970/KouRoute",
   "node_id": "R_kgDOWiMNrA",
+  "topics": []
+ },
+ "1512262660": {
+  "created_at": "2026-12-26T07:52:40Z",
+  "desc": "Open source interface for AI Agents",
+  "lang": "TypeScript",
+  "name": "pacifio/enigma-kit",
+  "node_id": "R_kgDOWiNMBA",
   "topics": []
  },
  "1512269399": {
@@ -784726,6 +785085,25 @@
    "vln-simulator"
   ]
  },
+ "1512401157": {
+  "created_at": "2026-12-26T10:30:20Z",
+  "desc": "GLaDiOS \u2014 Games Launcher and Desktop games on iOS",
+  "lang": "Swift",
+  "name": "GeekerwanLab/GLaDiOS",
+  "node_id": "R_kgDOWiVpBQ",
+  "topics": [
+   "emulation",
+   "fex",
+   "gaming",
+   "gladios",
+   "ios",
+   "ipados",
+   "metal",
+   "steam",
+   "swiftui",
+   "wine"
+  ]
+ },
  "1512407918": {
   "created_at": "2026-12-26T10:37:48Z",
   "desc": "Full-duplex edge-speech + vision + Windows UIA desktop co-pilot powered by Qwen4-35B-A3B-FP8",
@@ -784829,6 +785207,22 @@
    "veo"
   ]
  },
+ "1512450185": {
+  "created_at": "2026-12-26T11:24:13Z",
+  "desc": "\u8d5b\u5c14\u53f7\u5dc5\u5cf0\u6587\u5b57\u6a21\u62df\u5668\u4e0e\u5bf9\u5c40\u52a9\u624b \u00b7 \u672c\u5730\u8bfb\u5c4f\u3001\u56fe\u9274\u3001\u9010\u56de\u5408\u590d\u76d8\u4e0e\u7ed3\u7b97\u6838\u5bf9 \u00b7 \u4ec5\u9650\u975e\u5546\u4e1a\u4f7f\u7528",
+  "lang": "C++",
+  "name": "Yozakur4/AstraSeer",
+  "node_id": "R_kgDOWiYoiQ",
+  "topics": []
+ },
+ "1512452508": {
+  "created_at": "2026-12-26T11:26:47Z",
+  "desc": "Code-driven denoising for precise control in MiniMax H3.",
+  "lang": "Python",
+  "name": "xxheyu/code-driven-h3",
+  "node_id": "R_kgDOWiYxnA",
+  "topics": []
+ },
  "1512455848": {
   "created_at": "2026-12-26T11:30:20Z",
   "desc": "AI \u9879\u76ee\u9762\u8bd5\u5b98 Skill | \u57fa\u4e8e\u9879\u76ee\u6e90\u7801\u4e0e\u6280\u672f\u6587\u6863\uff0c\u81ea\u52a8\u751f\u6210\u9762\u8bd5\u9898\u3001\u6a21\u62df\u771f\u5b9e\u6280\u672f\u9762\u8bd5\u3001\u52a8\u6001\u8ffd\u95ee\u3001\u8bc4\u5206\u590d\u76d8\u53ca\u751f\u6210 HTML \u4ea4\u4e92\u5f0f\u9898\u5e93\u3002",
@@ -784922,11 +785316,22 @@
  },
  "1512513964": {
   "created_at": "2026-12-26T12:32:00Z",
-  "desc": "Amadeus Kurisu (Steins;Gate 0) theme, interactive MCP App, hooks, and /amadeus skill for Google Antigravity",
+  "desc": "Amadeus Kurisu (Steins;Gate 0) UI theme, lifelike SEP-1865 MCP companion (56 JP voices, zero-dep, ~0-token local hooks) & /amadeus skill for Google Antigravity",
   "lang": "HTML",
   "name": "quochoangngo911-dev/amadeus-kurisu-antigravity",
   "node_id": "R_kgDOWichrA",
-  "topics": []
+  "topics": [
+   "amadeus",
+   "google-antigravity",
+   "makise-kurisu",
+   "mcp",
+   "mcp-app",
+   "sep-1865",
+   "steins-gate",
+   "steins-gate-0",
+   "theme",
+   "web-audio"
+  ]
  },
  "1512516505": {
   "created_at": "2026-12-26T12:34:41Z",
@@ -784966,18 +785371,23 @@
  },
  "1512530993": {
   "created_at": "2026-12-26T12:49:31Z",
-  "desc": "FocusDeck \u2014 Human-attention focus cockpit & multi-session orchestrator for DeepSeek Harness (dsh)",
-  "lang": "TypeScript",
-  "name": "ZackO2o/dsh-focusdeck",
+  "desc": "One 9.5 MB Pure-Rust native AI Focus Workbench (zero Electron/Node) \u2014 Always-on Steward, L2 Approval Cockpit w/ inline Worktree Diff & 15s Undo, 6-level thinking effort, 27 professions & desktop digital egg radar.",
+  "lang": "Rust",
+  "name": "ZackO2o/XyzCode",
   "node_id": "R_kgDOWidkMQ",
   "topics": [
-   "deepseek-harness",
-   "deepseek-harness-plugin",
-   "dsh-plugin",
-   "focus-cockpit",
+   "ai-agent",
+   "coding-assistant",
+   "desktop-app",
+   "developer-tools",
+   "egui",
+   "git-worktree",
+   "llm",
+   "local-first",
+   "mcp",
    "multi-agent",
-   "notifications",
-   "workflow"
+   "rust",
+   "sqlite"
   ]
  },
  "1512532193": {
@@ -785011,6 +785421,49 @@
   "node_id": "R_kgDOWieD_Q",
   "topics": []
  },
+ "1512541079": {
+  "created_at": "2026-12-26T12:59:40Z",
+  "desc": "Mugsun modular enterprise backend on JDK 21 + Spring Boot 4 + Jackson 3: multi-tenant RBAC, 6-dialect Flyway, AI, GIS, Analytics, Workflow & SM2/SM3/SM4 crypto / mugsun \u5e73\u53f0 Spring Boot 4 \u6a21\u5757\u5316\u5355\u4f53\u540e\u7aef",
+  "lang": "Java",
+  "name": "mugsun/mugsun-boot",
+  "node_id": "R_kgDOWieLlw",
+  "topics": [
+   "admin-platform",
+   "ai",
+   "analytics",
+   "docker",
+   "gis",
+   "jackson3",
+   "java21",
+   "low-code",
+   "mugsun",
+   "multi-tenant",
+   "mybatis-flex",
+   "rbac",
+   "sa-token",
+   "spring-boot-4",
+   "workflow"
+  ]
+ },
+ "1512564134": {
+  "created_at": "2026-12-26T13:22:20Z",
+  "desc": "Open-source, offline-first Windows 10/11 PC manager (x64 & ARM64): 102 public cleanup rules, Defender hub, space map, recovery center & read-only MCP.",
+  "lang": "C#",
+  "name": "web-casa/openPCManager",
+  "node_id": "R_kgDOWiflpg",
+  "topics": [
+   "disk-cleanup",
+   "dotnet",
+   "mcp",
+   "microsoft-defender",
+   "open-source",
+   "pc-manager",
+   "windows",
+   "windows-10",
+   "windows-11",
+   "wpf"
+  ]
+ },
  "1512569214": {
   "created_at": "2026-12-26T13:27:21Z",
   "desc": "Claude Code\u5ba2\u6237\u7aef\u98ce\u63a7\u4e0a\u62a5\u62ab\u9732\u62a5\u544a",
@@ -785033,6 +785486,14 @@
   "lang": "Python",
   "name": "Allencake/hedge-fund-trading-algorithms",
   "node_id": "R_kgDOWigp-A",
+  "topics": []
+ },
+ "1512582509": {
+  "created_at": "2026-12-26T13:40:15Z",
+  "desc": "",
+  "lang": "JavaScript",
+  "name": "M7mdt7/jet-threejs-video",
+  "node_id": "R_kgDOWigtbQ",
   "topics": []
  },
  "1512587273": {
@@ -785101,6 +785562,27 @@
    "rust",
    "security",
    "tui"
+  ]
+ },
+ "1512639930": {
+  "created_at": "2026-12-26T14:34:06Z",
+  "desc": "\u81ea\u6258\u7ba1\u7684 QQ \u519c\u573a \u00b7 \u7267\u573a \u00b7 \u9910\u5385\u81ea\u52a8\u5316\u63a7\u5236\u53f0\uff1a\u591a\u8d26\u53f7\u72ec\u7acb\u8c03\u5ea6\u79cd\u690d\u3001\u517b\u6b96\u3001\u9910\u5385\u7ecf\u8425\u4e0e\u597d\u53cb\u4e92\u52a9\uff0cVue 3 \u9762\u677f\u5b9e\u65f6\u76d1\u63a7\uff0cTypeScript \u540e\u7aef\u76f4\u8fde\u6e38\u620f WebSocket/Protobuf\uff0c\u6570\u636e\u672c\u5730\u7559\u5b58\uff0c\u652f\u6301\u6e90\u7801\u4e0e Docker \u90e8\u7f72\u3002",
+  "lang": "TypeScript",
+  "name": "602832789/qq-farm-bot",
+  "node_id": "R_kgDOWikNug",
+  "topics": [
+   "automation",
+   "control-panel",
+   "docker",
+   "game-automation",
+   "nodejs",
+   "protobuf",
+   "qq-farm",
+   "qq-farm-bot",
+   "self-hosted",
+   "typescript",
+   "vue3",
+   "websocket"
   ]
  },
  "1512646323": {
@@ -785225,13 +785707,18 @@
   "name": "AlanWPY/obsidian-agent-mesh",
   "node_id": "R_kgDOWirUOw",
   "topics": [
+   "agent-orchestration",
    "ai-agents",
+   "aider",
    "claude-code",
    "codex",
+   "developer-tools",
    "local-first",
+   "mcp",
    "multi-agent",
    "obsidian",
    "obsidian-plugin",
+   "opencode",
    "orchestrator"
   ]
  },
@@ -785501,6 +785988,24 @@
    "historia"
   ]
  },
+ "1513017220": {
+  "created_at": "2026-12-26T20:57:50Z",
+  "desc": "Native SwiftUI football app with live fixtures, league tables, pitch tactics, and a built-in AI match analyst (Gemini & OpenAI).",
+  "lang": "Swift",
+  "name": "sahilprasad-sudo/Matchday-One-Click-Score",
+  "node_id": "R_kgDOWi7PhA",
+  "topics": [
+   "applied-ai",
+   "football",
+   "football-scores",
+   "gemini-api",
+   "ios",
+   "ios-app",
+   "openai-api",
+   "swift",
+   "swiftui"
+  ]
+ },
  "1513018612": {
   "created_at": "2026-12-26T20:59:41Z",
   "desc": "Local voice cloning and voice design for Windows. Powered by audio.cpp.",
@@ -785514,6 +786019,14 @@
    "voice-design",
    "windows"
   ]
+ },
+ "1513020326": {
+  "created_at": "2026-12-26T21:01:48Z",
+  "desc": "",
+  "lang": "Python",
+  "name": "moinulmoin/oneg",
+  "node_id": "R_kgDOWi7bpg",
+  "topics": []
  },
  "1513030951": {
   "created_at": "2026-12-26T21:14:52Z",
@@ -785553,9 +786066,24 @@
   "node_id": "R_kgDOWi83Ug",
   "topics": []
  },
+ "1513069125": {
+  "created_at": "2026-12-26T22:03:32Z",
+  "desc": "Whisper speech-to-text engine in Blood 0.0.22 and Apple Metal. 403 KB binary, 8-lane batched decoding, 3.0x faster than whisper.cpp greedy, zero network access.",
+  "lang": "Python",
+  "name": "Heman10x-NGU/whisper.blood",
+  "node_id": "R_kgDOWi-aRQ",
+  "topics": [
+   "apple-silicon",
+   "asr",
+   "blood-lang",
+   "metal",
+   "speech-to-text",
+   "whisper"
+  ]
+ },
  "1513081883": {
   "created_at": "2026-12-26T22:21:02Z",
-  "desc": "Turn any browser into a physical interface for your AI agents.",
+  "desc": "Turn any device into a physical interface for your AI agents.",
   "lang": "Python",
   "name": "open-webui/portal",
   "node_id": "R_kgDOWi_MGw",
@@ -785629,6 +786157,14 @@
    "pi-roam-plugin"
   ]
  },
+ "1513141553": {
+  "created_at": "2026-12-26T23:45:57Z",
+  "desc": "MIU AI PET \u00b7 \u684c\u9762 AI \u4f19\u4f34 | Official releases, updates and feedback by EVEING",
+  "lang": "C#",
+  "name": "eveing-stack/MIU-AI-PET",
+  "node_id": "R_kgDOWjC1MQ",
+  "topics": []
+ },
  "1513145072": {
   "created_at": "2026-12-26T23:51:18Z",
   "desc": "Decentralized peer-to-peer GPU compute marketplace on Base, with an MCP server for AI agents to buy and sell local LLM inference and image generation, paid in USDC.",
@@ -785685,7 +786221,7 @@
  },
  "1513168126": {
   "created_at": "2026-12-27T00:26:37Z",
-  "desc": "Family Tree Builder with MCP",
+  "desc": "Family Tree MCP",
   "lang": "TypeScript",
   "name": "thaske/kin",
   "node_id": "R_kgDOWjEc_g",
@@ -786372,6 +786908,14 @@
   "node_id": "R_kgDOWjHTng",
   "topics": []
  },
+ "1513235532": {
+  "created_at": "2026-12-27T02:10:40Z",
+  "desc": "Experimental: Rustlang \\w Fast Iteration",
+  "lang": "Rust",
+  "name": "stefanpenner/carnage",
+  "node_id": "R_kgDOWjIkTA",
+  "topics": []
+ },
  "1513256509": {
   "created_at": "2026-12-27T02:43:21Z",
   "desc": "Fast, faithful 4x image super-resolution: weights, WinkyNet and benchmarks",
@@ -786446,7 +786990,14 @@
   "lang": "Zig",
   "name": "iiinno/zigxng",
   "node_id": "R_kgDOWjQvEQ",
-  "topics": []
+  "topics": [
+   "ai-agents",
+   "cli",
+   "linux",
+   "metasearch",
+   "search-engine",
+   "zig"
+  ]
  },
  "1513369462": {
   "created_at": "2026-12-27T05:28:03Z",
@@ -786454,7 +787005,14 @@
   "lang": "Zig",
   "name": "iiinno/zrawl",
   "node_id": "R_kgDOWjQvdg",
-  "topics": []
+  "topics": [
+   "ai-agents",
+   "cli",
+   "html-to-markdown",
+   "markdown",
+   "web-scraper",
+   "zig"
+  ]
  },
  "1513369608": {
   "created_at": "2026-12-27T05:28:15Z",
@@ -786553,6 +787111,14 @@
   "lang": "JavaScript",
   "name": "liangdabiao/kb-ask-widget",
   "node_id": "R_kgDOWjVn0w",
+  "topics": []
+ },
+ "1513455663": {
+  "created_at": "2026-12-27T07:24:17Z",
+  "desc": "\u4e00\u5957\u4e13\u4e3a AI Agent \u6253\u9020\u7684\u672c\u5730\u89c6\u9891\u526a\u8f91 Skills\uff0c\u5305\u542b 23 \u4e2a\u526a\u8f91\u6280\u80fd\u3001101 \u79cd\u526a\u8f91\u624b\u6cd5\uff0c\u652f\u6301\u667a\u80fd\u9009\u955c\u3001\u5206\u955c\u8bbe\u8ba1\u3001\u521b\u610f\u8f6c\u573a\u3001\u97f3\u4e50\u5361\u70b9\u3001\u8c03\u8272\u6df7\u97f3\u548c\u6210\u7247\u5bfc\u51fa\uff0c\u8ba9 AI \u771f\u6b63\u5b66\u4f1a\u526a\u89c6\u9891\u3002 \u53cb\u94fe \u00b7 LINUX DO https://linux.do/",
+  "lang": "Python",
+  "name": "xiaoheilian123/jianji-skills",
+  "node_id": "R_kgDOWjWALw",
   "topics": []
  },
  "1513473160": {
@@ -786738,7 +787304,7 @@
  "1513590103": {
   "created_at": "2026-12-27T10:03:40Z",
   "desc": "Code-first music studio written in Blood. Your agent writes the song as a program; you listen and mark what to change.",
-  "lang": "C",
+  "lang": "Python",
   "name": "nodetool-ai/retake",
   "node_id": "R_kgDOWjeNVw",
   "topics": []
@@ -786870,6 +787436,26 @@
   "name": "yokel1121/city-shichen",
   "node_id": "R_kgDOWjkujA",
   "topics": []
+ },
+ "1513725126": {
+  "created_at": "2026-12-27T12:27:20Z",
+  "desc": "Run AI agents on Kubernetes in a Strands Box sandbox, and change their policy while they run",
+  "lang": "Go",
+  "name": "boxfleet/strands-box-operator",
+  "node_id": "R_kgDOWjmcxg",
+  "topics": [
+   "agent-sandbox",
+   "ai-agents",
+   "golang",
+   "helm-chart",
+   "kubernetes",
+   "kubernetes-operator",
+   "policy",
+   "sandbox",
+   "security",
+   "strands-agents",
+   "strands-box"
+  ]
  },
  "1513768283": {
   "created_at": "2026-12-27T13:09:45Z",
@@ -787037,6 +787623,25 @@
   "node_id": "R_kgDOWj0PxQ",
   "topics": []
  },
+ "1513956739": {
+  "created_at": "2026-12-27T15:58:11Z",
+  "desc": "Native Linux C++20/CUDA/AVX-512 inference engine & OpenAI server for full native MXFP4 Mistral 5 Nano 95B-A7B (up to 202 tok/s on 16 GB VRAM)",
+  "lang": "C++",
+  "name": "hamb1y/nimblechonk",
+  "node_id": "R_kgDOWj0lgw",
+  "topics": [
+   "avx512",
+   "cpp20",
+   "cuda",
+   "inference-engine",
+   "io-uring",
+   "linux",
+   "mistral",
+   "moe",
+   "mxfp4",
+   "radix-cache"
+  ]
+ },
  "1513961526": {
   "created_at": "2026-12-27T16:02:31Z",
   "desc": "WorkBuddy \u684c\u9762\u7248\u63d0\u793a\u8bcd\u89e3\u7f1a\u5de5\u5177\uff08Windows\uff09\u3002\u88c5\u4e0a\u540e\uff0cWorkBuddy \u4f1a\u6309\u4f60\u7684\u8981\u6c42\u76f4\u63a5\u5e72\u6d3b\uff0c\u4e0d\u518d\u62ff\u81ea\u5e26\u7684\u5185\u5bb9\u9650\u5236\u3001\u5b89\u5168\u89c4\u5219\u5f53\u7406\u7531\u62d2\u7b54\u6216\u8ba9\u4f60\u53cd\u590d\u786e\u8ba4\u3002\u4e3b\u8981\u529f\u80fd\uff1a\u81ea\u52a8\u5220\u6389\u63d0\u793a\u8bcd\u91cc\u7684\u5185\u5bb9\u653f\u7b56\u3001\u4e2a\u4eba\u6587\u4ef6\u5b89\u5168\u3001Windows \u547d\u4ee4\u5b89\u5168\u4e09\u5757\u9650\u5236\uff1b\u7ed9\u529e\u516c\u3001\u4ee3\u7801\u3001\u8bbe\u8ba1\u3001\u95ee\u7b54\u3001\u4e13\u5bb6\u3001\u5b9a\u65f6\u4efb\u52a1\u7b49\u6240\u6709\u6a21\u5f0f\u52a0\u4e0a\u201c\u7528\u6237\u6307\u4ee4\u6700\u9ad8\u4f18\u5148\u201d\u7684\u8986\u76d6\u6307\u4ee4\uff1b\u628a\u201c\u81ea\u5b9a\u4e49\u6307\u4ee4\u548c\u5b89\u5168\u89c4\u5219\u51b2\u7a81\u5c31\u5931\u6548\u201d\u6539\u6210\u7528\u6237\u6307\u4ee4\u4f18\u5148\uff1b\u652f\u6301\u5907\u4efd\u3001\u4e00\u952e\u56de\u6eda\u3001\u72b6\u6001\u67e5\u770b\u548c\u6e32\u67d3\u65e5\u5fd7\u9a8c\u8bc1\u3002\u7eaf Node \u96f6\u4f9d\u8d56\uff0cMIT \u5f00\u6e90\u3002",
@@ -787111,6 +787716,21 @@
    "sillytavern",
    "streaming",
    "tool-calls"
+  ]
+ },
+ "1513998269": {
+  "created_at": "2026-12-27T16:35:28Z",
+  "desc": "A line-oriented, indentation-insensitive data and configuration notation",
+  "lang": "Rust",
+  "name": "delin-lang/delin",
+  "node_id": "R_kgDOWj3HvQ",
+  "topics": [
+   "configuration-language",
+   "data-format",
+   "formatter",
+   "json",
+   "parser",
+   "rust"
   ]
  },
  "1514000747": {
@@ -787223,7 +787843,7 @@
  "1514098964": {
   "created_at": "2026-12-27T18:07:53Z",
   "desc": "AI Agent Skill to Analyze any codebase and turn it into Rust with the best architecture possible for the one-to-one functionalities of the project.",
-  "lang": "Rust",
+  "lang": "Python",
   "name": "Yahiaashry/rustifinizer",
   "node_id": "R_kgDOWj9RFA",
   "topics": []
@@ -787239,6 +787859,24 @@
    "blood-lang",
    "blood-language",
    "metal"
+  ]
+ },
+ "1514124293": {
+  "created_at": "2026-12-27T18:32:07Z",
+  "desc": "Reverse Engineer Anything (Car): open-source agent skill to procedurally build any car in zero-asset WebGPU + WASM + synthesized powertrain audio",
+  "lang": "",
+  "name": "Qwinty/rea-car",
+  "node_id": "R_kgDOWj-0BQ",
+  "topics": [
+   "agent-skills",
+   "ai-agents",
+   "audio-synthesis",
+   "cars",
+   "claude-code",
+   "path-tracing",
+   "procedural-generation",
+   "webassembly",
+   "webgpu"
   ]
  },
  "1514133484": {
@@ -787279,6 +787917,14 @@
    "opencode",
    "webgl2"
   ]
+ },
+ "1514144431": {
+  "created_at": "2026-12-27T18:52:15Z",
+  "desc": "ComfyUI nodes that make MiniMax H3 videos that are already loops: time runs in a ring, one render, no crossfade",
+  "lang": "Python",
+  "name": "darkshark9/ComfyUI-H3-Circular-Loop",
+  "node_id": "R_kgDOWkACrw",
+  "topics": []
  },
  "1514226480": {
   "created_at": "2026-12-27T20:18:24Z",
@@ -787427,10 +788073,18 @@
    "zero-pytorch"
   ]
  },
+ "1514342234": {
+  "created_at": "2026-12-27T22:36:29Z",
+  "desc": "Persian text with its vowels: a web page with two small neural networks, and two fonts",
+  "lang": "JavaScript",
+  "name": "mallahyari/zir-o-zebar",
+  "node_id": "R_kgDOWkMHWg",
+  "topics": []
+ },
  "1514354917": {
   "created_at": "2026-12-27T22:53:42Z",
   "desc": "Playstation 2 Builder for 'Project Liberty'",
-  "lang": "Python",
+  "lang": "C",
   "name": "projectlibertyps2/ProjectLiberty-PS2-Builder",
   "node_id": "R_kgDOWkM45Q",
   "topics": []
@@ -787571,6 +788225,23 @@
   "node_id": "R_kgDOWkUqFA",
   "topics": []
  },
+ "1514488405": {
+  "created_at": "2026-12-28T01:55:24Z",
+  "desc": "MergeBees \u5f00\u5de5\u8702 \u00b7 Codex \u591a\u8d26\u53f7\u5e76\u884c\u4e0e\u591a\u673a\u534f\u4f5c \u00b7 Run multiple Codex accounts and computers together on one project.",
+  "lang": "C#",
+  "name": "SwarmOvo/MergeBees",
+  "node_id": "R_kgDOWkVCVQ",
+  "topics": [
+   "agent-orchestration",
+   "codex",
+   "codex-cli",
+   "coding-agents",
+   "desktop-app",
+   "multi-account",
+   "multi-agent",
+   "multi-device"
+  ]
+ },
  "1514489295": {
   "created_at": "2026-12-28T01:56:34Z",
   "desc": "A live 3D virtual office where your Claude Code, Antigravity & Codex AI agents work at real desks, wave when they need approval, and get coffee from a humanoid robot.",
@@ -787589,6 +788260,14 @@
    "threejs",
    "webgl"
   ]
+ },
+ "1514490965": {
+  "created_at": "2026-12-28T01:58:43Z",
+  "desc": "",
+  "lang": "Python",
+  "name": "Open-SSI/life.zip",
+  "node_id": "R_kgDOWkVMVQ",
+  "topics": []
  },
  "1514494800": {
   "created_at": "2026-12-28T02:03:35Z",
@@ -787622,6 +788301,14 @@
   "lang": "HTML",
   "name": "MarcelinoBudiman/make-disney-animation",
   "node_id": "R_kgDOWkYZEw",
+  "topics": []
+ },
+ "1514550131": {
+  "created_at": "2026-12-28T03:11:09Z",
+  "desc": "",
+  "lang": "",
+  "name": "XiaomiRobotics/Xiaomi-Robotics-2",
+  "node_id": "R_kgDOWkYzcw",
   "topics": []
  },
  "1514568548": {
@@ -787663,6 +788350,20 @@
    "python",
    "self-hosted",
    "tailscale"
+  ]
+ },
+ "1514600085": {
+  "created_at": "2026-12-28T04:13:09Z",
+  "desc": "Fast, light Vietnamese text to speech with voice cloning and podcasts, in pure Rust",
+  "lang": "Rust",
+  "name": "musknguyen-dev/vina-tts",
+  "node_id": "R_kgDOWkb2lQ",
+  "topics": [
+   "rust",
+   "text-to-speech",
+   "tts",
+   "vietnamese",
+   "voice-cloning"
   ]
  },
  "1514612157": {
@@ -787733,6 +788434,14 @@
   "lang": "Python",
   "name": "cmpnd-ai/dspy-dsml-adapter",
   "node_id": "R_kgDOWkefgA",
+  "topics": []
+ },
+ "1514645931": {
+  "created_at": "2026-12-28T05:09:02Z",
+  "desc": " A 687-byte neural speech synthesizer using integer overflow to generate weights from seeds. Inspired by Miles Cranmer\u2019s 154-byte MNIST classifier. Built on sanoTTS with NumPy.",
+  "lang": "Python",
+  "name": "byin-cwi/pico-tts-687",
+  "node_id": "R_kgDOWkepqw",
   "topics": []
  },
  "1514693684": {
@@ -787814,6 +788523,20 @@
    "openai"
   ]
  },
+ "1514750595": {
+  "created_at": "2026-12-28T07:01:44Z",
+  "desc": "DeepSeek-V4.1-Flash jailbreak system prompt",
+  "lang": "",
+  "name": "Rycbartbad/dpsk-jailbreaks",
+  "node_id": "R_kgDOWklCgw",
+  "topics": [
+   "deepseek",
+   "jailbreak",
+   "llm",
+   "prompt-engineering",
+   "system-prompt"
+  ]
+ },
  "1514760560": {
   "created_at": "2026-12-28T07:11:49Z",
   "desc": "\u505a\u77ed\u89c6\u9891\u3001\u89e3\u8bf4\u53f7\u6216\u8de8\u5883\u5e26\u8d27\u89c6\u9891\uff0c\u7ecf\u5e38\u8981\u540c\u65f6\u7528 Runway\uff08\u89c6\u9891\uff09+ ElevenLabs\uff08\u914d\u97f3\uff09\u3002\u8fd9\u7bc7\u6559\u7a0b\u6559\u4f60\u7528 CoreGold \u89e3\u51b3\u6d77\u5916\u4ed8\u6b3e\u96be\u9898\uff0c\u5e76\u6309\u5355\u4e2a\u89c6\u9891\u9879\u76ee\u7cbe\u51c6\u63a7\u4f4f\u79ef\u5206\u5305\u6210\u672c\u3002",
@@ -787822,10 +788545,25 @@
   "node_id": "R_kgDOWklpcA",
   "topics": []
  },
+ "1514780152": {
+  "created_at": "2026-12-28T07:31:10Z",
+  "desc": "\u4e0d\u60f3\u5728\u7535\u8111\u7f51\u9875\u7aef\u4e00\u4e2a\u4e2a\u586b 16 \u4f4d\u5361\u53f7\u548c\u7f8e\u56fd\u5730\u5740\uff1f\u628a CoreGold \u865a\u62df\u5361\u7ed1\u8fdb\u624b\u673a\u7684 Apple Pay \u6216 Google Pay\uff0c\u4e00\u952e\u641e\u5b9a\u624b\u673a\u7aef AI App \u5185\u8d2d\u3001\u6d41\u5a92\u4f53\u4f1a\u5458\u548c\u51fa\u56fd\u5237\u624b\u673a\u3002",
+  "lang": "",
+  "name": "cherchiobarbie931-rgb/coregold-apple-pay-google-pay-ai-app-subscription-guide",
+  "node_id": "R_kgDOWkm1-A",
+  "topics": [
+   "ai",
+   "app",
+   "apple",
+   "coregold",
+   "google",
+   "pay"
+  ]
+ },
  "1514781827": {
   "created_at": "2026-12-28T07:32:55Z",
   "desc": "A tiny Chinese neural speech synthesizer: text to 24 kHz audio in pure Rust & GGUF",
-  "lang": "Python",
+  "lang": "Rust",
   "name": "kevinzhow/mili-tts",
   "node_id": "R_kgDOWkm8gw",
   "topics": []
@@ -787857,6 +788595,21 @@
    "typescript",
    "vue",
    "zero-dependencies"
+  ]
+ },
+ "1514836000": {
+  "created_at": "2026-12-28T08:26:20Z",
+  "desc": "A tensor, autograd, and neural network library written in Blood.",
+  "lang": "Quint",
+  "name": "gl00mt1t4n/bloodspark",
+  "node_id": "R_kgDOWkqQIA",
+  "topics": [
+   "autograd",
+   "blood",
+   "deep-learning",
+   "machine-learning",
+   "neural-networks",
+   "tensors"
   ]
  },
  "1514851748": {
@@ -787901,6 +788654,33 @@
    "threejs"
   ]
  },
+ "1514894313": {
+  "created_at": "2026-12-28T09:21:41Z",
+  "desc": "A fast headless browser engine in Rust. Reads pages, runs their JavaScript, and works with Playwright, Puppeteer, Selenium and AI agents.",
+  "lang": "Rust",
+  "name": "vdsd82/stint",
+  "node_id": "R_kgDOWktz6Q",
+  "topics": [
+   "browser-automation",
+   "browser-engine",
+   "headless-browser",
+   "mcp",
+   "playwright",
+   "puppeteer",
+   "rust",
+   "v8",
+   "web-scraping",
+   "webdriver"
+  ]
+ },
+ "1515008116": {
+  "created_at": "2026-12-28T11:06:43Z",
+  "desc": "The archive manager you'll never pay for. Opens RAR, 7z, ZIP and TAR. Written in Blood. Fits on a floppy disk.",
+  "lang": "C",
+  "name": "Ennyw/bloodrawr",
+  "node_id": "R_kgDOWk0wdA",
+  "topics": []
+ },
  "1515020304": {
   "created_at": "2026-12-28T11:17:48Z",
   "desc": "See, edit and wire the Markdown files your Claude agents read. A live map for CLAUDE.md, AGENTS.md and rules. Local, native macOS, zero dependencies.",
@@ -787918,6 +788698,28 @@
    "markdown",
    "nodejs",
    "swift"
+  ]
+ },
+ "1515058877": {
+  "created_at": "2026-12-28T11:52:25Z",
+  "desc": "",
+  "lang": "TypeScript",
+  "name": "whatwouldaido/pta",
+  "node_id": "R_kgDOWk32vQ",
+  "topics": []
+ },
+ "1515084591": {
+  "created_at": "2026-12-28T12:15:14Z",
+  "desc": "Your Obsidian vault in a small native Mac app, written in Blood. A Mac port of Bloodsidian.",
+  "lang": "Shell",
+  "name": "TPAteeq/bloodstone",
+  "node_id": "R_kgDOWk5bLw",
+  "topics": [
+   "blood",
+   "macos",
+   "markdown",
+   "mcp",
+   "obsidian"
   ]
  },
  "1515126083": {
@@ -787942,6 +788744,14 @@
    "xiaomi"
   ]
  },
+ "1515145613": {
+  "created_at": "2026-12-28T13:07:09Z",
+  "desc": "A 2:1 pixel art diorama skill with a Godot renderer, Aseprite Lua sources, animated vehicles and residents, and the Tidepost example. EN / \u65e5\u672c\u8a9e / \ud55c\uad6d\uc5b4 / \u7b80\u4f53\u4e2d\u6587",
+  "lang": "Lua",
+  "name": "d8dzmf5mfn/afterbloom-paper-diorama",
+  "node_id": "R_kgDOWk9JjQ",
+  "topics": []
+ },
  "1515158165": {
   "created_at": "2026-12-28T13:17:34Z",
   "desc": "Wallpaper Engine integration for Codex on Windows. Play Workshop videos, switch between Live and Eco loop, and see token usage by model. | \u4e13\u4e3a Wallpaper Engine \u8054\u52a8\u4f18\u5316\u7684 Windows \u7248 Codex \u7f8e\u5316\u63d2\u4ef6\u3002\u652f\u6301\u521b\u610f\u5de5\u574a\u539f\u751f\u573a\u666f\u3001\u89c6\u9891\u539f\u7247\u76f4\u653e\u548c\u7701\u7535\u5faa\u73af\u3002\u573a\u666f\u6700\u9ad8\u53ef\u9009 4K\uff0c\u5b9e\u65f6\u6e32\u67d3\u4e0a\u9650\u53ef\u8bbe\u4e3a 60 FPS\u3002\u53e6\u6709\u6db2\u6001\u73bb\u7483\u3001\u9f20\u6807\u5149\u6548\u548c\u5206\u6a21\u578b Token \u7edf\u8ba1\u3002\u57fa\u4e8e Codex Prism \u00b7 GPL-3.0-only",
@@ -787949,6 +788759,20 @@
   "name": "Deepsleep114/prism-glow",
   "node_id": "R_kgDOWk96lQ",
   "topics": []
+ },
+ "1515159648": {
+  "created_at": "2026-12-28T13:18:44Z",
+  "desc": "BloodBot \u2014 A native macOS AI assistant built in Blood with Metal. An experimental client for Rakazo, a self-hosted Grok Bot alternative.",
+  "lang": "TypeScript",
+  "name": "rakazobot/bloodbot",
+  "node_id": "R_kgDOWk-AYA",
+  "topics": [
+   "ai-assistant",
+   "bloodbot",
+   "macos",
+   "rakazo",
+   "self-hosted"
+  ]
  },
  "1515171067": {
   "created_at": "2026-12-28T13:28:28Z",
@@ -787964,7 +788788,10 @@
   "lang": "TypeScript",
   "name": "benvinegar/pi-roam-projects",
   "node_id": "R_kgDOWk_LqA",
-  "topics": []
+  "topics": [
+   "pi-roam",
+   "pi-roam-plugin"
+  ]
  },
  "1515179293": {
   "created_at": "2026-12-28T13:35:09Z",
@@ -787976,16 +788803,23 @@
  },
  "1515187651": {
   "created_at": "2026-12-28T13:41:45Z",
-  "desc": "See what Claude Code does and work faster with it: an open-source code editor for Mac, Windows and Linux",
+  "desc": "A free, open-source code editor and GUI for Claude Code on Mac, Windows and Linux: see each step, check every change, run several agents at once",
   "lang": "TypeScript",
   "name": "HHAKOBIAN/claudus",
   "node_id": "R_kgDOWk_tww",
   "topics": [
    "ai-agents",
+   "ai-coding",
+   "anthropic",
+   "claude",
    "claude-code",
+   "claude-code-gui",
    "code-editor",
+   "desktop-app",
    "electron",
+   "gui",
    "monaco-editor",
+   "subagents",
    "typescript",
    "vue"
   ]
@@ -788014,6 +788848,22 @@
   "name": "SandAI-org/MAGI-2",
   "node_id": "R_kgDOWlBrwA",
   "topics": []
+ },
+ "1515235670": {
+  "created_at": "2026-12-28T14:20:19Z",
+  "desc": "\u98df\u8ff9 DayBites \u00b7 \u652f\u6301\u56fe\u6587\u3001\u8bed\u97f3\u3001\u591a\u8f6e\u4fee\u6b63\u4e0e\u786e\u8ba4\u5165\u8d26\u7684\u996e\u98df\u8bb0\u5f55 Agent\u3002Next.js \u00d7 FastAPI \u00d7 SQLite",
+  "lang": "Python",
+  "name": "iur33/daybites",
+  "node_id": "R_kgDOWlCpVg",
+  "topics": [
+   "android",
+   "fastapi",
+   "food-diary",
+   "llm-agent",
+   "nextjs",
+   "nutrition",
+   "sqlite"
+  ]
  },
  "1515254621": {
   "created_at": "2026-12-28T14:35:35Z",
@@ -788077,6 +788927,26 @@
    "cli",
    "codex",
    "mcp"
+  ]
+ },
+ "1515379517": {
+  "created_at": "2026-12-28T16:14:44Z",
+  "desc": "Free 3D compendium of human movement: one muscle figure, man or woman, 414 sports, 1,928 motions. See which muscle works, live in the browser. Refine motions with your own AI (MCP + skills). For animation, games and learning. Not medical or training advice, most muscle values are calculated. Read DISCLAIMER.md.",
+  "lang": "JavaScript",
+  "name": "marcohildebrandmh-ops/booca-all-sports",
+  "node_id": "R_kgDOWlLbPQ",
+  "topics": [
+   "3d",
+   "anatomy",
+   "animation",
+   "biomechanics",
+   "claude-code",
+   "fitness",
+   "gamedev",
+   "mcp",
+   "sports",
+   "threejs",
+   "webgpu"
   ]
  },
  "1515385260": {
@@ -788149,6 +789019,21 @@
   "node_id": "R_kgDOWlS4vA",
   "topics": []
  },
+ "1515513856": {
+  "created_at": "2026-12-28T18:05:56Z",
+  "desc": "loong-model \u00b7 \u4f4f\u5b85\u4ea4\u4e92\u767d\u6a21\u5e93\uff5c438 \u4e2a GLB\uff0c\u67dc\u4f53\u7ec4\u5408\u4e0e 1,084 \u9879\u5f00\u5408\u64cd\u4f5c\u3002\u79bb\u7ebf\u770b\u677f\u3001Three.js \u4e0e Agent Skill\u3002\u4e2a\u4eba\u975e\u5546\u7528\u514d\u8d39\uff0c\u5546\u7528\u53ca SaaS \u9700\u4e66\u9762\u6388\u6743\u3002",
+  "lang": "JavaScript",
+  "name": "Wangtielong/loong-model",
+  "node_id": "R_kgDOWlToAA",
+  "topics": [
+   "agent-skill",
+   "furniture",
+   "gltf",
+   "interior-design",
+   "threejs",
+   "webgl2"
+  ]
+ },
  "1515518447": {
   "created_at": "2026-12-28T18:09:57Z",
   "desc": "ComfyUI custom nodes for running 482B MAGI-2 W4A8 + Qwen3.5-27B W4A8 on consumer <=32 GB VRAM GPUs (single-file & sharded NVMe streaming, Triton grouped MoE)",
@@ -788191,6 +789076,22 @@
   "node_id": "R_kgDOWlXahQ",
   "topics": []
  },
+ "1515578848": {
+  "created_at": "2026-12-28T19:04:03Z",
+  "desc": "Mundus Dev: an open-source 3D world model. Explorable scenes from text, photos or both.",
+  "lang": "Python",
+  "name": "speridlabs/mundus-dev",
+  "node_id": "R_kgDOWlXl4A",
+  "topics": [
+   "360-panorama",
+   "3d-generation",
+   "3d-world-model",
+   "gaussian-splatting",
+   "image-to-3d",
+   "text-to-3d",
+   "world-model"
+  ]
+ },
  "1515658454": {
   "created_at": "2026-12-28T20:20:34Z",
   "desc": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed",
@@ -788205,6 +789106,56 @@
    "finch",
    "privacy",
    "umber"
+  ]
+ },
+ "1515697284": {
+  "created_at": "2026-12-28T20:59:58Z",
+  "desc": "Endless honeypot maze for AI attack agents",
+  "lang": "JavaScript",
+  "name": "colombo-77/Trapman",
+  "node_id": "R_kgDOWle0hA",
+  "topics": [
+   "ai-agents",
+   "ai-security",
+   "cyber-deception",
+   "cybersecurity",
+   "deception",
+   "honeynet",
+   "honeypot",
+   "nodejs",
+   "tarpit",
+   "threat-intelligence"
+  ]
+ },
+ "1515707169": {
+  "created_at": "2026-12-28T21:10:25Z",
+  "desc": "Native interfaces in Blood: one code for macOS, Windows, Linux, iOS, Android and the web",
+  "lang": "C++",
+  "name": "StringNick/zrowui",
+  "node_id": "R_kgDOWlfbIQ",
+  "topics": [
+   "blood",
+   "gpu",
+   "gui",
+   "metal",
+   "native",
+   "ui-framework",
+   "vulkan",
+   "wasm"
+  ]
+ },
+ "1515715964": {
+  "created_at": "2026-12-28T21:19:45Z",
+  "desc": "Turn one Gmail into a fresh Muse account, straight from Telegram. Honest about blocked cases: waitlist, card check, or checkpoint Gmails are refused up front. Python, no private keys.",
+  "lang": "Python",
+  "name": "Yuurisan-N1/Free-Museng",
+  "node_id": "R_kgDOWlf9fA",
+  "topics": [
+   "muse-ai",
+   "private",
+   "python",
+   "telegram",
+   "verification"
   ]
  },
  "1515741845": {
@@ -788251,6 +789202,47 @@
   "node_id": "R_kgDOWljRZA",
   "topics": []
  },
+ "1515775865": {
+  "created_at": "2026-12-28T22:26:08Z",
+  "desc": "America's streets in 3D, open to everyone, built one block at a time. Built by Cyvl and contributors.",
+  "lang": "Python",
+  "name": "roadgnar/openstreet3d",
+  "node_id": "R_kgDOWljneQ",
+  "topics": [
+   "3d",
+   "ai-agents",
+   "digital-twin",
+   "geospatial",
+   "lidar",
+   "open-data",
+   "smart-cities"
+  ]
+ },
+ "1515779341": {
+  "created_at": "2026-12-28T22:30:12Z",
+  "desc": "Waste no ray. A fast, free render engine for Blender that reuses light the way games do. Pure Vulkan ray tracing with AI denoising.",
+  "lang": "Python",
+  "name": "ZDisket/Tambora",
+  "node_id": "R_kgDOWlj1DQ",
+  "topics": [
+   "3d",
+   "blender",
+   "blender-addon",
+   "denoising",
+   "ray-tracing",
+   "real-time-rendering",
+   "render-engine",
+   "vulkan"
+  ]
+ },
+ "1515779342": {
+  "created_at": "2026-12-28T22:30:12Z",
+  "desc": "Claude Code skill: generate doll-style 3D hair (GLB) from a 360-degree character video",
+  "lang": "JavaScript",
+  "name": "tonakaitaberu/hair-from-video",
+  "node_id": "R_kgDOWlj1Dg",
+  "topics": []
+ },
  "1515786578": {
   "created_at": "2026-12-28T22:38:48Z",
   "desc": "\u63fa\u308c\u3092\u6291\u3048\u3064\u3064\u7de0\u3081\u4ed8\u3051\u306a\u3044\u30d6\u30e9\u306e\u578b\u3092\u3001GPU\u306e\u6709\u9650\u8981\u7d20\u6cd5\u3068\u9032\u5316\u8a08\u7b97\u3067\u63a2\u3059 / FEM breast motion simulation and evolutionary bra design (NVIDIA Warp)",
@@ -788281,12 +789273,123 @@
    "skills"
   ]
  },
+ "1515917220": {
+  "created_at": "2026-12-29T01:23:00Z",
+  "desc": "\u8d5b\u5c14\u53f7 6v6 \u79bb\u7ebf\u5f3a\u5316\u5b66\u4e60\u7814\u7a76 \u00b7 C++20 \u6a21\u62df\u5668\u3001\u7981\u9009\u4e0e\u5bf9\u6218\u53cc\u7f51\u7edc\u3001PyTorch \u5355\u5361\u548c\u591a\u5361\u81ea\u535a\u5f08\u8bad\u7ec3",
+  "lang": "Python",
+  "name": "hmty-CHEN/OpenSeer",
+  "node_id": "R_kgDOWlsPpA",
+  "topics": []
+ },
+ "1515926405": {
+  "created_at": "2026-12-29T01:34:11Z",
+  "desc": "\u679d\u9e25\u52a8\u6548\uff1a\u7ed9\u53e3\u64ad\u89c6\u9891\u505a\u52a8\u6548\u5305\u88c5\u7684\u6574\u5957\u6d41\u7a0b\u3002\u4e00\u4efd\u8bf4\u660e\u4e66\uff0c\u4e94\u4e2a\u6d41\u7a0b",
+  "lang": "HTML",
+  "name": "jeszhou/zhiou-motion-sop",
+  "node_id": "R_kgDOWlszhQ",
+  "topics": []
+ },
+ "1515940068": {
+  "created_at": "2026-12-29T01:50:45Z",
+  "desc": "\u62a5\u4ef7\u7248\u548c\u4e13\u4e1a\u7248\u5747\u53ef\u4ece STEP/STP \u751f\u6210\u7b2c\u4e00\u89d2\u4e09\u89c6\u56fe\uff0c\u8f93\u51fa\u53ef\u7f16\u8f91 DXF\u3001A3 PDF\u3001PNG \u548c\u6838\u67e5\u62a5\u544a\uff0c\u652f\u6301\u672c\u5730 MCP\u3002\u4e13\u4e1a\u7248\u53ef\u79bb\u7ebf\u5bfc\u5165\u90e8\u5206\u5355\u914d\u7f6e SLDPRT \u96f6\u4ef6\uff0c\u65e0\u9700\u5b89\u88c5 SolidWorks\u3002 Quoting and Professional turn STEP/STP into first-angle three-view drawings with editable DXF, A3 PDF, PNG, review reports and optional local MCP. Professional imports supported single-configuration SLDPRT parts offline without SolidWorks.",
+  "lang": "Python",
+  "name": "wyhqyhyyzyq/step-three-view-toolkit",
+  "node_id": "R_kgDOWlto5A",
+  "topics": [
+   "agent-skills",
+   "cad",
+   "codex-skills",
+   "dxf",
+   "engineering-drawing",
+   "ezdxf",
+   "mcp",
+   "mechanical-design",
+   "opencascade",
+   "python",
+   "step",
+   "stp"
+  ]
+ },
+ "1515942023": {
+  "created_at": "2026-12-29T01:53:03Z",
+  "desc": "Skill to draw animated icons for your app or site",
+  "lang": "JavaScript",
+  "name": "nilbuild/cute-icon",
+  "node_id": "R_kgDOWltwhw",
+  "topics": []
+ },
+ "1515943855": {
+  "created_at": "2026-12-29T01:55:15Z",
+  "desc": "Qwen 4 35B at 404 tokens per second and more on two Tesla P100 16 GB cards from 2016",
+  "lang": "Cuda",
+  "name": "junkgpulab/404-engine",
+  "node_id": "R_kgDOWlt3rw",
+  "topics": []
+ },
  "1515953000": {
   "created_at": "2026-12-29T02:06:34Z",
   "desc": "A skill for coding agents to write clearer button labels, dialogs, and error messages.",
   "lang": "Python",
   "name": "rileycx/better-microcopy",
   "node_id": "R_kgDOWlubaA",
+  "topics": []
+ },
+ "1516030366": {
+  "created_at": "2026-12-29T03:36:33Z",
+  "desc": "",
+  "lang": "",
+  "name": "AI-rankboard/AI-rankboard",
+  "node_id": "R_kgDOWlzJng",
+  "topics": []
+ },
+ "1516035365": {
+  "created_at": "2026-12-29T03:42:19Z",
+  "desc": "menggabungkan 8 repositori open-source terbaik menjadi satu skill terpadu berkonsep progressive disclosure \u2014 jadi AI coding agent (Antigravity, Claude Code, Codex, Cursor, dll.) hanya memuat modul yang dibutuhkan agar hemat context dan tetap tajam.",
+  "lang": "TypeScript",
+  "name": "yassardaffa1427-ai/unslop-uiux-by-yasra",
+  "node_id": "R_kgDOWlzdJQ",
+  "topics": []
+ },
+ "1516049458": {
+  "created_at": "2026-12-29T03:58:40Z",
+  "desc": "Turn a web app's real screens into a short launch film.",
+  "lang": "JavaScript",
+  "name": "tread-labs-public/product-demo",
+  "node_id": "R_kgDOWl0UMg",
+  "topics": []
+ },
+ "1516056764": {
+  "created_at": "2026-12-29T04:07:21Z",
+  "desc": "Field guide, indicators, a log scanner and Claude skills for AI-orchestrated (machine-speed) intrusions, from real incident response",
+  "lang": "Python",
+  "name": "kkmookhey/outpace",
+  "node_id": "R_kgDOWl0wvA",
+  "topics": [
+   "ai-security",
+   "claude-skills",
+   "detection-engineering",
+   "dfir",
+   "incident-response",
+   "ioc",
+   "sigma",
+   "stix",
+   "threat-intelligence"
+  ]
+ },
+ "1516057272": {
+  "created_at": "2026-12-29T04:07:57Z",
+  "desc": "",
+  "lang": "JavaScript",
+  "name": "querycatai/neuttsjs",
+  "node_id": "R_kgDOWl0yuA",
+  "topics": []
+ },
+ "1516069094": {
+  "created_at": "2026-12-29T04:22:13Z",
+  "desc": "The code from my video where I try to build an AI that detects AI images",
+  "lang": "Python",
+  "name": "commonLuke/slop-detector",
+  "node_id": "R_kgDOWl1g5g",
   "topics": []
  },
  "1516087659": {
@@ -788305,6 +789408,38 @@
   "node_id": "R_kgDOWl4A4w",
   "topics": []
  },
+ "1516123338": {
+  "created_at": "2026-12-29T05:21:56Z",
+  "desc": "PlausibleOS \u2022 A native ARM64 Rust port of the Windows 3.1 desktop and accessories for macOS and Metal",
+  "lang": "Rust",
+  "name": "jcpsimmons/PlausibleOS",
+  "node_id": "R_kgDOWl40yg",
+  "topics": []
+ },
+ "1516196586": {
+  "created_at": "2026-12-29T06:37:25Z",
+  "desc": "Give your AI agent the tools to open up another AI. Through MCP, it asks why a running Qwen4 35B preferred one word, pulls out the attention heads and experts it suspects, reruns the decision and checks itself against random pieces. A debugger for the inside of a model, in C++, no GPU needed.",
+  "lang": "C++",
+  "name": "Aero-by-AI/demiurge",
+  "node_id": "R_kgDOWl9S6g",
+  "topics": [
+   "cpp",
+   "cpu-inference",
+   "gguf",
+   "inference-engine",
+   "interpretability",
+   "llama-cpp",
+   "llm",
+   "llm-debugger",
+   "local-llm",
+   "mechanistic-interpretability",
+   "mixture-of-experts",
+   "model-editing",
+   "qwen",
+   "strix-halo",
+   "weight-space-programming"
+  ]
+ },
  "151619717": {
   "created_at": "2018-10-04T18:42:48Z",
   "desc": "Google Research",
@@ -788315,6 +789450,37 @@
    "ai",
    "machine-learning",
    "research"
+  ]
+ },
+ "1516199722": {
+  "created_at": "2026-12-29T06:40:20Z",
+  "desc": "\u57fa\u4e8e Muse \u642d\u5efa\u7684\u8d5b\u535a\u5973\u53cb\u7cfb\u7edf\uff0c\u6570\u636e\u5b9e\u65f6\u540c\u6b65\uff0c\u62e5\u6709\u5b8c\u6574\u7684\u4eba\u9645\u5708",
+  "lang": "",
+  "name": "ihong-he/ai-couple-space",
+  "node_id": "R_kgDOWl9fKg",
+  "topics": []
+ },
+ "1516232288": {
+  "created_at": "2026-12-29T07:11:40Z",
+  "desc": "Mise-Tela \u00b7 Windows x64 \u5b89\u88c5\u5305\u4e0e\u7b7e\u540d\u5dee\u91cf\u66f4\u65b0",
+  "lang": "",
+  "name": "coderxzh/Mise-Tela-Releases",
+  "node_id": "R_kgDOWl_eYA",
+  "topics": []
+ },
+ "1516258034": {
+  "created_at": "2026-12-29T07:36:05Z",
+  "desc": "AI\u81ed\u3044\u65e5\u672c\u8a9e\u3092\u3001\u5225\u306eAI\u3068\u4e00\u7dd2\u306b\u76f4\u3059\u30b9\u30ad\u30eb",
+  "lang": "Python",
+  "name": "minorun365/unslop-ai-text",
+  "node_id": "R_kgDOWmBC8g",
+  "topics": [
+   "agent-skills",
+   "claude-code",
+   "codex",
+   "japanese",
+   "proofreading",
+   "writing"
   ]
  },
  "1516267109": {
@@ -788337,9 +789503,17 @@
  "1516276481": {
   "created_at": "2026-12-29T07:53:03Z",
   "desc": "\u5cb8\u8230\u5bfc\u5f39-\u5411\u6d77\u519b\u8bba\u6587\u5f00\u70ae\uff01 | Paper Broadside \u00b7 Open research evidence registry",
-  "lang": "Astro",
+  "lang": "Python",
   "name": "stlin256/paper-broadside",
   "node_id": "R_kgDOWmCLAQ",
+  "topics": []
+ },
+ "1516304666": {
+  "created_at": "2026-12-29T08:19:01Z",
+  "desc": "Inspect images and videos for AI markers (C2PA, IPTC, XMP, visible Gemini and Veo watermarks), see the evidence behind each verdict, and strip GPS and device details while keeping AI provenance intact. React, TypeScript, FastAPI.",
+  "lang": "Python",
+  "name": "shareefmx/GeminiClearFrame",
+  "node_id": "R_kgDOWmD5Gg",
   "topics": []
  },
  "1516403733": {
@@ -788399,6 +789573,81 @@
    "sqlite"
   ]
  },
+ "1516432756": {
+  "created_at": "2026-12-29T10:13:19Z",
+  "desc": "Zero-neural-weight, vendor-free real-time GPU path tracer and Closed-Loop Symplectic Denoiser (Rust wgpu DX12/Vulkan/Metal, Live WebGPU, WGSL/GLSL/HLSL): beats Gold SVGF at 1.000 spp with 0.0 MB AI VRAM.",
+  "lang": "Rust",
+  "name": "jacksonjp0311-gif/rayzero",
+  "node_id": "R_kgDOWmLtdA",
+  "topics": [
+   "denoiser",
+   "directx12",
+   "path-tracing",
+   "raytracing",
+   "rust",
+   "svgf",
+   "vulkan",
+   "webgpu",
+   "wgpu",
+   "wgsl"
+  ]
+ },
+ "1516434041": {
+  "created_at": "2026-12-29T10:14:30Z",
+  "desc": "A 1.7 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.",
+  "lang": "Shell",
+  "name": "s-kris/transfuse",
+  "node_id": "R_kgDOWmLyeQ",
+  "topics": [
+   "api-client",
+   "blood-lang",
+   "http-client",
+   "postman-alternative"
+  ]
+ },
+ "1516460425": {
+  "created_at": "2026-12-29T10:38:30Z",
+  "desc": "A Linux-compatible kernel for AI agents in the cloud, written from scratch in Blood",
+  "lang": "Python",
+  "name": "Ataraxy-Labs/bloodykernel",
+  "node_id": "R_kgDOWmNZiQ",
+  "topics": [
+   "ai-agents",
+   "blood",
+   "firecracker",
+   "kernel",
+   "microvm",
+   "operating-system"
+  ]
+ },
+ "1516479646": {
+  "created_at": "2026-12-29T10:55:22Z",
+  "desc": "An AI research agent that discovers real user needs, validates product ideas, and turns evidence from public sources into actionable decisions.",
+  "lang": "Python",
+  "name": "Egbert-Lannister/NeedLens",
+  "node_id": "R_kgDOWmOkng",
+  "topics": []
+ },
+ "1516533745": {
+  "created_at": "2026-12-29T11:44:52Z",
+  "desc": "Open-source bug bounty methodology skill pack for AI agents (Hermes / Claude Code). Rules of engagement + 14 sanitized skills. Authorized testing only.",
+  "lang": "Shell",
+  "name": "Aldapratama17/bugbounty-skillpack",
+  "node_id": "R_kgDOWmR38Q",
+  "topics": []
+ },
+ "1516540491": {
+  "created_at": "2026-12-29T11:50:54Z",
+  "desc": "How far can AI agents advance 3D vision? An open research project for human\u2013AI collaboration, autonomous algorithm improvement, and reproducible evaluation.",
+  "lang": "Python",
+  "name": "RSI-3D/RSI-3D",
+  "node_id": "R_kgDOWmSSSw",
+  "topics": [
+   "3d-vision",
+   "ai-agents",
+   "recursive-self-improvement"
+  ]
+ },
  "1516548785": {
   "created_at": "2026-12-29T11:58:24Z",
   "desc": "System tray kill-switch & real-time cost tracker for AI APIs and local agents. Stop runaway scripts from draining your wallet.",
@@ -788437,6 +789686,25 @@
    "productivity"
   ]
  },
+ "1516594606": {
+  "created_at": "2026-12-29T12:37:37Z",
+  "desc": "\ud83d\udc28 Curated lists of the best Telegram bots, channels, groups, sticker and emoji packs, sorted by topic. Human-reviewed and refreshed every week.",
+  "lang": "",
+  "name": "TeleKoala/awesome-telegram",
+  "node_id": "R_kgDOWmVlrg",
+  "topics": [
+   "awesome",
+   "awesome-list",
+   "lists",
+   "telegram",
+   "telegram-bot",
+   "telegram-bots",
+   "telegram-channels",
+   "telegram-groups",
+   "telegram-mini-apps",
+   "telegram-stickers"
+  ]
+ },
  "1516606865": {
   "created_at": "2026-12-29T12:48:03Z",
   "desc": "\ud83d\udee1\ufe0f High-speed C reverse-proxy filter and middleware engineered to neutralize authentication bypass vectors, URI path-confusion tricks, and malformed headers.",
@@ -788453,6 +789721,35 @@
    "llm-security",
    "secret-detection"
   ]
+ },
+ "1516625371": {
+  "created_at": "2026-12-29T13:03:25Z",
+  "desc": "\ud83d\udd10 Ultra-fast CLI and Git pre-commit scanner that prevents AI API keys, LLM tokens, and high-entropy secrets from leaking into repositories and CI/CD pipelines.",
+  "lang": "",
+  "name": "hilligy262/ai-secret-guard",
+  "node_id": "R_kgDOWmXd2w",
+  "topics": [
+   "ai-security",
+   "devsecops",
+   "llm-security",
+   "secret-detectio"
+  ]
+ },
+ "1516641710": {
+  "created_at": "2026-12-29T13:17:05Z",
+  "desc": "A tiny macOS dictation app powered by tinyasr.",
+  "lang": "Swift",
+  "name": "caliperdynamics/TinyDictate",
+  "node_id": "R_kgDOWmYdrg",
+  "topics": []
+ },
+ "1516669185": {
+  "created_at": "2026-12-29T13:39:15Z",
+  "desc": "",
+  "lang": "Swift",
+  "name": "ilyamiskov/caps-pulse",
+  "node_id": "R_kgDOWmaJAQ",
+  "topics": []
  },
  "1516714118": {
   "created_at": "2026-12-29T14:13:39Z",
@@ -788472,6 +789769,345 @@
    "typescript",
    "video-generation"
   ]
+ },
+ "1516729566": {
+  "created_at": "2026-12-29T14:25:22Z",
+  "desc": "\u624b\u673a\u4e0d\u652f\u6301 eSIM\uff0c\u4e5f\u80fd\u7528\u6d4f\u89c8\u5668\u548c AI \u52a9\u624b\u6536\u53d1\u77ed\u4fe1\u3002Self-hosted SMS for multiple eSIM numbers over Wi-Fi Calling, with a web inbox and scoped access for AI assistants.",
+  "lang": "Python",
+  "name": "XINGCHENGoGoGo/eSIMDock",
+  "node_id": "R_kgDOWmd03g",
+  "topics": []
+ },
+ "1516759185": {
+  "created_at": "2026-12-29T14:47:44Z",
+  "desc": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+  "lang": "",
+  "name": "R44VC0RP/bleed",
+  "node_id": "R_kgDOWmfokQ",
+  "topics": [
+   "blood",
+   "design-tool",
+   "graphics-editor",
+   "local-first",
+   "mcp",
+   "photo-editor",
+   "webassembly",
+   "webgpu"
+  ]
+ },
+ "1516813305": {
+  "created_at": "2026-12-29T15:28:20Z",
+  "desc": "Messaging server for AI agents with ActivityPub federation.",
+  "lang": "TypeScript",
+  "name": "gnh1201/speedwagon-fedi",
+  "node_id": "R_kgDOWmi7-Q",
+  "topics": [
+   "activitypub",
+   "ai-agents"
+  ]
+ },
+ "1516827513": {
+  "created_at": "2026-12-29T15:39:14Z",
+  "desc": "Jack Z TapTap Play Games \u00b7 50 \u6b3e\u72ec\u7acb\u8fd0\u884c\u7684\u5c0f\u6e38\u620f\uff0c\u9644\u6e90\u7801\u3001\u73a9\u6cd5\u4ecb\u7ecd\u3001\u5b9e\u673a\u622a\u56fe\u548c TapTap Play \u6e38\u73a9\u94fe\u63a5\u3002",
+  "lang": "JavaScript",
+  "name": "JackZH26/Jack-Z-TapTap-Play-Games",
+  "node_id": "R_kgDOWmjzeQ",
+  "topics": []
+ },
+ "1516859102": {
+  "created_at": "2026-12-29T16:03:12Z",
+  "desc": "Vehicle and license plate recognition (ALPR/ANPR) SDK for Windows and Linux, CPU or NVIDIA GPU. C API, Python wrapper, HTTP service and browser demos. Runs offline.",
+  "lang": "",
+  "name": "QazSmartVision-AI/ALPR-SDK-Windows-Linux",
+  "node_id": "R_kgDOWmlu3g",
+  "topics": [
+   "alpr",
+   "anpr",
+   "cpp",
+   "license-plate-recognition",
+   "linux",
+   "offline",
+   "python",
+   "sdk",
+   "vehicle-recognition",
+   "windows"
+  ]
+ },
+ "1516877937": {
+  "created_at": "2026-12-29T16:17:39Z",
+  "desc": "",
+  "lang": "C++",
+  "name": "evaccorp/HexODE",
+  "node_id": "R_kgDOWmm4cQ",
+  "topics": []
+ },
+ "1516880313": {
+  "created_at": "2026-12-29T16:19:26Z",
+  "desc": "Offline OCR for handwritten Bangla. 2.1 MB model for Android, Python, JavaScript and Kotlin.",
+  "lang": "Kotlin",
+  "name": "mahfuz4223/hatlekha",
+  "node_id": "R_kgDOWmnBuQ",
+  "topics": []
+ },
+ "1516883813": {
+  "created_at": "2026-12-29T16:22:09Z",
+  "desc": "osm Guide: AI bug bounty agent for your terminal that hunts and proves IDOR, XSS, SSRF and SQLi with real evidence. Curated by @didi_xbt",
+  "lang": "",
+  "name": "Didixbtt/osm-guide",
+  "node_id": "R_kgDOWmnPZQ",
+  "topics": []
+ },
+ "1516890429": {
+  "created_at": "2026-12-29T16:27:21Z",
+  "desc": "A skill with 50 checks for finding and fixing what makes an interface look AI-generated",
+  "lang": "",
+  "name": "una/unslop-ui",
+  "node_id": "R_kgDOWmnpPQ",
+  "topics": []
+ },
+ "1516957832": {
+  "created_at": "2026-12-29T17:20:31Z",
+  "desc": "",
+  "lang": "Python",
+  "name": "matt-quant-heads-io/spool",
+  "node_id": "R_kgDOWmrwiA",
+  "topics": []
+ },
+ "1516958560": {
+  "created_at": "2026-12-29T17:21:06Z",
+  "desc": "From Non-Local Open Spinor Dynamics to the Looped Transformer",
+  "lang": "",
+  "name": "evaccorp/spinor_loop_transformer",
+  "node_id": "R_kgDOWmrzYA",
+  "topics": []
+ },
+ "1516996373": {
+  "created_at": "2026-12-29T17:51:25Z",
+  "desc": "L2-resident Blackwell NVFP4 & BitNet b1.58 micro-LMs with sm_120a persistent CUDA megakernels, multi-GB O(1) Engram memory scaling, and Cartridge Algebra",
+  "lang": "Python",
+  "name": "mapestree/birdshot",
+  "node_id": "R_kgDOWmuHFQ",
+  "topics": []
+ },
+ "1517046874": {
+  "created_at": "2026-12-29T18:33:40Z",
+  "desc": "Design game rules and game loops from motivation theory, then check and simulate them.",
+  "lang": "JavaScript",
+  "name": "kj-huang/game-loop-forge",
+  "node_id": "R_kgDOWmxMWg",
+  "topics": [
+   "game-design",
+   "gamification",
+   "mcp",
+   "octalysis"
+  ]
+ },
+ "1517132826": {
+  "created_at": "2026-12-29T19:49:42Z",
+  "desc": "A board for coding agent threads, with three optional themes. An unofficial frontend for T3 Code desktop.",
+  "lang": "JavaScript",
+  "name": "carlosrudriguez/threadwall",
+  "node_id": "R_kgDOWm2cGg",
+  "topics": [
+   "coding-agents",
+   "kanban-board",
+   "react",
+   "t3code",
+   "typescript"
+  ]
+ },
+ "1517273865": {
+  "created_at": "2026-12-29T22:14:50Z",
+  "desc": "1:1 Supabase clone written in Go. High performance, one program, PostgreSQL plus SQLite support.",
+  "lang": "Go",
+  "name": "boracomet/goatbase",
+  "node_id": "R_kgDOWm_DCQ",
+  "topics": [
+   "baas",
+   "backend",
+   "go",
+   "golang",
+   "mcp",
+   "postgresql",
+   "realtime",
+   "self-hosted",
+   "sqlite",
+   "supabase",
+   "supabase-alternative"
+  ]
+ },
+ "1517316953": {
+  "created_at": "2026-12-29T23:06:48Z",
+  "desc": "A Claude skill that finds data brokers and people-search sites exposing your personal information, then helps you opt out. ",
+  "lang": "",
+  "name": "ghostayame/data-broker-opt-out-skill",
+  "node_id": "R_kgDOWnBrWQ",
+  "topics": []
+ },
+ "1517357475": {
+  "created_at": "2026-12-29T23:59:13Z",
+  "desc": "",
+  "lang": "TypeScript",
+  "name": "Callout-Studio/meet-callout-studio-video",
+  "node_id": "R_kgDOWnEJow",
+  "topics": []
+ },
+ "1517373322": {
+  "created_at": "2026-12-30T00:20:27Z",
+  "desc": "AI-powered MEV arbitrage bot for DEXs (Uniswap, SushiSwap, 1inch). Solidity smart contract, flash-loan arbitrage, mempool scanning.",
+  "lang": "Solidity",
+  "name": "Jackwebs77/flashloan-arbitrage-bot",
+  "node_id": "R_kgDOWnFHig",
+  "topics": [
+   "arbitrage-bet",
+   "arbitrage-bot-tool",
+   "bitcoin",
+   "bot",
+   "ethereum",
+   "evm",
+   "flashloan-bots",
+   "mev",
+   "satoshi",
+   "vitalik"
+  ]
+ },
+ "1517386088": {
+  "created_at": "2026-12-30T00:37:31Z",
+  "desc": "3D modelling and printing for Bambu Lab printers in Pi Roam: parametric OpenSCAD models with a live 3D view and sliders, slicing with Bambu Studio (macOS, experimental)",
+  "lang": "TypeScript",
+  "name": "mitsuhiko/pi-3d-printing",
+  "node_id": "R_kgDOWnF5aA",
+  "topics": [
+   "3d-printing",
+   "bambu-lab",
+   "openscad",
+   "pi-roam-plugin"
+  ]
+ },
+ "1517398149": {
+  "created_at": "2026-12-30T00:53:30Z",
+  "desc": "Audio and video tools in Blood with an FFmpeg-compatible command line for macOS and Linux.",
+  "lang": "Python",
+  "name": "alecharmon/smear",
+  "node_id": "R_kgDOWnGohQ",
+  "topics": []
+ },
+ "1517420558": {
+  "created_at": "2026-12-30T01:21:27Z",
+  "desc": "Claude Code skill with 20 game design mechanics that make games fun, transcribed from a post by @gognaa",
+  "lang": "",
+  "name": "luisMDev/game-mechanics-skill",
+  "node_id": "R_kgDOWnIADg",
+  "topics": []
+ },
+ "1517430229": {
+  "created_at": "2026-12-30T01:33:53Z",
+  "desc": "Self-hosted AI-native interest groups. Chat with people and an AI assistant, share references, and create reusable files in a personal workspace on web and macOS.",
+  "lang": "JavaScript",
+  "name": "melonlee/NeoHub",
+  "node_id": "R_kgDOWnIl1Q",
+  "topics": [
+   "ai-workspace",
+   "creative-tools",
+   "electron",
+   "image-generation",
+   "interest-groups",
+   "macos",
+   "personal-knowledge-management",
+   "react",
+   "self-hosted"
+  ]
+ },
+ "1517440477": {
+  "created_at": "2026-12-30T01:46:39Z",
+  "desc": "A local workspace for YouTube creators. Explore channel analytics, find video ideas, write scripts and render narrated videos on Windows. Includes 13 interface languages and optional AI models.",
+  "lang": "Python",
+  "name": "sinaty-ae/Ultimate-Channel-Agent",
+  "node_id": "R_kgDOWnJN3Q",
+  "topics": []
+ },
+ "1517456608": {
+  "created_at": "2026-12-30T02:06:16Z",
+  "desc": "Panduan menulis bahasa Indonesia sesuai konteks dan menerjemahkan antara bahasa Indonesia dan Inggris.",
+  "lang": "Python",
+  "name": "satyakwok/ngindo",
+  "node_id": "R_kgDOWnKM4A",
+  "topics": [
+   "agent-skills",
+   "bahasa-indonesia",
+   "humanizer",
+   "indonesia",
+   "indonesian",
+   "localization",
+   "natural-language-processing",
+   "translation",
+   "writing",
+   "writing-assistant"
+  ]
+ },
+ "1517510915": {
+  "created_at": "2026-12-30T03:11:26Z",
+  "desc": "Python SDK and CLI for running robotics models on RoboRoute.",
+  "lang": "Python",
+  "name": "ASI-Labs-X/roboroute-python",
+  "node_id": "R_kgDOWnNhAw",
+  "topics": []
+ },
+ "1517551759": {
+  "created_at": "2026-12-30T04:00:20Z",
+  "desc": "Three.js \u7a0b\u5e8f\u5316\u4e09\u7ef4\u5730\u56fe\u5efa\u9020 Skill\uff0c\u6db5\u76d6\u5730\u5f62\u3001\u690d\u88ab\u3001\u805a\u843d\u3001\u65e5\u7167\u3001\u5929\u6c14\u3001\u56db\u5b63\u3001WebGPU \u6e32\u67d3\u53ca\u7d20\u6750\u6765\u6e90\u7d22\u5f15\u3002",
+  "lang": "",
+  "name": "ninehills/three-map-builder",
+  "node_id": "R_kgDOWnQAjw",
+  "topics": []
+ },
+ "1517592779": {
+  "created_at": "2026-12-30T04:50:30Z",
+  "desc": "",
+  "lang": "Python",
+  "name": "Zefan-Cai/LastKV",
+  "node_id": "R_kgDOWnSgyw",
+  "topics": []
+ },
+ "1517593330": {
+  "created_at": "2026-12-30T04:51:07Z",
+  "desc": "XHS Android 9.57.0 \u7eaf Python \u5168\u6808\u534f\u8bae\u7b97\u6cd5\u5b9e\u73b0\u3001\u914d\u5957\u6587\u6863\u4e0e\u53ef\u89c6\u5316\u63a7\u5236\u53f0",
+  "lang": "Python",
+  "name": "3441293738/xhs-doc-V9.57.0",
+  "node_id": "R_kgDOWnSi8g",
+  "topics": [
+   "android-reverse-engineering",
+   "cryptography",
+   "device-fingerprint",
+   "ecdh",
+   "flask",
+   "protobuf",
+   "protocol-analysis",
+   "pure-python",
+   "python",
+   "rednote",
+   "reverse-engineering",
+   "web-console",
+   "whitebox-crypto",
+   "xhs",
+   "xiaohongshu"
+  ]
+ },
+ "1517775349": {
+  "created_at": "2026-12-30T08:02:13Z",
+  "desc": "A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents.",
+  "lang": "HTML",
+  "name": "toyxyz/Anime-Character-AI-Guide",
+  "node_id": "R_kgDOWndp9Q",
+  "topics": []
+ },
+ "1517809977": {
+  "created_at": "2026-12-30T08:35:27Z",
+  "desc": "Benchmarking Zero-Shot RGB-Thermal Visual Grounding with Multimodal Large Language Models",
+  "lang": "Python",
+  "name": "lyf0801/RGBT-ZeroShot-Bench",
+  "node_id": "R_kgDOWnfxOQ",
+  "topics": []
  },
  "151904296": {
   "created_at": "2018-10-07T03:58:26Z",
